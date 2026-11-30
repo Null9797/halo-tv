@@ -1,3 +1,11 @@
+# HaloTV 4.0 正式版
+
+4.0 更新了电视设置、手机扫码、桌面个性化与家庭模式，并改善了遥控器焦点、图标加载和动态壁纸续播。
+
+[完整 137 条更新说明](docs/releases/RELEASE-4.0.md) · [4.0 Release](https://github.com/Null9797/halo-tv/releases/tag/v4.0-halo) · [SHA-256](docs/releases/SHA256SUMS-4.0.txt)
+
+---
+
 # HaloTV 3.6.1 正式版
 
 ## 新增功能

@@ -1,0 +1,31 @@
+name: 功能建议 / Feature request
+description: 提议 HaloTV 的新功能或使用体验改进
+title: "[建议] "
+body:
+  - type: markdown
+    attributes:
+      value: 请先查阅 [现有 Issues](https://github.com/Null9797/halo-tv/issues)。已有同类建议时，可以在原帖补充你的使用场景。
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 使用场景 / Use case
+      description: 你在哪里遇到了什么不便？目前怎样完成这个操作？
+    validations:
+      required: true
+  - type: textarea
+    id: requested_behavior
+    attributes:
+      label: 期望的功能 / Requested behavior
+      description: 希望在哪里找到这个功能？用遥控器或手机操作时，理想结果是什么？
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 版别或设备 / Edition or device
+      placeholder: 可填写 HaloTV 版本、Standard / Guard / Lite、电视型号
+  - type: textarea
+    id: examples
+    attributes:
+      label: 补充说明 / Additional context
+      description: 可附示意图或参考链接。上传截图前请遮盖二维码和个人信息。

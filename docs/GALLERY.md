@@ -4,17 +4,19 @@
 
 [项目首页](../README.md) · [官网画廊](https://halo-tv.pages.dev/#showcase) · [下载](https://halo-tv.pages.dev/#download)
 
-最新图集采集自 HaloTV 3.5 系列测试构建。原图为 1920 × 1080，点击可查看完整画面。
+当前图集包含 HaloTV 4.0 的桌面与设置，也收录儿童趣味答题和翻页时钟屏保的实机画面。点击可查看 1920 × 1080 原图。
 
-[![HaloTV 主桌面](../website/images/showcase/main.jpg)](../website/images/showcase/main.jpg)
+[![HaloTV 主桌面](../website/images/showcase/main-4.0.jpg)](../website/images/showcase/main-4.0.jpg)
 
-| 控制中心 | 桌面灵动岛设置 |
+| 控制中心 | HaloTV 设置 |
 | :---: | :---: |
-| [![控制中心](../website/images/showcase/control.jpg)](../website/images/showcase/control.jpg) | [![桌面灵动岛设置](../website/images/showcase/settings.jpg)](../website/images/showcase/settings.jpg) |
+| [![控制中心](../website/images/showcase/control-4.0.jpg)](../website/images/showcase/control-4.0.jpg) | [![HaloTV 设置](../website/images/showcase/settings-4.0.jpg)](../website/images/showcase/settings-4.0.jpg) |
 | **儿童模式 · 趣味答题** | **翻页时钟** |
 | [![儿童趣味答题](../website/images/showcase/quiz.jpg)](../website/images/showcase/quiz.jpg) | [![翻页时钟](../website/images/showcase/flip.jpg)](../website/images/showcase/flip.jpg) |
 | **在线静态壁纸库** | **在线动态壁纸库** |
-| [![在线静态壁纸](../website/images/showcase/wallpaper.jpg)](../website/images/showcase/wallpaper.jpg) | [![在线动态壁纸](../website/images/showcase/wallpaper-dynamic.jpg)](../website/images/showcase/wallpaper-dynamic.jpg) |
+| [![在线静态壁纸](../website/images/showcase/wallpaper-4.0.jpg)](../website/images/showcase/wallpaper-4.0.jpg) | [![在线动态壁纸](../website/images/showcase/wallpaper-dynamic-4.0.jpg)](../website/images/showcase/wallpaper-dynamic-4.0.jpg) |
+
+[![壁纸与屏保](../website/images/showcase/wallpaper-menu-4.0.jpg)](../website/images/showcase/wallpaper-menu-4.0.jpg)
 
 <details>
 <summary>此前的 3.5 Guard 截图</summary>
