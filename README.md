@@ -2,11 +2,11 @@
   <img src="website/images/brand/halotv.png" alt="HaloTV Logo" width="120" height="120">
   <h1>HaloTV</h1>
   <p><strong>你的电视，你的桌面。</strong></p>
-  <p>免费开源的 Android TV 桌面 · 3.6.1 正式版</p>
-  <p><a href="https://halo-tv.pages.dev/"><strong>官方网站</strong></a> · <a href="#夸克网盘下载"><strong>网盘下载</strong></a> · <a href="#下载与安装"><strong>下载与安装</strong></a> · <a href="docs/README.md">文档</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="docs/README.en.md">English</a></p>
+  <p>免费开源的 Android TV 桌面 · 4.0 正式版</p>
+  <p><a href="https://halo-tv.pages.dev/"><strong>官方网站</strong></a> · <a href="#夸克网盘下载"><strong>网盘下载</strong></a> · <a href="#下载与安装"><strong>下载与安装</strong></a> · <a href="HaloTV-4.0-source.zip"><strong>完整源码 ZIP</strong></a> · <a href="docs/README.md">文档</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="docs/README.en.md">English</a></p>
 </div>
 
-[![HaloTV 主桌面实拍，展示电视上的桌面快捷栏、玻璃 Dock 与音乐灵动岛](website/images/showcase/main.jpg)](website/images/showcase/main.jpg)
+[![HaloTV 主桌面实拍，展示桥梁壁纸、时钟、玻璃 Dock 与音乐灵动岛](website/images/showcase/main-4.0.jpg)](website/images/showcase/main-4.0.jpg)
 
 HaloTV 基于 [Aerial](https://github.com/pengchujin/aerial-tv) 二次开发，由 Null_ 整理发布。感谢原作者与所有开源贡献者，保留原版权和 [MIT 许可](LICENSE)。
 
@@ -36,11 +36,11 @@ HaloTV 基于 [Aerial](https://github.com/pengchujin/aerial-tv) 二次开发，�
 
 | 版本 | 适合的设备 | 官网下载 | GitHub 备用 |
 | :--- | :--- | :--- | :--- |
-| **Standard** | Android 5.0+，大多数电视优先尝试 | [APK](https://halo-tv.pages.dev/updates/HaloTV-3.6.1-standard.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v3.6.1-halo/HaloTV-3.6.1-standard.apk) |
-| **Guard** | Android 5.0+，可尝试用于限制第三方桌面的固件 | [APK](https://halo-tv.pages.dev/updates/HaloTV-3.6.1-guard.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v3.6.1-halo/HaloTV-3.6.1-guard.apk) |
-| **Lite** | Android 4.0+，老旧或低配置设备 | [APK](https://halo-tv.pages.dev/updates/HaloTV-3.6.1-lite.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v3.6.1-halo/HaloTV-3.6.1-lite.apk) |
+| **Standard** | Android 5.0+，大多数电视优先尝试 | [APK](https://halo-tv.pages.dev/updates/HaloTV-4.0-standard.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.0-halo/HaloTV-4.0-standard.apk) |
+| **Guard** | Android 5.0+，可尝试用于限制第三方桌面的固件 | [APK](https://halo-tv.pages.dev/updates/HaloTV-4.0-guard.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.0-halo/HaloTV-4.0-guard.apk) |
+| **Lite** | Android 4.0+，老旧或低配置设备 | [APK](https://halo-tv.pages.dev/updates/HaloTV-4.0-lite.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.0-halo/HaloTV-4.0-lite.apk) |
 
-[安装教程](INSTALL.md) · [3.6.1 正式版](https://github.com/Null9797/halo-tv/releases/tag/v3.6.1-halo) · [最新正式版](https://github.com/Null9797/halo-tv/releases/latest) · [SHA-256 校验值](docs/releases/SHA256SUMS-3.6.1.txt)
+[安装教程](INSTALL.md) · [4.0 正式版](https://github.com/Null9797/halo-tv/releases/tag/v4.0-halo) · [最新正式版](https://github.com/Null9797/halo-tv/releases/latest) · [SHA-256 校验值](docs/releases/SHA256SUMS-4.0.txt)
 
 电视端可通过「控制中心 → 软件更新」获取新版，优先从官网下载，失败时尝试 GitHub。Standard 和 Guard 使用同一个包名，二选一。Lite 使用独立包名，Android 5.0 及以上支持主动开启轻量桌面守护。
 
@@ -53,30 +53,19 @@ HaloTV 基于 [Aerial](https://github.com/pengchujin/aerial-tv) 二次开发，�
 
 ## 实机画面
 
-| 控制中心 | 桌面灵动岛设置 | 儿童趣味答题 |
+| 控制中心 | HaloTV 设置 | 儿童趣味答题 |
 | :---: | :---: | :---: |
-| [![控制中心](website/images/showcase/control.jpg)](website/images/showcase/control.jpg) | [![桌面灵动岛设置](website/images/showcase/settings.jpg)](website/images/showcase/settings.jpg) | [![儿童趣味答题](website/images/showcase/quiz.jpg)](website/images/showcase/quiz.jpg) |
+| [![控制中心](website/images/showcase/control-4.0.jpg)](website/images/showcase/control-4.0.jpg) | [![HaloTV 设置](website/images/showcase/settings-4.0.jpg)](website/images/showcase/settings-4.0.jpg) | [![儿童趣味答题](website/images/showcase/quiz.jpg)](website/images/showcase/quiz.jpg) |
 
-[全部实拍](docs/GALLERY.md) · [翻页时钟](website/images/showcase/flip.jpg) · [静态壁纸](website/images/showcase/wallpaper.jpg) · [动态壁纸](website/images/showcase/wallpaper-dynamic.jpg)
+[全部实拍](docs/GALLERY.md) · [壁纸与屏保](website/images/showcase/wallpaper-menu-4.0.jpg) · [翻页时钟](website/images/showcase/flip.jpg) · [静态壁纸](website/images/showcase/wallpaper-4.0.jpg) · [动态壁纸](website/images/showcase/wallpaper-dynamic-4.0.jpg)
 
 实机图集原图为 1920 × 1080，包含历次构建的画面。界面随电视和个人设置而异。
 
-## 3.6.1 更新内容
+## 4.0 更新内容
 
-### 新增功能
+重新整理了电视设置和手机扫码入口，新增头像、自定义问候语和儿童答题续看次数设置。优化了设置切换、图标加载、遥控器焦点与动态壁纸续播。
 
-- **儿童模式定时休息**　可分别设置每日总时长、单次观看时长和休息间隔。到达单次时长后，可选「强制休息」或继续使用「答题续看」。休息结束后自动解锁，单次时长或休息间隔设为 0 可关闭定时休息。电视和手机管理页均可设置。 [#82](https://github.com/Null9797/halo-tv/issues/82)
-
-### 修复与优化
-
-- **天气更易读**　突出当前温度，分开显示最高和最低温。自动定位匹配到城市后，城市名称和预报使用同一地点的坐标。 [#92](https://github.com/Null9797/halo-tv/issues/92)
-- **本地视频壁纸**　启用壁纸声音时，等待首帧就绪后再出声。康佳 V560 冷开机的音量表现待原机复测。 [#84](https://github.com/Null9797/halo-tv/issues/84)
-- **遥控器焦点**　打开设置时聚焦当前分类，首个选项按左键回到分类。改善信号源设置、隐藏应用与控制中心返回时的焦点，以及 PIN 面板和长应用文件夹的方向键操作。 [Aerial #1766](https://github.com/pengchujin/aerial-tv/issues/1766) · [Aerial #1748](https://github.com/pengchujin/aerial-tv/issues/1748)
-- **动态壁纸与待机**　改善待机后的播放恢复，取帧按设备能力选择路径，减少重复读帧。 [Aerial #1759](https://github.com/pengchujin/aerial-tv/issues/1759) · [Aerial #1789](https://github.com/pengchujin/aerial-tv/issues/1789)
-- **音量与电视兼容**　收到音量键松手事件时取消待执行的连调，并记录按键诊断。优化开机守护和信号源回退顺序，补充部分创维、TCL 和国美固件的兼容路径。 [Aerial #1783](https://github.com/pengchujin/aerial-tv/issues/1783) · [Aerial #1787](https://github.com/pengchujin/aerial-tv/issues/1787) · [Aerial #1712](https://github.com/pengchujin/aerial-tv/issues/1712)
-- **Lite**　改善旧显卡的时钟数字显示。跨日后会继续检查尚未更新的每日壁纸。 [Aerial #1658](https://github.com/pengchujin/aerial-tv/issues/1658) · [Aerial #1750](https://github.com/pengchujin/aerial-tv/issues/1750)
-
-Standard / Guard 内部号 `294`，Lite `139`。 [完整更新说明](docs/releases/RELEASE-3.6.1.md) · [累计更新记录](RELEASE_NOTES.md) · [构建验证](docs/releases/VERIFICATION-3.6.1.json)
+Standard / Guard 内部号 `315`，Lite `160`。 [完整 137 条更新说明](docs/releases/RELEASE-4.0.md) · [累计更新记录](RELEASE_NOTES.md) · [构建验证](docs/releases/VERIFICATION-4.0.json)
 
 ## 安装帮助与问题反馈
 
@@ -84,7 +73,7 @@ Standard / Guard 内部号 `294`，Lite `139`。 [完整更新说明](docs/relea
 
 独立版可以与 Aerial 共存，权限与数据各自独立。同一时间建议只启用一个桌面守护。旧包无法通过独立版覆盖，3.2.4 起移除了旧版配置导入。默认桌面、开机启动和守护效果由厂商固件与授权共同决定。
 
-先查阅 [现有 GitHub Issues](https://github.com/Null9797/halo-tv/issues)，再 [提交问题](https://github.com/Null9797/halo-tv/issues/new?template=bug_report.yml)。请附上电视型号、Android 版本、HaloTV 版本、安装类型和复现步骤。
+先查阅 [现有 GitHub Issues](https://github.com/Null9797/halo-tv/issues)，再 [提交问题或功能建议](https://github.com/Null9797/halo-tv/issues/new/choose)。请附上电视型号、Android 版本、HaloTV 版本、安装类型和复现步骤。
 
 ## 开源与致谢
 
@@ -92,4 +81,4 @@ Standard / Guard 内部号 `294`，Lite `139`。 [完整更新说明](docs/relea
 - Bing 壁纸归档由 [YanGN](https://github.com/ygnstudio/bing_wallpaper_archive) 提供。在线媒体目录参考 [Aerial Views](https://github.com/theothernt/AerialViews)，视频来自 Apple。媒体版权归各权利人所有。
 - HaloTV 与 Aerial 原作者、Apple 或电视厂商无隶属或背书关系。
 
-[3.6.1 完整应用源码](https://github.com/Null9797/halo-tv/releases/download/v3.6.1-halo/HaloTV-3.6.1-source.zip) · [全部历史版本](https://github.com/Null9797/halo-tv/releases)
+[完整应用源码 ZIP（仓库）](HaloTV-4.0-source.zip) · [完整应用源码 ZIP（Release）](https://github.com/Null9797/halo-tv/releases/download/v4.0-halo/HaloTV-4.0-source.zip) · [贡献说明](CONTRIBUTING.md) · [全部历史版本](https://github.com/Null9797/halo-tv/releases)
