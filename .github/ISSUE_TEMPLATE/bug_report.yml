@@ -1,12 +1,17 @@
 name: 问题反馈 / Bug report
-description: 报告 HaloTV 的安装、桌面守护、壁纸或其他使用问题
+description: |-
+  报告 HaloTV 的安装、桌面守护、壁纸或其他使用问题
+  Report a problem with HaloTV installation, launcher guard, wallpapers, or other features.
 title: "[问题] "
 body:
   - type: markdown
     attributes:
       value: |
-        请先搜索 [现有 Issues](https://github.com/Null9797/halo-tv/issues)，同样的问题可以在已有帖子下补充。
-        此处公开可见。分享截图或日志前，请遮掉 IP、二维码、账号、密码和其他个人信息。
+        请先搜索 [现有 Issues](https://github.com/Null9797/halo-tv/issues)，同样的问题可以在已有帖子下补充。\
+        Search [existing issues](https://github.com/Null9797/halo-tv/issues) first. If someone has reported the same problem, add your details to that issue.
+
+        此处公开可见。分享截图或日志前，请遮掉 IP、二维码、账号、密码和其他个人信息。\
+        Issues are public. Redact IP addresses, QR codes, account details, passwords, and any other personal information before sharing screenshots or logs.
   - type: input
     id: model
     attributes:
@@ -39,7 +44,9 @@ body:
     id: reproduction
     attributes:
       label: 复现步骤及实际表现 / Steps and actual result
-      description: 请写清楚从哪个页面开始、按了什么键，以及每次都会发生还是偶尔发生。
+      description: |-
+        请写清楚从哪个页面开始、按了什么键，以及每次都会发生还是偶尔发生。
+        Describe the page you started on, the buttons you pressed, and whether the issue occurs every time or only occasionally.
     validations:
       required: true
   - type: textarea
@@ -50,4 +57,6 @@ body:
     id: evidence
     attributes:
       label: 截图、录屏或日志 / Screenshots or logs
-      description: 可选。上传前请检查截图和日志是否含个人信息。
+      description: |-
+        可选。上传前请检查截图和日志是否含个人信息。
+        Optional. Check screenshots and logs for personal information before uploading.

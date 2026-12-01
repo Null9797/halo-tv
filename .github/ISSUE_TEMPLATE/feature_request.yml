@@ -1,22 +1,30 @@
 name: 功能建议 / Feature request
-description: 提议 HaloTV 的新功能或使用体验改进
+description: |-
+  提议 HaloTV 的新功能或使用体验改进
+  Suggest a new HaloTV feature or an improvement to the current experience.
 title: "[建议] "
 body:
   - type: markdown
     attributes:
-      value: 请先查阅 [现有 Issues](https://github.com/Null9797/halo-tv/issues)。已有同类建议时，可以在原帖补充你的使用场景。
+      value: |
+        请先查阅 [现有 Issues](https://github.com/Null9797/halo-tv/issues)。已有同类建议时，可以在原帖补充你的使用场景。\
+        Search [existing issues](https://github.com/Null9797/halo-tv/issues) first. If a similar suggestion already exists, add your use case to that issue.
   - type: textarea
     id: use_case
     attributes:
       label: 使用场景 / Use case
-      description: 你在哪里遇到了什么不便？目前怎样完成这个操作？
+      description: |-
+        你在哪里遇到了什么不便？目前怎样完成这个操作？
+        What were you trying to do when you ran into this problem? How do you do it today?
     validations:
       required: true
   - type: textarea
     id: requested_behavior
     attributes:
       label: 期望的功能 / Requested behavior
-      description: 希望在哪里找到这个功能？用遥控器或手机操作时，理想结果是什么？
+      description: |-
+        希望在哪里找到这个功能？用遥控器或手机操作时，理想结果是什么？
+        Where would you expect to find this feature? What should happen when you use the remote or your phone?
     validations:
       required: true
   - type: input
@@ -28,4 +36,6 @@ body:
     id: examples
     attributes:
       label: 补充说明 / Additional context
-      description: 可附示意图或参考链接。上传截图前请遮盖二维码和个人信息。
+      description: |-
+        可附示意图或参考链接。上传截图前请遮盖二维码和个人信息。
+        You can attach a mockup or a reference link. Redact QR codes and personal information before uploading screenshots.
