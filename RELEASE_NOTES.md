@@ -1,3 +1,11 @@
+# HaloTV 4.1 正式版
+
+更新桌面守护设置、手机排序同步、儿童观看规则、按键音和屏保轮播。
+
+[4.1 更新说明](docs/releases/RELEASE-4.1.md) · [4.1 Release](https://github.com/Null9797/halo-tv/releases/tag/v4.1-halo) · [SHA-256](docs/releases/SHA256SUMS-4.1.txt)
+
+---
+
 # HaloTV 4.0 正式版
 
 4.0 更新了电视设置、手机扫码、桌面个性化与家庭模式，并改善了遥控器焦点、图标加载和动态壁纸续播。
