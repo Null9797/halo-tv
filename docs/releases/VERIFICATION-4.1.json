@@ -1,0 +1,62 @@
+{
+  "version": "4.1",
+  "buildBaseline": "HaloTV 4.0 tests 316 / 161",
+  "source": {
+    "file": "HaloTV-4.1-source.zip",
+    "files": 875,
+    "sha256": "c54a6ca6d525aa00d6cd6164a8b1620ea820f64c55909b34d78373954fe1d188"
+  },
+  "licenseSha256": "beec10d13339c1f67aee212ab0e9f4cc465083baef070aae73148565de5ce3e7",
+  "unitTests": 1915,
+  "liteLintErrors": 0,
+  "packages": {
+    "standard": {
+      "applicationId": "app.halotv.launcher",
+      "versionCode": 317,
+      "versionName": "4.1",
+      "minSdk": 21,
+      "edition": "standard",
+      "signingCertificateSha256": "ed28a19770dac5f926e7adf27224f05dd07d1a6dd54af89fc663bbcf102c41dd",
+      "signingSchemes": [
+        "v1",
+        "v2"
+      ],
+      "filename": "HaloTV-4.1-standard.apk",
+      "sha256": "10cff4e3dd78cd6dd5cb8c64eb1d47f44c829ef80f367542ff2b120b00df3f19",
+      "bytes": 5973165,
+      "unitTests": 841
+    },
+    "guard": {
+      "applicationId": "app.halotv.launcher",
+      "versionCode": 317,
+      "versionName": "4.1",
+      "minSdk": 21,
+      "edition": "guard",
+      "signingCertificateSha256": "ed28a19770dac5f926e7adf27224f05dd07d1a6dd54af89fc663bbcf102c41dd",
+      "signingSchemes": [
+        "v1",
+        "v2"
+      ],
+      "filename": "HaloTV-4.1-guard.apk",
+      "sha256": "d58aaa0e8f7c8ba741800ecd2ea449339b2c4702c9e59509f7ea120355f78122",
+      "bytes": 5972863,
+      "unitTests": 841
+    },
+    "lite": {
+      "applicationId": "app.halotv.launcher.lite",
+      "versionCode": 162,
+      "versionName": "4.1",
+      "minSdk": 14,
+      "edition": "lite",
+      "signingCertificateSha256": "ed28a19770dac5f926e7adf27224f05dd07d1a6dd54af89fc663bbcf102c41dd",
+      "signingSchemes": [
+        "v1",
+        "v2"
+      ],
+      "filename": "HaloTV-4.1-lite.apk",
+      "sha256": "72ef7355d17ec0f3b883428b2ad22969dd37fc469cd903ea0036708d6b09a727",
+      "bytes": 2518706,
+      "unitTests": 233
+    }
+  }
+}
