@@ -1,84 +1,54 @@
-<div align="center">
-  <img src="website/images/brand/halotv.png" alt="HaloTV Logo" width="120" height="120">
-  <h1>HaloTV</h1>
-  <p><strong>你的电视，你的桌面。</strong></p>
-  <p>免费开源的 Android TV 桌面 · 4.1 正式版</p>
-  <p><a href="https://halo-tv.pages.dev/"><strong>官方网站</strong></a> · <a href="#夸克网盘下载"><strong>网盘下载</strong></a> · <a href="#下载与安装"><strong>下载与安装</strong></a> · <a href="HaloTV-4.1-source.zip"><strong>完整源码 ZIP</strong></a> · <a href="docs/README.md">文档</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="docs/README.en.md">English</a></p>
-</div>
+<img src="../website/images/brand/halotv.png" alt="HaloTV Logo" width="72" height="72">
 
-[![HaloTV 主桌面实拍，展示桥梁壁纸、时钟、玻璃 Dock 与音乐灵动岛](website/images/showcase/main-4.0.jpg)](website/images/showcase/main-4.0.jpg)
+# HaloTV 文档
 
-HaloTV 基于 [Aerial](https://github.com/pengchujin/aerial-tv) 二次开发，由 Null_ 整理发布。感谢原作者与所有开源贡献者，保留原版权和 [MIT 许可](LICENSE)。
+[项目首页](../README.md) · [官方网站](https://halo-tv.pages.dev/) · [实机画廊](GALLERY.md) · [English](README.en.md)
 
-<a name="下载"></a>
+| 我想做什么 | 从这里开始 |
+| :--- | :--- |
+| 下载或安装 HaloTV | [4.1 正式版](https://github.com/Null9797/halo-tv/releases/latest) · [安装教程](../INSTALL.md) |
+| 设置桌面守护 | [守护诊断工具](HALO_GUARD_TOOL.md) · [官网更新与守护指引](https://halo-tv.pages.dev/help/update-and-setup.html) |
+| 查询兼容性或反馈问题 | [常见问题](../FAQ.md) · [GitHub Issues](https://github.com/Null9797/halo-tv/issues) |
+| 校验安装包、查看构建结果 | [4.1 校验值](releases/SHA256SUMS-4.1.txt) · [构建验证](releases/VERIFICATION-4.1.json) · [最新校验值](../SHA256SUMS.txt) |
 
-## 下载与安装
+## 版本记录
 
-### 夸克网盘下载
+[4.1 完整源码 ZIP](../HaloTV-4.1-source.zip) · [贡献说明](../CONTRIBUTING.md)
 
-[打开夸克网盘分享](https://pan.quark.cn/s/96c264d59e08) · [到官网一键复制分享内容](https://halo-tv.pages.dev/#quark-download)
+[4.1 更新说明](releases/RELEASE-4.1.md) · [累计更新记录](../RELEASE_NOTES.md) · [历史安装包、源码和校验文件](https://github.com/Null9797/halo-tv/releases)
 
-```text
-我用夸克网盘给你分享了「HaloTV 电视桌面软件」，点击链接或复制整段内容，打开「夸克APP」即可获取。
-/~6e093cYlwa~:/
-链接：https://pan.quark.cn/s/96c264d59e08
-```
+<details>
+<summary>历史版本文档</summary>
 
-1. 复制上方整段分享内容，打开夸克 App 查看。也可以直接打开分享页。
-2. 登录后选择 Standard、Guard 或 Lite，保存到自己的网盘。
-3. 从网盘下载 APK，按[安装教程](INSTALL.md)安装到电视。
+- 4.0 · [更新说明](releases/RELEASE-4.0.md) · [校验值](releases/SHA256SUMS-4.0.txt) · [构建验证](releases/VERIFICATION-4.0.json)
+- 3.6.1 · [更新说明](releases/RELEASE-3.6.1.md) · [校验值](releases/SHA256SUMS-3.6.1.txt) · [构建验证](releases/VERIFICATION-3.6.1.json)
+- 3.6 · [更新说明](releases/RELEASE-3.6.md) · [校验值](releases/SHA256SUMS-3.6.txt) · [构建验证](releases/VERIFICATION-3.6.json)
+- 3.3.7 · [3.3.7 更新说明](releases/RELEASE-3.3.7.md) · [3.3.7 文件校验值](releases/SHA256SUMS-3.3.7.txt) · [3.3.7 构建验证](releases/VERIFICATION-3.3.7.json)
+- 3.3.6 · [3.3.6 更新说明](releases/RELEASE-3.3.6.md) · [3.3.6 文件校验值](releases/SHA256SUMS-3.3.6.txt) · [3.3.6 构建验证](releases/VERIFICATION-3.3.6.json)
+- 3.3.5 · [3.3.5.2 更新说明](releases/RELEASE-3.3.5.1.md) · [3.3.5 文件校验值](releases/SHA256SUMS-3.3.5.1.txt) · [3.3.5 构建验证](releases/VERIFICATION-3.3.5.1.json)
+- 3.3.4 · [3.3.4 更新说明](releases/RELEASE-3.3.4.md) · [3.3.4 文件校验值](releases/SHA256SUMS-3.3.4.txt) · [3.3.4 构建验证](releases/VERIFICATION-3.3.4.json)
+- 3.3.3 · [3.3.3 更新说明](releases/RELEASE-3.3.3.md) · [3.3.3 文件校验值](releases/SHA256SUMS-3.3.3.txt)
+- 3.3.2 · [3.3.2 全新静态欢迎页正式发布](releases/RELEASE-3.3.2.md) · [3.3.2 文件校验值](releases/SHA256SUMS-3.3.2.txt)
+- 3.3.1 · [3.3.1 公告与反馈正式发布](releases/RELEASE-3.3.1.md) · [3.3.1 文件校验值](releases/SHA256SUMS-3.3.1.txt)
+- 3.3 · [3.3 正式发布说明](releases/RELEASE-3.3.md) · [3.3 文件校验值](releases/SHA256SUMS-3.3.txt)
+- 3.2.7 · [3.2.7 正式发布说明](releases/RELEASE-3.2.7.md) · [3.2.7 文件校验值](releases/SHA256SUMS-3.2.7.txt)
+- 3.2.6 · [3.2.6 正式发布说明](releases/RELEASE-3.2.6.md) · [3.2.6 文件校验值](releases/SHA256SUMS-3.2.6.txt)
+- 3.2.5 · [3.2.5 正式发布说明](releases/RELEASE-3.2.5.md) · [3.2.5 文件校验值](releases/SHA256SUMS-3.2.5.txt)
+- 3.2.4 · [3.2.4 正式发布说明](releases/RELEASE-3.2.4.md) · [3.2.4 正式包校验值](releases/SHA256SUMS-3.2.4.txt)
+- 3.2.3 · [3.2.3 儿童答题与 Lite 信号源兼容修复](releases/RELEASE-3.2.3.md)
+- 3.2.2 · [3.2.2 独立版迁移与守护交接修复](releases/RELEASE-3.2.2.md)
+- 3.2.1 · [3.2.1 更新说明](releases/RELEASE-3.2.1.md)
+- 3.2 · [3.2 更新说明](releases/RELEASE-3.2.md)
+- 3.1.2 · [3.1.2 更新说明](releases/RELEASE-3.1.2.md)
+- 3.1.1 · [3.1.1 更新说明](releases/RELEASE-3.1.1.md)
 
-保留原分享链接，之后可回去查看已上传的新版。转存前先核对 APK 版本，网盘尚未更新时可用下方直链下载当前正式版。
+</details>
 
-### 官网与 GitHub 直链
+## 维护资料
 
-首次安装可按设备选择。已在使用独立版时，选择相同类型覆盖安装即可保留设置。
+- [来源与开源致谢](NOTICE.md)
+- [守护可靠性复审](HALO_GUARD_RELIABILITY_REVIEW.md)
+- [旧包名迁移历史资料](../MIGRATION-3.1.md)（适用于 3.2.3 及更早版本）
+- [3.1 迁移公告的历史说明](HALO-REMOTE-ANNOUNCEMENTS.md)
 
-| 版本 | 适合的设备 | 官网下载 | GitHub 备用 |
-| :--- | :--- | :--- | :--- |
-| **Standard** | Android 5.0+，大多数电视优先尝试 | [APK](https://halo-tv.pages.dev/updates/HaloTV-4.1-standard.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.1-halo/HaloTV-4.1-standard.apk) |
-| **Guard** | Android 5.0+，可尝试用于限制第三方桌面的固件 | [APK](https://halo-tv.pages.dev/updates/HaloTV-4.1-guard.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.1-halo/HaloTV-4.1-guard.apk) |
-| **Lite** | Android 4.0+，老旧或低配置设备 | [APK](https://halo-tv.pages.dev/updates/HaloTV-4.1-lite.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.1-halo/HaloTV-4.1-lite.apk) |
-
-[安装教程](INSTALL.md) · [4.1 正式版](https://github.com/Null9797/halo-tv/releases/tag/v4.1-halo) · [最新正式版](https://github.com/Null9797/halo-tv/releases/latest) · [SHA-256 校验值](docs/releases/SHA256SUMS-4.1.txt)
-
-电视端可通过「控制中心 → 软件更新」获取新版，优先从官网下载，失败时尝试 GitHub。Standard 和 Guard 使用同一个包名，二选一。Lite 使用独立包名，Android 5.0 及以上支持主动开启轻量桌面守护。
-
-## 日常体验
-
-- **桌面灵动岛**（Standard / Guard）显示后台音乐、手机上传与更新进度，可设在左下、顶部居中或右上。
-- **自定义桌面**提供玻璃 Dock、两种图标圆弧、焦点样式、时钟天气及壁纸与屏保设置。
-- **遥控器与家人使用**支持快捷控制中心、儿童名单与趣味答题、长辈大图标和休息提醒。
-- **手机与电视互联**可在同一网络下扫码设置、传输媒体或推送通过校验的更新包。
-
-## 实机画面
-
-| 控制中心 | HaloTV 设置 | 儿童趣味答题 |
-| :---: | :---: | :---: |
-| [![控制中心](website/images/showcase/control-4.0.jpg)](website/images/showcase/control-4.0.jpg) | [![HaloTV 设置](website/images/showcase/settings-4.0.jpg)](website/images/showcase/settings-4.0.jpg) | [![儿童趣味答题](website/images/showcase/quiz.jpg)](website/images/showcase/quiz.jpg) |
-
-[全部实拍](docs/GALLERY.md) · [壁纸与屏保](website/images/showcase/wallpaper-menu-4.0.jpg) · [翻页时钟](website/images/showcase/flip.jpg) · [静态壁纸](website/images/showcase/wallpaper-4.0.jpg) · [动态壁纸](website/images/showcase/wallpaper-dynamic-4.0.jpg)
-
-实机图集原图为 1920 × 1080，包含历次构建的画面。界面随电视和个人设置而异。
-
-## 4.1 更新内容
-
-桌面守护设置分开显示默认桌面与服务状态，移除了「导出诊断信息」入口。同步修复手机修改 Dock 顺序后电视未及时更新的问题，调整了儿童观看规则、按键音默认值和屏保轮播。
-
-Standard / Guard 内部号 `317`，Lite `162`。[4.1 更新说明](docs/releases/RELEASE-4.1.md) · [累计更新记录](RELEASE_NOTES.md) · [构建验证](docs/releases/VERIFICATION-4.1.json)
-
-## 安装帮助与问题反馈
-
-[常见问题](FAQ.md) · [守护诊断工具](docs/HALO_GUARD_TOOL.md) · [文档目录](docs/README.md) · [官网更新与守护指引](https://halo-tv.pages.dev/help/update-and-setup.html)
-
-独立版可以与 Aerial 共存，权限与数据各自独立。同一时间建议只启用一个桌面守护。旧包无法通过独立版覆盖，3.2.4 起移除了旧版配置导入。默认桌面、开机启动和守护效果由厂商固件与授权共同决定。
-
-先查阅 [现有 GitHub Issues](https://github.com/Null9797/halo-tv/issues)，再 [提交问题或功能建议](https://github.com/Null9797/halo-tv/issues/new/choose)。请附上电视型号、Android 版本、HaloTV 版本、安装类型和复现步骤。
-
-## 开源与致谢
-
-- 上游为 [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv)。请参阅 [LICENSE](LICENSE) 和 [NOTICE](docs/NOTICE.md)。
-- Bing 壁纸归档由 [YanGN](https://github.com/ygnstudio/bing_wallpaper_archive) 提供。在线媒体目录参考 [Aerial Views](https://github.com/theothernt/AerialViews)，视频来自 Apple。媒体版权归各权利人所有。
-- HaloTV 与 Aerial 原作者、Apple 或电视厂商无隶属或背书关系。
-
-[完整应用源码 ZIP（仓库）](HaloTV-4.1-source.zip) · [完整应用源码 ZIP（Release）](https://github.com/Null9797/halo-tv/releases/download/v4.1-halo/HaloTV-4.1-source.zip) · [贡献说明](CONTRIBUTING.md) · [全部历史版本](https://github.com/Null9797/halo-tv/releases)
+安装包、完整应用源码和校验文件随各版本发布。应用源码使用 `HaloTV-版本号-source.zip` 文件名。更新与公告路径服务于电视端，应保留原有地址和兼容数据格式。
