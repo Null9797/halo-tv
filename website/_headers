@@ -20,3 +20,12 @@
   X-Frame-Options: DENY
   X-Robots-Tag: noindex, nofollow
   Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+
+/assistant/update.json
+  Cache-Control: no-store, max-age=0
+  Content-Type: application/json; charset=utf-8
+/assistant/*.apk
+  Content-Type: application/vnd.android.package-archive
+  Cache-Control: public, max-age=0, must-revalidate
+/updates/version.txt
+  Cache-Control: no-store, max-age=0
