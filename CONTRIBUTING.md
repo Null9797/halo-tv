@@ -4,7 +4,7 @@
 
 ## 本地构建
 
-从仓库主页下载 [完整应用源码 ZIP](HaloTV-4.1-source.zip)，解压后按包内 README 配置 JDK 17 和 Android SDK 36。下载和构建的源码版本请在 PR 中注明。
+从仓库主页下载 [完整应用源码 ZIP](HaloTV-4.2-source.zip)，解压后按包内 README 配置 JDK 17 和 Android SDK 36。下载和构建的源码版本请在 PR 中注明。
 
 ```sh
 ./gradlew :app:assembleStandardRelease :app:assembleGuardRelease :lite:assembleRelease
