@@ -1,0 +1,54 @@
+{
+  "version": "4.2",
+  "buildBaseline": "346 / 188",
+  "tv": {
+    "standard": {
+      "package": "app.halotv.launcher",
+      "code": 346,
+      "version": "4.2",
+      "minSdk": 21,
+      "certificate": "ed28a19770dac5f926e7adf27224f05dd07d1a6dd54af89fc663bbcf102c41dd",
+      "tests": 866,
+      "sha256": "1fddd53a14d40a97a17662e8733a678de025a8275c73b221847cf211b0d58f1c",
+      "bytes": 6113767
+    },
+    "guard": {
+      "package": "app.halotv.launcher",
+      "code": 346,
+      "version": "4.2",
+      "minSdk": 21,
+      "certificate": "ed28a19770dac5f926e7adf27224f05dd07d1a6dd54af89fc663bbcf102c41dd",
+      "tests": 866,
+      "sha256": "b22b601c68bbfa687959efb558691cf2f44433f2f3f6d230efa3d60b1ad0cef6",
+      "bytes": 6111936
+    },
+    "lite": {
+      "package": "app.halotv.launcher.lite",
+      "code": 188,
+      "version": "4.2",
+      "minSdk": 14,
+      "certificate": "ed28a19770dac5f926e7adf27224f05dd07d1a6dd54af89fc663bbcf102c41dd",
+      "tests": 252,
+      "sha256": "fccc1ad6510209f1735ba48209fc0dd52757cb03f97a12c6b6d1905b0c62a1aa",
+      "bytes": 2608524
+    }
+  },
+  "tvSource": {
+    "files": 928,
+    "sha256": "b1a28e100bef34ab1c33bfd1bf453cd4809b93f49e40a868d72559ab53af020e"
+  },
+  "assistant": {
+    "package": "app.halotv.assistant",
+    "code": 8,
+    "version": "1.0",
+    "minSdk": 26,
+    "certificate": "5e0b16ba9589063a0c14e14958df36baad0b1fcc40c7bf4ff13ea29d6b744c43",
+    "tests": 35,
+    "sha256": "1393eed978a21ea1ebf99ca6883ac74cc7a2ab6ce488a262513b5b70adeb87cf",
+    "bytes": 10431850
+  },
+  "assistantSource": {
+    "files": 94,
+    "sha256": "70242b4abddf5a56da5222f4323dc07d3cbaafb412ef3f9fab7fbe800783e494"
+  }
+}
