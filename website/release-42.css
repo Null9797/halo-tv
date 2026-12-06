@@ -47,3 +47,16 @@
   .release-42 .navigation a{font-size:12px;min-height:34px}
   .release-42 .launch-copy h1{font-size:44px}
 }
+
+.launch-download {
+  display: inline-grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  max-width: 100%;
+}
+.launch-quark {
+  min-height: 42px;
+  background: #13223a;
+  border-color: #445f81;
+  color: #d9ebff;
+}
