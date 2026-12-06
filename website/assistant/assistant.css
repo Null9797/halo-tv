@@ -20,3 +20,5 @@
 .assistant-help details summary {font-weight:640;cursor:pointer}
 .assistant-help details p{line-height:1.65}
 @media(max-width:650px){.assistant-split{grid-template-columns:1fr}.assistant-steps{grid-template-columns:1fr;gap:10px}.assistant-demo{width:min(61%,250px)}}
+@media(max-width:430px){.assistant-hero .wrap,.assistant-help{width:calc(100% - 34px)}}
+.header-inner-compact{grid-template-columns:1fr auto}
