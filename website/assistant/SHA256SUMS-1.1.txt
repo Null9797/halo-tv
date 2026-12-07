@@ -1,0 +1,3 @@
+13ee2691270dc34d41083f14c246b7a49c872359d10dac8ff03d095dc4781c08  HaloTV-Mobile-Assistant-1.1-source.zip
+dd92e18d03bbc5ccb14fca0a279b9e1cddf737054897d22904a5f8d138b76c28  HaloTV-Mobile-Assistant-1.1.apk
+35cdc58b1c4150f9164e48f6274d979954ed0011b6fa211a94daaec519098367  update.json

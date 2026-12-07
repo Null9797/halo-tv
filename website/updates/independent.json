@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "version": "4.2",
+  "version": "4.2.1",
   "distribution": "independent",
-  "notes": "# HaloTV 4.2 正式版\n\n## 新增功能\n\n- **更简洁的桌面信息**。时钟可放在左侧、居中或移入状态栏。天气新增「简洁显示」，只显示位置、天气图标和当前温度，对应 [#92](https://github.com/Null9797/halo-tv/issues/92) 的显示建议。桌面右上角可显示实时网速和可用运存。\n- **头像与问候语**。设置左上角新增统一入口，可分别开关，通过手机上传头像或修改问候语。头像跟随问候语或状态栏时钟。\n- **低亮翻页时钟与屏保轮播**。翻页时钟可使用低亮灰字。在线图片、在线视频屏保可按指定间隔切换。本地照片和视频屏保可以从指定部分素材播放。\n- **本地视频壁纸按文件名轮播**。新增按文件名排序，支持 1、2、10 等自然顺序，对应 [#116](https://github.com/Null9797/halo-tv/issues/116)。\n- **全新儿童题库**。替换原有内置题库，收录 5,077 道题。手机扫码导入更方便，延续 [#33](https://github.com/Null9797/halo-tv/issues/33) 的自定义题库需求。后续计划定期更新。\n- **桌面灵动岛音乐卡片**。音乐播放时展示频谱动画，确认键展开播放卡片，可切歌或暂停，动画只在灵动岛区域刷新。\n- **HaloTV 手机助手 1.0**。安卓手机可连接同一家庭网络中的电视，从官网选择版别、验证并安装官方 APK，查看桌面守护状态，也可按需恢复原厂桌面。手机版最低 Android 8.0。\n\n## 优化与修复\n\n- **控制中心与设置**。控制中心采用大圆弧按钮和渐隐毛玻璃，打开时保留底栏原宽、时钟和头像。修正音量、亮度调整的焦点轮廓。独立设置使用纯黑背景、独立选项底栏和栏目说明。\n- **壁纸与屏保页面**。在线与本地素材改为独立入口，进入相应页面再选择素材和切换间隔。修正入口图片圆角、导航对齐与暂无素材提示。动态壁纸的资源消耗提示更明确。\n- **手机扫码设置**。恢复 3.6 的连接地址与二维码格式，统一各入口的扫码行为，移除「重置手机连接」，同步手机设置页的新版选项。涉及 [#82](https://github.com/Null9797/halo-tv/issues/82) 报告中的扫码问题。\n- **儿童模式中断**。到点时先尝试退出前台观看应用、返回 HaloTV 桌面，再显示休息或答题页。系统是否允许停止旧应用因固件而异。对应 [#82](https://github.com/Null9797/halo-tv/issues/82) 的休息时仍有声音反馈。\n- **遥控与性能**。减少打开桌面弹窗、切换焦点时的重复绘制，优化返回桌面的视频画面过渡。电源菜单无法调用时说明守护状态或固件限制，关联 [#121](https://github.com/Null9797/halo-tv/issues/121)。\n- **长虹 D6U 系统设置**。针对 Android 8 固件加入系统设置主面板的兼容参数。信号源与亮度仍依实际固件支持情况，关联 [#64](https://github.com/Null9797/halo-tv/issues/64)。\n- **守护状态提示**。待机后检测到无障碍守护权限不可用时，给出相应提示。小米固件停止第三方进程并清除授权的问题仍需同机复测，关联 [#120](https://github.com/Null9797/halo-tv/issues/120)。\n\n## 需要原机复测\n\n- [#82](https://github.com/Null9797/halo-tv/issues/82) 休息后是否继续播放背景声音，以及手机扫码能否正常连接。\n- [#103](https://github.com/Null9797/halo-tv/issues/103)、[#108](https://github.com/Null9797/halo-tv/issues/108) 海信电视滑条读数变化而实际音量不变。\n- [#110](https://github.com/Null9797/halo-tv/issues/110)、[#122](https://github.com/Null9797/halo-tv/issues/122) QQ 音乐和网易云音乐的后台播放、媒体会话识别和通知使用权表现。\n- [#118](https://github.com/Null9797/halo-tv/issues/118) 小米电视视频屏保黑屏。请区分本地视频和在线视频，并注明视频格式。\n\n## 下载与升级\n\nStandard 和 Guard 的内部版本号为 346，Lite 为 188，显示版本均为 4.2。部分功能仅在 Standard 和 Guard 提供。已安装独立版的用户可在电视打开「控制中心 → 软件更新 → 检查更新」，或用相同版别的安装包覆盖升级。\n\n首次安装可使用手机助手、U 盘或电脑端 AI 指令。[官网与下载](https://halo-tv.pages.dev/#download) · [安装指南](https://github.com/Null9797/halo-tv/blob/main/INSTALL.md) · [手机助手 1.0](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.0)\n\n附件提供三版签名 APK、对应完整源码和 SHA-256 校验值。HaloTV 基于 Aerial 二次开发，保留原版权和 MIT 许可。\n",
+  "notes": "# HaloTV 4.2.1 正式版\n\n## 新增与调整\n\n- **运存信息三档**。默认简洁显示，仍在桌面右上角显示；详细档在天气下方显示运存剩余和存储剩余，也可关闭。\n- **默认开启网速显示**。三个版本的新装默认开启，已保存的显示选择会保留。\n\n## 修复\n\n- **视频画面过渡**。动态壁纸切入视频屏保、退出软件回桌面、在线视频屏保换片时优先保留画面。在线视频换片不再主动盖黑。小米等机型的黑屏反馈仍请在真机复测，关联 [#118](https://github.com/Null9797/halo-tv/issues/118)。\n- **遥控器焦点**。本地视频和照片入口聚焦第一项，从轮播顺序向左回到视频，从「应用与底栏」右侧底部向左回到原栏目。设置选项弹卡支持方向键上下选择。\n- **返回键退出**。移除页面独立的「关闭」按钮。\n\n## 下载与升级\n\nStandard / Guard 构建号 348，Lite 构建号 190。已有独立版可在电视「控制中心 → 软件更新」检查，或覆盖安装相同版别。标准版和守护版支持动态桌面壁纸和在线视频屏保。\n\n[官网与下载](https://halo-tv.pages.dev/#download) · [手机助手 1.1](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.1) · [安装教程](https://github.com/Null9797/halo-tv/blob/main/INSTALL.md)\n",
   "packages": {
     "standard": {
-      "versionCode": 346,
+      "versionCode": 348,
       "minSdk": 21,
-      "sha256": "1fddd53a14d40a97a17662e8733a678de025a8275c73b221847cf211b0d58f1c",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.2-halo/HaloTV-4.2-standard.apk"
+      "sha256": "9243e6b4703e349e9d26a22a40d351e2367e44d67e628d451eb59131355fcd85",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-standard.apk"
     },
     "guard": {
-      "versionCode": 346,
+      "versionCode": 348,
       "minSdk": 21,
-      "sha256": "b22b601c68bbfa687959efb558691cf2f44433f2f3f6d230efa3d60b1ad0cef6",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.2-halo/HaloTV-4.2-guard.apk"
+      "sha256": "68c6b8a8131d850b0ea62167d4e911c6d648f36b6447bb2be5cf7cf4a1919c91",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-guard.apk"
     },
     "lite": {
-      "versionCode": 188,
+      "versionCode": 190,
       "minSdk": 14,
-      "sha256": "fccc1ad6510209f1735ba48209fc0dd52757cb03f97a12c6b6d1905b0c62a1aa",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.2-halo/HaloTV-4.2-lite.apk"
+      "sha256": "61f29b2410c5e664b56f4de27d4dbffe901253823eee580f7321e8c57dec8b49",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-lite.apk"
     }
   }
 }

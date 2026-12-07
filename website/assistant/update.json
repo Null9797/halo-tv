@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "packageName": "app.halotv.assistant",
-  "versionName": "1.0",
-  "versionCode": 8,
+  "versionName": "1.1",
+  "versionCode": 10,
   "minSdk": 26,
-  "sha256": "1393eed978a21ea1ebf99ca6883ac74cc7a2ab6ce488a262513b5b70adeb87cf",
-  "notes": "手机助手 1.0 正式版。支持连接家庭网络中的安卓电视，选择版本、安装 HaloTV 4.2、查看守护状态和恢复原厂桌面。"
+  "sha256": "dd92e18d03bbc5ccb14fca0a279b9e1cddf737054897d22904a5f8d138b76c28",
+  "notes": "新增管理 HaloTV，首次保存链接后无需反复扫码。默认打开「安装与调试」，修复无线调试端口变化、授权提示、提醒位置和管理页预览居中。"
 }

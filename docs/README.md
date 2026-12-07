@@ -6,17 +6,17 @@
 
 | 我想做什么 | 从这里开始 |
 | :--- | :--- |
-| 下载手机助手 1.0 | [官网下载与使用](https://halo-tv.pages.dev/assistant/) · [发行页与源码](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.0) |
-| 下载或安装 HaloTV | [4.2 正式版](https://github.com/Null9797/halo-tv/releases/latest) · [安装教程](../INSTALL.md) |
+| 下载手机助手 1.1 | [官网下载与使用](https://halo-tv.pages.dev/assistant/) · [发行页与源码](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.1) |
+| 下载或安装 HaloTV | [4.2.1 正式版](https://github.com/Null9797/halo-tv/releases/latest) · [安装教程](../INSTALL.md) |
 | 设置桌面守护 | [守护诊断工具](HALO_GUARD_TOOL.md) · [官网更新与守护指引](https://halo-tv.pages.dev/help/update-and-setup.html) |
 | 查询兼容性或反馈问题 | [常见问题](../FAQ.md) · [GitHub Issues](https://github.com/Null9797/halo-tv/issues) |
-| 校验安装包、查看构建结果 | [4.2 校验值](releases/SHA256SUMS-4.2.txt) · [构建验证](releases/VERIFICATION-4.2.json) · [最新校验值](../SHA256SUMS.txt) |
+| 校验安装包、查看构建结果 | [4.2.1 校验值](releases/SHA256SUMS-4.2.1.txt) · [构建验证](releases/VERIFICATION-4.2.json) · [最新校验值](../SHA256SUMS.txt) |
 
 ## 版本记录
 
-[4.2 完整源码 ZIP](../HaloTV-4.2-source.zip) · [贡献说明](../CONTRIBUTING.md)
+[4.2.1 完整源码 ZIP](../HaloTV-4.2.1-source.zip) · [贡献说明](../CONTRIBUTING.md)
 
-[4.2 更新说明](releases/RELEASE-4.2.md) · [累计更新记录](../RELEASE_NOTES.md) · [历史安装包、源码和校验文件](https://github.com/Null9797/halo-tv/releases)
+[4.2.1 更新说明](releases/RELEASE-4.2.1.md) · [累计更新记录](../RELEASE_NOTES.md) · [历史安装包、源码和校验文件](https://github.com/Null9797/halo-tv/releases)
 
 <details>
 <summary>历史版本文档</summary>
