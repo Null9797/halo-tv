@@ -83,6 +83,26 @@ document.querySelector('a[href="#quark-download"]').addEventListener('click', ()
 window.addEventListener('hashchange', openQuarkFromFragment);
 openQuarkFromFragment();
 
+function copyWithSelection(text) {
+  const input = document.createElement('textarea');
+  input.value = text;
+  input.readOnly = true;
+  input.style.position = 'fixed';
+  input.style.opacity = '0';
+  const previousFocus = document.activeElement;
+  document.body.append(input);
+  try {
+    input.select();
+    input.setSelectionRange(0, text.length);
+    return document.execCommand('copy');
+  } catch {
+    return false;
+  } finally {
+    input.remove();
+    previousFocus?.focus({ preventScroll: true });
+  }
+}
+
 document.getElementById('copy-quark-share').addEventListener('click', async () => {
   const share = document.getElementById('quark-share-content');
   const status = document.getElementById('quark-copy-status');
@@ -90,11 +110,8 @@ document.getElementById('copy-quark-share').addEventListener('click', async () =
     await navigator.clipboard.writeText(share.textContent);
     status.textContent = '已复制完整分享内容。';
   } catch {
-    const selection = window.getSelection();
-    const range = document.createRange();
-    range.selectNodeContents(share);
-    selection.removeAllRanges();
-    selection.addRange(range);
-    status.textContent = '已选中完整分享内容，可手动复制。';
+    status.textContent = copyWithSelection(share.textContent)
+      ? '已复制完整分享内容。'
+      : '无法复制，请打开夸克网盘链接。';
   }
 });
