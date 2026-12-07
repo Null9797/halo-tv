@@ -2,7 +2,7 @@
 .launch-hero{padding:clamp(56px,8.3vw,123px) 0 clamp(50px,8vw,98px);background:radial-gradient(ellipse 82% 92% at 78% 20%,#223f72 0%,#142649 31%,transparent 70%),#08101f;border-bottom:1px solid #23406c}
 .launch-top{display:grid;grid-template-columns:minmax(310px, .8fr) minmax(0,1.35fr);gap:clamp(29px,4.8vw,76px);align-items:center}
 .launch-kicker{color:#98d5ff;font-size:.98rem;font-weight:680;letter-spacing:.08em}
-.launch-copy h1{font-size:clamp(52px,6.3vw,104px);letter-spacing:-.071em;line-height:1.04;margin:12px 0 21px;white-space:nowrap}
+.launch-copy h1{font-size:clamp(52px,6.3vw,96px);letter-spacing:-.071em;line-height:1.04;margin:12px 0 21px;white-space:nowrap}
 .launch-copy h1 em{font-style:normal;color:#9edaff;letter-spacing:-.044em}
 .launch-lead{color:#c4d5ea;font-size:clamp(1rem,1.55vw,1.25rem);line-height:1.65;margin:0 0 26px;max-width:34ch}
 .launch-visual{margin:0}
