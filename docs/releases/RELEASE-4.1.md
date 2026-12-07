@@ -21,4 +21,4 @@
 
 已安装 HaloTV 独立版的用户，可以在电视上打开「控制中心 → 软件更新」检查新版，或下载同版别的安装包覆盖升级。
 
-[官网直链](https://halo-tv.pages.dev/#download) · [安装教程](https://github.com/Null9797/halo-tv/blob/main/INSTALL.md) · [仓库源码 ZIP](https://github.com/Null9797/halo-tv/blob/main/HaloTV-4.1-source.zip) · [SHA-256 校验文件](https://halo-tv.pages.dev/updates/SHA256SUMS-4.1.txt)
+[官网直链](https://halo-tv.pages.dev/#download) · [安装教程](https://github.com/Null9797/halo-tv/blob/main/INSTALL.md) · [完整源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.1-halo/HaloTV-4.1-source.zip) · [SHA-256 校验文件](https://halo-tv.pages.dev/updates/SHA256SUMS-4.1.txt)

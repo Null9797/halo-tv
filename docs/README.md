@@ -14,7 +14,7 @@
 
 ## 版本记录
 
-[4.2.1 完整源码 ZIP](../HaloTV-4.2.1-source.zip) · [贡献说明](../CONTRIBUTING.md)
+[4.2.1 完整源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip) · [贡献说明](../CONTRIBUTING.md)
 
 [4.2.1 更新说明](releases/RELEASE-4.2.1.md) · [累计更新记录](../RELEASE_NOTES.md) · [历史安装包、源码和校验文件](https://github.com/Null9797/halo-tv/releases)
 

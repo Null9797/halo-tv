@@ -1,18 +1,39 @@
 <p align="center">
-  <a href="docs/README.en.md">English</a> · <a href="https://halo-tv.pages.dev/">官方网站</a>
+  <img src="website/images/showcase/redesign-logo.webp" width="120" height="120" alt="HaloTV 图标">
 </p>
 
-<h1 align="center">
-  <a href="website/images/showcase/redesign-home.webp"><img src="website/images/showcase/redesign-readme-hero.webp" width="1120" alt="HaloTV：你的电视，你的桌面。免费开源的 Android TV 桌面。把常用应用、时钟和壁纸，放在顺手的位置。"></a>
-</h1>
+<h1 align="center">HaloTV</h1>
+
+<p align="center"><strong>你的电视，你的桌面。</strong></p>
+
+<p align="center">免费开源的 Android TV 桌面 · <a href="https://github.com/Null9797/halo-tv/releases/tag/v4.2.1-halo">4.2.1 正式版</a></p>
+
+<p align="center">
+  <a href="https://halo-tv.pages.dev/">官方网站</a> ·
+  <a href="#网盘下载">网盘下载</a> ·
+  <a href="#下载与安装">下载与安装</a> ·
+  <a href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip">完整源码 ZIP</a> ·
+  <a href="https://halo-tv.pages.dev/assistant/">手机助手 1.1.1</a> ·
+  <a href="docs/README.md">文档</a> ·
+  <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> ·
+  <a href="docs/README.en.md">English</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Null9797/halo-tv/releases/tag/v4.2.1-halo"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-4.2.1-0969da?style=flat" alt="电视正式版 4.2.1"></a>
+  <a href="https://github.com/Null9797/halo-tv/stargazers"><img src="https://img.shields.io/github/stars/Null9797/halo-tv?style=flat&amp;label=Stars&amp;color=bf8700&amp;cacheSeconds=3600" alt="GitHub Stars"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases"><img src="https://img.shields.io/github/downloads/Null9797/halo-tv/total?style=flat&amp;label=GitHub%20%E4%B8%8B%E8%BD%BD&amp;color=238636&amp;cacheSeconds=3600" alt="GitHub 发布附件累计下载量"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Null9797/halo-tv?style=flat&amp;label=%E8%AE%B8%E5%8F%AF&amp;color=0969da" alt="MIT 许可"></a>
+  <a href="#下载与安装"><img src="https://img.shields.io/badge/Android-5.0%2B-087e9f?style=flat" alt="标准版和守护版支持 Android 5.0 及以上"></a>
+</p>
+
+<p align="center"><sub>下载量统计 GitHub Releases 的发布附件。轻量版支持 Android 4.0 及以上。</sub></p>
 
 <p align="center">
   <a href="#下载与安装"><img src="website/images/showcase/redesign-cta-tv.png" width="135" alt="下载 HaloTV"></a>
   <a href="https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-1.1.1.apk"><img src="website/images/showcase/redesign-cta-phone.png" width="172" alt="下载 HaloTV 手机助手"></a>
   <a href="https://halo-tv.pages.dev/#quark-download"><img src="website/images/showcase/redesign-cta-quark.png" width="184" alt="复制网盘链接下载安装包"></a>
 </p>
-
-<p align="center"><a href="https://github.com/Null9797/halo-tv/releases/tag/v4.2.1-halo">HaloTV 4.2.1 正式版</a></p>
 
 <a name="下载"></a>
 
@@ -22,32 +43,26 @@
 
 | 版本 | 系统 | 适合的设备 | 获取 APK |
 | :--- | :--- | :--- | :--- |
-| **标准版** Standard | Android 5.0+ | 大多数电视，首次安装优先尝试 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-standard.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-standard.apk) · [网盘](https://pan.quark.cn/s/96c264d59e08) |
-| **守护版** Guard | Android 5.0+ | 固件限制第三方桌面时可尝试 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-guard.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-guard.apk) · [网盘](https://pan.quark.cn/s/96c264d59e08) |
-| **轻量版** Lite | Android 4.0+ | 老旧或低配置设备 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-lite.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-lite.apk) · [网盘](https://pan.quark.cn/s/96c264d59e08) |
+| **标准版** Standard | Android 5.0+ | 大多数电视，首次安装优先尝试 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-standard.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-standard.apk) · [网盘](#网盘下载) |
+| **守护版** Guard | Android 5.0+ | 固件限制第三方桌面时可尝试 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-guard.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-guard.apk) · [网盘](#网盘下载) |
+| **轻量版** Lite | Android 4.0+ | 老旧或低配置设备 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-lite.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-lite.apk) · [网盘](#网盘下载) |
 
 <a name="夸克网盘下载"></a>
 
-<details>
-<summary>夸克网盘备用下载</summary>
+### 网盘下载
 
-[打开夸克网盘分享](https://pan.quark.cn/s/96c264d59e08) · [到官网一键复制分享内容](https://halo-tv.pages.dev/#quark-download)
-
-```text
-我用夸克网盘给你分享了「HaloTV 电视桌面软件」，点击链接或复制整段内容，打开「夸克APP」即可获取。
-/~6e093cYlwa~:/
-链接：https://pan.quark.cn/s/96c264d59e08
-```
-
-转存前请核对 APK 版本，可通过上方官网或 GitHub 链接下载当前正式版。
-
-</details>
+- 夸克网盘 [https://pan.quark.cn/s/96c264d59e08](https://pan.quark.cn/s/96c264d59e08)
+- 百度网盘 [https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm](https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm)
+- 迅雷网盘 [https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#](https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#)
+- UC 网盘 [https://drive.uc.cn/s/169c8d6fe9a84?public=1](https://drive.uc.cn/s/169c8d6fe9a84?public=1)
 
 [SHA-256 校验值](docs/releases/SHA256SUMS-4.2.1.txt)
 
 <h2 align="center">实机画面</h2>
 
 <p align="center">HaloTV 实拍。桌面会随设备和个人设置变化。</p>
+
+<p align="center"><a href="website/images/showcase/redesign-home.webp"><img src="website/images/showcase/redesign-home.webp" width="880" alt="HaloTV 电视桌面实拍全景"></a></p>
 
 <table>
   <tr>
@@ -85,6 +100,6 @@
 
 ## 开源项目
 
-[电视源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip) · [助手源码](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.1.1) · [贡献说明](CONTRIBUTING.md)
+[电视源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip) · [助手源码](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.1.1) · [历史版本与源码](https://github.com/Null9797/halo-tv/releases) · [贡献说明](CONTRIBUTING.md)
 
 HaloTV 基于 [Aerial](https://github.com/pengchujin/aerial-tv) 二次开发，由 Null_ 整理发布。保留原版权和 [MIT 许可](LICENSE)。[开源致谢](docs/NOTICE.md)

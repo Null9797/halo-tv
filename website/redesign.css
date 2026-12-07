@@ -102,12 +102,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #c6
 .edition .button{justify-content:space-between}
 .mirror{color:#9fafd0;width:max-content;margin:13px 0 0;font-size:12px}
 .download-tools{display:flex;flex-wrap:wrap;gap:12px 21px;color:#b4c4e6;margin-top:22px;font-size:13px;line-height:1.55}
-.quark{margin-top:22px;border:1px solid #a9c4f330;border-radius:12px;background:#ffffff06;padding:0 14px;overflow:hidden}
-.quark summary{padding-block:13px;color:#e2eaff;font-size:14px;font-weight:650}
-.quark summary span{font-weight:400;color:#a1afc9;font-size:12px;margin-left:10px}
-.quark pre{padding:12px;background:#080e1a;color:#b8c7e5;font:inherit;font-size:13px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:8px;margin:4px 0 10px}
-.quark .actions{margin-bottom:15px}
-.quark .fine{margin:0}
+.cloud-downloads{margin-top:22px;border:1px solid #a9c4f330;border-radius:12px;background:#ffffff06;padding:0 14px}
+.cloud-downloads summary{padding-block:13px;color:#e2eaff;font-size:14px;font-weight:650;cursor:pointer}
+.cloud-links{display:grid;gap:8px;margin:0 0 14px;font-size:13px;line-height:1.55}
+.cloud-links>div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:8px 14px}
+.cloud-links dt{color:#e2eaff;font-weight:600}
+.cloud-links dd{margin:0;min-width:0}
+.cloud-links a{color:var(--bright);overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
+.cloud-links a:hover{color:white}
+.cloud-downloads .actions{margin-bottom:15px}
+.cloud-downloads .fine{margin:0}
 .install-grid .text-link{font-size:13px}
 .upgrade{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;margin-top:30px;border:1px solid #9eb7fb34;border-radius:12px;background:#9aaff30a;color:#bbc8e4;font-size:14px;line-height:1.65;padding:12px 16px}
 .upgrade strong{color:#e6eeff}
