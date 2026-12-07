@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "packageName": "app.halotv.assistant",
-  "versionName": "1.1",
-  "versionCode": 10,
+  "versionName": "1.1.1",
+  "versionCode": 11,
   "minSdk": 26,
-  "sha256": "dd92e18d03bbc5ccb14fca0a279b9e1cddf737054897d22904a5f8d138b76c28",
-  "notes": "新增管理 HaloTV，首次保存链接后无需反复扫码。默认打开「安装与调试」，修复无线调试端口变化、授权提示、提醒位置和管理页预览居中。"
+  "sha256": "1237d9ffffe36c2048c1dc76c9d5ae26e5efb302a2b0b08503d205ac4ad66660",
+  "notes": "打开「安装与调试」，在顶部选择「手机助手更新」。手机联网即可检查更新，无需连接电视。"
 }
