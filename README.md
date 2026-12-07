@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://halo-tv.pages.dev/">官方网站</a> ·
-  <a href="https://halo-tv.pages.dev/#quark-download">网盘下载</a> ·
+  <a href="#网盘下载">网盘下载</a> ·
   <a href="#下载与安装">下载与安装</a> ·
   <a href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip">完整源码 ZIP</a> ·
   <a href="https://halo-tv.pages.dev/assistant/">手机助手 1.1.1</a> ·
@@ -43,26 +43,18 @@
 
 | 版本 | 系统 | 适合的设备 | 获取 APK |
 | :--- | :--- | :--- | :--- |
-| **标准版** Standard | Android 5.0+ | 大多数电视，首次安装优先尝试 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-standard.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-standard.apk) · [网盘](https://pan.quark.cn/s/96c264d59e08) |
-| **守护版** Guard | Android 5.0+ | 固件限制第三方桌面时可尝试 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-guard.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-guard.apk) · [网盘](https://pan.quark.cn/s/96c264d59e08) |
-| **轻量版** Lite | Android 4.0+ | 老旧或低配置设备 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-lite.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-lite.apk) · [网盘](https://pan.quark.cn/s/96c264d59e08) |
+| **标准版** Standard | Android 5.0+ | 大多数电视，首次安装优先尝试 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-standard.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-standard.apk) · [网盘](#网盘下载) |
+| **守护版** Guard | Android 5.0+ | 固件限制第三方桌面时可尝试 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-guard.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-guard.apk) · [网盘](#网盘下载) |
+| **轻量版** Lite | Android 4.0+ | 老旧或低配置设备 | [官网](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-lite.apk) · [GitHub](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-lite.apk) · [网盘](#网盘下载) |
 
 <a name="夸克网盘下载"></a>
 
-<details>
-<summary>夸克网盘备用下载</summary>
+### 网盘下载
 
-[打开夸克网盘分享](https://pan.quark.cn/s/96c264d59e08) · [到官网一键复制分享内容](https://halo-tv.pages.dev/#quark-download)
-
-```text
-我用夸克网盘给你分享了「HaloTV 电视桌面软件」，点击链接或复制整段内容，打开「夸克APP」即可获取。
-/~6e093cYlwa~:/
-链接：https://pan.quark.cn/s/96c264d59e08
-```
-
-转存前请核对 APK 版本，可通过上方官网或 GitHub 链接下载当前正式版。
-
-</details>
+- 夸克网盘 [https://pan.quark.cn/s/96c264d59e08](https://pan.quark.cn/s/96c264d59e08)
+- 百度网盘 [https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm](https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm)
+- 迅雷网盘 [https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#](https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#)
+- UC 网盘 [https://drive.uc.cn/s/169c8d6fe9a84?public=1](https://drive.uc.cn/s/169c8d6fe9a84?public=1)
 
 [SHA-256 校验值](docs/releases/SHA256SUMS-4.2.1.txt)
 
