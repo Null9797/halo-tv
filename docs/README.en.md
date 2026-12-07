@@ -3,7 +3,7 @@
   <h1>HaloTV</h1>
   <p><strong>Your TV, your home screen.</strong></p>
   <p>Free, open-source launcher for Android TV · Release 4.2.1</p>
-  <p><a href="https://halo-tv.pages.dev/">Official website</a> · <a href="#quark-drive-downloads">Quark Drive</a> · <a href="#download-and-install">Download and install</a> · <a href="../HaloTV-4.2.1-source.zip">Full source ZIP</a> · <a href="README.md">Documentation (Chinese)</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="../README.md">简体中文</a></p>
+  <p><a href="https://halo-tv.pages.dev/">Official website</a> · <a href="#quark-drive-downloads">Quark Drive</a> · <a href="#download-and-install">Download and install</a> · <a href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip">Full source ZIP</a> · <a href="README.md">Documentation (Chinese)</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="../README.md">简体中文</a></p>
 </div>
 
 [![HaloTV 4.2 on a TV showing a static wallpaper, clock, compact weather and app row](../website/images/showcase/main-4.2.jpg)](../website/images/showcase/main-4.2.jpg)
@@ -101,4 +101,4 @@ Search [existing GitHub Issues](https://github.com/Null9797/halo-tv/issues) firs
 - The Bing wallpaper archive is provided by [YanGN](https://github.com/ygnstudio/bing_wallpaper_archive). The online video catalogue references [Aerial Views](https://github.com/theothernt/AerialViews), and the videos are from Apple. Media rights belong to their respective owners.
 - HaloTV is neither affiliated with nor endorsed by the original Aerial author, Apple, or TV manufacturers.
 
-[Full app source ZIP (repository)](../HaloTV-4.2.1-source.zip) · [Full app source ZIP (release)](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip) · [Contributing](../CONTRIBUTING.md) · [Past releases](https://github.com/Null9797/halo-tv/releases)
+[Full app source ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip) · [Contributing](../CONTRIBUTING.md) · [Past releases](https://github.com/Null9797/halo-tv/releases)
