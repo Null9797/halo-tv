@@ -7,94 +7,174 @@
   <meta name="description" content="HaloTV 4.2.1，免费开源的 Android TV 桌面。下载标准版、守护版、Lite 版和 HaloTV 手机助手 1.1。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="HaloTV 4.2.1 · 安卓电视桌面">
-  <meta property="og:description" content="改进视频壁纸与屏保过渡，修正遥控器焦点。桌面默认开启网速和简洁运存显示。">
+  <meta property="og:description" content="壁纸、时钟、常用应用，按习惯摆放。免费开源的安卓电视桌面。">
   <meta property="og:image" content="https://halo-tv.pages.dev/images/showcase/main-4.2.jpg">
   <link rel="canonical" href="https://halo-tv.pages.dev/">
   <link rel="icon" type="image/png" href="/images/brand/halotv.png">
-  <link rel="stylesheet" href="/site.css">
-  <link rel="stylesheet" href="/release-42.css?v=20261207-421">
+  <link rel="stylesheet" href="/redesign.css">
+  <script src="/redesign.js" defer></script>
   <title>HaloTV 4.2.1 · 安卓电视桌面</title>
 </head>
-<body class="release-42">
-  <a class="skip" href="#content">跳至正文</a>
-  <header class="site-header"><div class="wrap header-inner">
-    <a class="brand" href="/" aria-label="HaloTV 首页"><img src="/images/brand/halotv.png" width="42" height="42" alt=""><span>HaloTV</span></a>
-    <nav class="navigation" aria-label="主导航"><a href="#features">4.2.1 更新</a><a href="#showcase">实机画面</a><a href="/assistant/">手机助手</a><a href="#install">安装帮助</a><a href="https://github.com/Null9797/halo-tv">GitHub</a></nav>
-    <a class="button button-small button-outline header-download" href="#download">下载</a>
-  </div></header>
-  <main id="content">
-    <section class="launch-hero" aria-labelledby="launch-title"><div class="wrap launch-top">
-      <div class="launch-copy">
-        <p class="launch-kicker">安卓电视桌面 · 正式版</p>
-        <h1 id="launch-title">HaloTV <em>4.2.1</em></h1>
-        <p class="launch-lead">视频壁纸与屏保切换更平滑，遥控器选片更顺手。桌面默认显示网速和简洁运存，可在设置中调整。</p>
-        <div class="launch-download">
-          <div class="actions"><a class="button button-primary" href="#download">下载电视版 4.2.1</a><a class="button button-outline" href="/assistant/">手机助手 1.1</a></div>
-          <a class="button button-outline launch-quark" href="https://pan.quark.cn/s/96c264d59e08">夸克网盘可用版本</a>
+<body>
+<svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="icon-external" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6-8 8M19 13.5v4A1.5 1.5 0 0 1 17.5 19h-11A1.5 1.5 0 0 1 5 17.5v-11A1.5 1.5 0 0 1 6.5 5h4"/></symbol>
+  <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3.5v11m-4-4 4 4 4-4m-10.5 5v3a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-3"/></symbol>
+  <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5m-5.5 5.5L12 5l5.5 5.5"/></symbol>
+</svg>
+<a class="skip" href="#content">跳至正文</a>
+<header class="site-header" id="top">
+  <div class="frame site-nav">
+    <a class="site-brand" href="#top"><img src="/images/showcase/redesign-logo.webp" width="36" height="36" alt="">HaloTV</a>
+    <nav aria-label="官网导航">
+      <a href="#showcase">实机画面</a>
+      <a href="#phone">手机助手</a>
+      <a href="#install">安装指南</a>
+      <a class="link-with-icon" href="https://github.com/Null9797/halo-tv">开源仓库 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+    </nav>
+  </div>
+</header>
+<main id="content" class="site-main">
+  <section class="hero" aria-labelledby="site-title">
+    <div class="frame">
+      <div class="hero-copy">
+        <a id="features" class="version" href="https://github.com/Null9797/halo-tv/releases/tag/v4.2.1-halo"><span></span>HaloTV 4.2.1 <i></i> 正式版 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-chevron-right"/></svg></a>
+        <h1 id="site-title" tabindex="-1">电视桌面，<em>由你布置</em></h1>
+        <p>壁纸、时钟、常用应用，按习惯摆放。<br>免费开源的安卓电视桌面。</p>
+        <div class="actions centered">
+          <a class="button primary" href="#download">下载电视版 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-download"/></svg></a>
+          <a class="button secondary" href="https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-1.1.apk">下载手机助手 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-download"/></svg></a>
         </div>
       </div>
-      <figure class="launch-visual"><a class="launch-shot" href="/images/showcase/main-4.2.jpg"><img src="/images/showcase/main-4.2.jpg" width="1920" height="1080" alt="HaloTV 4.2 电视实拍，桌面时钟、简洁天气和猎豹静态壁纸" fetchpriority="high" decoding="async"></a></figure>
-    </div></section>
-    <section class="wrap band" id="features" aria-labelledby="features-title">
-      <div class="section-head"><h2 id="features-title">HaloTV 4.2.1 更新</h2><p>播放过渡、遥控器操作与桌面状态信息。</p></div>
-      <div class="release-notes">
-        <details open>
-          <summary>4.2.1 新功能与修复</summary>
-          <ul>
-            <li><strong>运存和网速</strong>。新装默认开启网速和简洁运存显示。运存可切换为详细显示，在天气下方查看剩余运存和存储空间，也可以关闭。</li>
-            <li><strong>视频播放过渡</strong>。标准版和守护版在从动态壁纸切入视频屏保、退出应用返回桌面或在线视频屏保换片时，优先保留画面直到下一帧就绪。</li>
-            <li><strong>本地照片和视频</strong>。进入时选中第一张照片或第一段视频，从视频轮播顺序按左键可回到视频列表。</li>
-            <li><strong>选项和返回键</strong>。设置弹出的选项支持上下选择。在「应用与底栏」右侧底部按左键可回到原栏目。页面的独立关闭按钮改为使用遥控器返回键退出。</li>
-            <li><strong>手机助手 1.1</strong>。优化电视连接重试。在「管理 HaloTV」中保存电视的扫码设置链接，之后可直接进入。<a href="/assistant/">查看使用方法</a></li>
-          </ul>
-        </details>
-        <details><summary>4.2 新增功能</summary><ul><li><strong>更简洁的桌面信息</strong>。时钟可放在左侧、居中或移入状态栏。天气新增「简洁显示」，只显示位置、天气图标和当前温度，对应 <a href="https://github.com/Null9797/halo-tv/issues/92">#92</a> 的显示建议。桌面右上角可显示实时网速和可用运存。</li><li><strong>头像与问候语</strong>。设置左上角新增统一入口，可分别开关，通过手机上传头像或修改问候语。头像跟随问候语或状态栏时钟。</li><li><strong>低亮翻页时钟与屏保轮播</strong>。翻页时钟可使用低亮灰字。在线图片、在线视频屏保可按指定间隔切换。本地照片和视频屏保可以从指定部分素材播放。</li><li><strong>本地视频壁纸按文件名轮播</strong>。新增按文件名排序，支持 1、2、10 等自然顺序，对应 <a href="https://github.com/Null9797/halo-tv/issues/116">#116</a>。</li><li><strong>全新儿童题库</strong>。替换原有内置题库，收录 5,077 道题。手机扫码导入更方便，延续 <a href="https://github.com/Null9797/halo-tv/issues/33">#33</a> 的自定义题库需求。后续计划定期更新。</li><li><strong>桌面灵动岛音乐卡片</strong>。音乐播放时展示频谱动画，确认键展开播放卡片，可切歌或暂停，动画只在灵动岛区域刷新。</li><li><strong>HaloTV 手机助手 1.0</strong>。安卓手机可连接同一家庭网络中的电视，从官网选择版别、验证并安装官方 APK，查看桌面守护状态，也可按需恢复原厂桌面。手机版最低 Android 8.0。</li></ul></details><details ><summary>4.2 优化与修复</summary><ul><li><strong>控制中心与设置</strong>。控制中心采用大圆弧按钮和渐隐毛玻璃，打开时保留底栏原宽、时钟和头像。修正音量、亮度调整的焦点轮廓。独立设置使用纯黑背景、独立选项底栏和栏目说明。</li><li><strong>壁纸与屏保页面</strong>。在线与本地素材改为独立入口，进入相应页面再选择素材和切换间隔。修正入口图片圆角、导航对齐与暂无素材提示。动态壁纸的资源消耗提示更明确。</li><li><strong>手机扫码设置</strong>。恢复 3.6 的连接地址与二维码格式，统一各入口的扫码行为，移除「重置手机连接」，同步手机设置页的新版选项。涉及 <a href="https://github.com/Null9797/halo-tv/issues/82">#82</a> 报告中的扫码问题。</li><li><strong>儿童模式中断</strong>。到点时先尝试退出前台观看应用、返回 HaloTV 桌面，再显示休息或答题页。系统是否允许停止旧应用因固件而异。对应 <a href="https://github.com/Null9797/halo-tv/issues/82">#82</a> 的休息时仍有声音反馈。</li><li><strong>遥控与性能</strong>。减少打开桌面弹窗、切换焦点时的重复绘制，优化返回桌面的视频画面过渡。电源菜单无法调用时说明守护状态或固件限制，关联 <a href="https://github.com/Null9797/halo-tv/issues/121">#121</a>。</li><li><strong>长虹 D6U 系统设置</strong>。针对 Android 8 固件加入系统设置主面板的兼容参数。信号源与亮度仍依实际固件支持情况，关联 <a href="https://github.com/Null9797/halo-tv/issues/64">#64</a>。</li><li><strong>守护状态提示</strong>。待机后检测到无障碍守护权限不可用时，给出相应提示。小米固件停止第三方进程并清除授权的问题仍需同机复测，关联 <a href="https://github.com/Null9797/halo-tv/issues/120">#120</a>。</li></ul></details><details ><summary>需要原机复测</summary><ul><li><a href="https://github.com/Null9797/halo-tv/issues/82">#82</a> 休息后是否继续播放背景声音，以及手机扫码能否正常连接。</li><li><a href="https://github.com/Null9797/halo-tv/issues/103">#103</a>、<a href="https://github.com/Null9797/halo-tv/issues/108">#108</a> 海信电视滑条读数变化而实际音量不变。</li><li><a href="https://github.com/Null9797/halo-tv/issues/110">#110</a>、<a href="https://github.com/Null9797/halo-tv/issues/122">#122</a> QQ 音乐和网易云音乐的后台播放、媒体会话识别和通知使用权表现。</li><li><a href="https://github.com/Null9797/halo-tv/issues/118">#118</a> 小米电视视频屏保黑屏。请区分本地视频和在线视频，并注明视频格式。</li></ul></details></div>
-      <p class="source-links"><a href="https://github.com/Null9797/halo-tv/releases/tag/v4.2.1-halo">GitHub 完整发布说明</a></p>
-    </section>
-    <section id="showcase" class="release-gallery" aria-labelledby="gallery-title"><div class="wrap band">
-      <div class="section-head"><h2 id="gallery-title">电视上的实际画面</h2><p>HaloTV 4.2 实机截图，点击可查看原图。</p></div>
-      <div class="release-photos"><figure><a class="release-image" href="/images/showcase/control-4.2.jpg"><img src="/images/showcase/control-4.2.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="毛玻璃大圆弧按钮，打开时保留桌面时钟"></a><figcaption><strong>控制中心</strong><span>毛玻璃大圆弧按钮，打开时保留桌面时钟</span></figcaption></figure><figure><a class="release-image" href="/images/showcase/settings-4.2.jpg"><img src="/images/showcase/settings-4.2.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="独立栏目提示、头像与问候语入口"></a><figcaption><strong>HaloTV 设置</strong><span>独立栏目提示、头像与问候语入口</span></figcaption></figure><figure><a class="release-image" href="/images/showcase/wallpaper-menu-4.2.jpg"><img src="/images/showcase/wallpaper-menu-4.2.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="在线壁纸与本地壁纸使用独立入口"></a><figcaption><strong>壁纸与屏保</strong><span>在线壁纸与本地壁纸使用独立入口</span></figcaption></figure><figure><a class="release-image" href="/images/showcase/wallpaper-4.2.jpg"><img src="/images/showcase/wallpaper-4.2.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="按题材浏览静态壁纸，设置切换时间"></a><figcaption><strong>静态壁纸库</strong><span>按题材浏览静态壁纸，设置切换时间</span></figcaption></figure><figure><a class="release-image" href="/images/showcase/clock-dim-4.2.jpg"><img src="/images/showcase/clock-dim-4.2.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="屏保数字采用低亮灰色"></a><figcaption><strong>低亮翻页时钟</strong><span>屏保数字采用低亮灰色</span></figcaption></figure><figure><a class="release-image" href="/images/showcase/kids-4.2.jpg"><img src="/images/showcase/kids-4.2.jpg" width="1920" height="1080" loading="lazy" decoding="async" alt="设置观看规则和题库，在手机上导入题目"></a><figcaption><strong>儿童模式</strong><span>设置观看规则和题库，在手机上导入题目</span></figcaption></figure></div>
-    </div></section>
-    <section class="wrap band" id="download" aria-labelledby="download-title">
-      <div class="section-head"><h2 id="download-title">下载 HaloTV 4.2.1</h2><p>已在使用 HaloTV 独立版时，选择相同版别覆盖安装，或在电视控制中心检查更新。</p></div>
-      <div class="release-editions"><article class="release-card"><p class="edition-platform">Android 5.0+</p><h3>标准版 <span>Standard</span></h3><p>大多数安卓电视和电视盒子优先尝试。可按固件支持情况设置默认桌面。</p>
-      <div class="actions"><a class="button button-primary" href="/updates/HaloTV-4.2.1-standard.apk" download>下载标准版</a><a class="button button-outline" href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-standard.apk">GitHub</a></div>
-      </article><article class="release-card"><p class="edition-platform">Android 5.0+</p><h3>守护版 <span>Guard</span></h3><p>当固件限制第三方桌面时，可尝试守护版并按电视提示授权。</p>
-      <div class="actions"><a class="button button-primary" href="/updates/HaloTV-4.2.1-guard.apk" download>下载守护版</a><a class="button button-outline" href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-guard.apk">GitHub</a></div>
-      </article><article class="release-card"><p class="edition-platform">Android 4.0+</p><h3>轻量版 <span>Lite</span></h3><p>适用于旧系统或低配置设备，保留日常桌面、静态壁纸和手机设置等主要功能。</p>
-      <div class="actions"><a class="button button-primary" href="/updates/HaloTV-4.2.1-lite.apk" download>下载轻量版</a><a class="button button-outline" href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-lite.apk">GitHub</a></div>
-      </article></div>
-      <p class="source-links"><a href="/updates/HaloTV-4.2.1-source.zip" download>电视版完整源码</a><span aria-hidden="true"> · </span><a href="/updates/SHA256SUMS-4.2.1.txt">SHA-256 校验值</a><span aria-hidden="true"> · </span><a href="https://github.com/Null9797/halo-tv/releases">历史发行版</a></p>
-      <article class="companion-download" id="phone">
-        <img src="/images/brand/halotv.png" width="66" height="66" alt="">
-        <div><h3>HaloTV 手机助手 1.1</h3><p>安卓手机端 · Android 8.0+ · 安装电视端 HaloTV，保存电视链接后管理桌面设置。</p></div>
-        <div class="actions"><a class="button button-primary" href="/assistant/HaloTV-Mobile-Assistant-1.1.apk" download>下载手机助手</a><a class="button button-outline" href="/assistant/">查看使用方法</a></div>
-      </article>
-      <details class="release-quark" id="quark-download">
-        <summary>夸克网盘下载</summary>
-        <p>打开原分享查看可用版本。下载前可核对 APK 版本号。</p>
+      <figure class="hero-figure">
+        <div class="tv-atmosphere" aria-hidden="true"><div class="tv-halo"></div></div>
+        <div class="tv">
+          <img src="/images/showcase/redesign-home.webp" width="1920" height="1080" fetchpriority="high" decoding="async" alt="HaloTV 电视主桌面，金色猎豹壁纸、左侧时钟与天气、底部常用应用">
+        </div>
+        <figcaption><span><b></b> HaloTV 电视实拍</span><span>4.2 版 · 桌面</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section frame" id="showcase" aria-labelledby="show-title">
+    <header class="section-head showcase-head">
+      <h2 id="show-title">用遥控器，<br class="wide">逛一遍 HaloTV</h2>
+    </header>
+    <div class="gallery">
+      <div class="gallery-list" role="tablist" aria-label="选择实机画面" aria-orientation="vertical">
+        <button type="button" id="control-tab" role="tab" aria-selected="true" aria-controls="gallery-view" data-shot="control">控制中心 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-chevron-right"/></svg></button>
+        <button type="button" id="wallpaper-tab" role="tab" aria-selected="false" aria-controls="gallery-view" data-shot="wallpaper" tabindex="-1">壁纸与屏保 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-chevron-right"/></svg></button>
+        <button type="button" id="clock-tab" role="tab" aria-selected="false" aria-controls="gallery-view" data-shot="clock" tabindex="-1">低亮翻页时钟 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-chevron-right"/></svg></button>
+        <button type="button" id="settings-tab" role="tab" aria-selected="false" aria-controls="gallery-view" data-shot="settings" tabindex="-1">栏目设置 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-chevron-right"/></svg></button>
+        <button type="button" id="kids-tab" role="tab" aria-selected="false" aria-controls="gallery-view" data-shot="kids" tabindex="-1">儿童模式 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-chevron-right"/></svg></button>
+      </div>
+      <div class="gallery-stage" role="tabpanel" id="gallery-view" aria-labelledby="control-tab">
+        <button class="gallery-zoom" type="button" aria-label="放大当前实机画面">
+          <img id="gallery-img" src="/images/showcase/redesign-control.webp" loading="lazy" width="1920" height="1080" alt="HaloTV 控制中心，使用毛玻璃的常用功能和音量亮度控件">
+          <span aria-hidden="true">放大查看 ↗</span>
+        </button>
+        <p id="gallery-description">音量、亮度和常用设置，用遥控器快速调整。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="phone-section" id="phone" aria-labelledby="phone-title">
+    <div class="frame phone-layout">
+      <div class="phone-copy">
+        <p class="eyebrow">HaloTV 手机助手 · 1.1</p>
+        <h2 id="phone-title">装到电视上，<br><em>用手机接着设</em></h2>
+        <p>用安卓手机连接家里的电视，选择安装包完成安装。保存电视显示的设置链接后，下次打开助手就能接着管理。</p>
+        <div class="phone-tasks"><span>安装与调试</span><span>管理 HaloTV</span></div>
+        <div class="actions">
+          <a class="button primary" href="https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-1.1.apk">下载手机助手 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-download"/></svg></a>
+          <a class="button primary" href="https://halo-tv.pages.dev/assistant/">手机连接和使用指南 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+        </div>
+        <p class="fine">安卓手机 Android 8.0+ · 手机和电视需连接同一网络</p>
+        <p class="fine">通过助手安装取决于电视的调试支持。也可以<a class="subtle-link" href="#install">用 U 盘安装</a>或<a class="subtle-link" href="#install-ai">用电脑端 AI 指令安装</a>。</p>
+      </div>
+      <div class="phones" aria-label="手机助手 1.1 界面">
+        <figure class="phone-screen phone-secondary"><img src="/images/showcase/redesign-phone-manage.webp" loading="lazy" width="540" height="1170" alt="手机助手管理 HaloTV 页面"></figure>
+        <figure class="phone-screen phone-primary"><img src="/images/showcase/redesign-phone-install.webp" loading="lazy" width="540" height="1170" alt="手机助手安装与调试页面"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="download-section" id="download" aria-labelledby="download-title">
+    <div class="frame section">
+      <header class="section-head">
+        <div><p class="eyebrow">电视版 · 4.2.1</p><h2 id="download-title">选一个适合<br class="wide">你家电视的版本</h2></div>
+        <p>已装独立版？选择原来相同的版本覆盖安装，<br class="wide">也可以在电视的控制中心检查更新。</p>
+      </header>
+      <div class="edition-grid">
+        <article class="edition favored">
+          <p class="edition-key">Standard <span>大多数设备优先尝试</span></p>
+          <h3>标准版</h3><p class="device">Android 5.0+</p>
+          <p>适合大多数安卓电视和盒子，按设备支持情况设为默认桌面。</p>
+          <a class="button primary" href="https://halo-tv.pages.dev/updates/HaloTV-4.2.1-standard.apk">下载标准版 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-download"/></svg></a>
+          <a class="mirror link-with-icon" href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-standard.apk">GitHub 下载 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+        </article>
+        <article class="edition">
+          <p class="edition-key">Guard</p>
+          <h3>守护版</h3><p class="device">Android 5.0+</p>
+          <p>电视固件限制第三方桌面时可尝试，按电视提示开启所需权限。</p>
+          <a class="button secondary" href="https://halo-tv.pages.dev/updates/HaloTV-4.2.1-guard.apk">下载守护版 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-download"/></svg></a>
+          <a class="mirror link-with-icon" href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-guard.apk">GitHub 下载 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+        </article>
+        <article class="edition">
+          <p class="edition-key">Lite</p>
+          <h3>轻量版</h3><p class="device">Android 4.0+</p>
+          <p>为旧系统和低配置设备保留日常桌面、静态壁纸、手机设置等功能。</p>
+          <a class="button secondary" href="https://halo-tv.pages.dev/updates/HaloTV-4.2.1-lite.apk">下载轻量版 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-download"/></svg></a>
+          <a class="mirror link-with-icon" href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-lite.apk">GitHub 下载 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+        </article>
+      </div>
+      <details class="quark" id="quark-download">
+        <summary>夸克网盘下载 <span>备用下载渠道</span></summary>
         <pre class="quark-share-content" id="quark-share-content">我用夸克网盘给你分享了「HaloTV 电视桌面软件」，点击链接或复制整段内容，打开「夸克APP」即可获取。
 /~6e093cYlwa~:/
 链接：https://pan.quark.cn/s/96c264d59e08</pre>
-        <div class="actions"><button class="button button-outline" type="button" id="copy-quark-share" hidden>复制分享内容</button><a class="button button-outline" href="https://pan.quark.cn/s/96c264d59e08">打开夸克分享</a></div>
-        <p id="quark-copy-status" class="quark-copy-status" role="status"></p>
+        <div class="actions">
+          <button type="button" class="button secondary compact" id="copy-quark-share">复制分享内容</button>
+          <a class="text-link link-with-icon" href="https://pan.quark.cn/s/96c264d59e08">打开夸克分享 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+          <span class="fine" id="quark-copy-status" role="status"></span>
+        </div>
       </details>
-    </section>
-    <section class="release-gallery" id="install" aria-labelledby="install-title"><div class="wrap band">
-      <div class="section-head"><h2 id="install-title">安装与升级</h2><p>已安装独立版可在电视操作，第一次安装可选下面三种方式。</p></div>
-      <div class="release-editions guides">
-        <article class="release-card"><h3>手机助手</h3><p>手机与电视连接同一家庭网络，按电视提示连接后选择官方安装包。</p><a href="/assistant/">查看手机安装步骤 →</a></article>
-        <article class="release-card"><h3>U 盘安装</h3><p>下载匹配的 TV 版 APK，复制到 U 盘，再从电视的文件管理器打开。</p><a href="https://github.com/Null9797/halo-tv/blob/main/INSTALL.md#u-盘安装">查看 U 盘步骤 →</a></article>
-        <article class="release-card"><h3>电脑端 AI 指令</h3><p>填写电视型号与地址，将指令复制给支持执行 ADB 的电脑端 AI 助手。</p><a href="/help/update-and-setup.html">复制安装指令 →</a></article>
+      <div class="download-tools">
+        <a class="link-with-icon" href="#quark-download">夸克网盘 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+        <a class="link-with-icon" href="https://halo-tv.pages.dev/updates/HaloTV-4.2.1-source.zip">完整源码 ZIP <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+        <a class="link-with-icon" href="https://halo-tv.pages.dev/updates/SHA256SUMS-4.2.1.txt">SHA-256 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+        <a class="link-with-icon" href="https://github.com/Null9797/halo-tv/releases">历史版本 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
       </div>
-      <p class="upgrade-path"><strong>电视内更新</strong><span>控制中心 → 软件更新 → 检查更新</span></p>
-      <p class="source-links"><a href="https://github.com/Null9797/halo-tv/blob/main/FAQ.md">常见问题</a><span aria-hidden="true"> · </span><a href="/feedback/">问题反馈</a></p>
-    </div></section>
-  </main>
-  <footer class="site-footer"><div class="wrap footer-inner">
-    <div><a class="brand" href="/"><img src="/images/brand/halotv.png" width="42" height="42" alt=""><span>HaloTV</span></a><p>基于 <a href="https://github.com/pengchujin/aerial-tv">Aerial</a> 二次开发，保留原版权与 MIT 许可。感谢所有开源贡献者。</p></div>
-    <nav aria-label="页脚导航"><a href="https://github.com/Null9797/halo-tv">开源仓库</a><a href="https://github.com/Null9797/halo-tv/blob/main/docs/NOTICE.md">开源致谢</a><a href="/assistant/">手机助手</a><a href="/feedback/">问题反馈</a></nav>
-  </div></footer>
-  <script src="/quark-download.js?v=20261126" defer></script>
+    </div>
+  </section>
+
+  <section class="section frame" id="install" aria-labelledby="install-title">
+    <header class="section-head">
+      <div><p class="eyebrow">安装与升级</p><h2 id="install-title">第一次怎么装？</h2></div>
+      <a class="text-link link-with-icon" href="https://github.com/Null9797/halo-tv/blob/main/INSTALL.md">完整安装指南 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+    </header>
+    <div class="install-grid">
+      <article><h3>用手机助手</h3><p>连接同一家庭网络，按电视提示连接后选择官方安装包。</p><a class="text-link link-with-icon" href="https://halo-tv.pages.dev/assistant/">查看手机安装步骤 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a></article>
+      <article><h3>用 U 盘</h3><p>把匹配的 TV 版 APK 拷进 U 盘，再从电视的文件管理器打开。</p><a class="text-link link-with-icon" href="https://github.com/Null9797/halo-tv/blob/main/INSTALL.md#u-盘安装">查看 U 盘安装步骤 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a></article>
+      <article id="install-ai"><h3>用电脑端 AI 指令</h3><p>填写设备信息，将安装指令交给支持执行 ADB 的电脑端 AI 助手。</p><a class="text-link link-with-icon" href="https://halo-tv.pages.dev/help/update-and-setup.html">查看 AI 安装指令 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a></article>
+    </div>
+    <div class="upgrade"><strong>已有 HaloTV？</strong><span>电视控制中心 <b aria-hidden="true">→</b> 软件更新 <b aria-hidden="true">→</b> 检查更新</span></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="frame footer-layout">
+    <div><a class="site-brand" href="#top"><img src="/images/showcase/redesign-logo.webp" width="36" height="36" alt="">HaloTV</a><p>免费开源的安卓电视桌面。基于 <a href="https://github.com/pengchujin/aerial-tv">Aerial</a> 二次开发。<a href="https://github.com/Null9797/halo-tv/blob/main/LICENSE">MIT 许可</a>。</p></div>
+    <nav aria-label="页脚导航">
+      <a class="link-with-icon" href="https://github.com/Null9797/halo-tv">GitHub <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+      <a class="link-with-icon" href="https://github.com/Null9797/halo-tv/blob/main/FAQ.md">常见问题 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+      <a class="link-with-icon" href="https://halo-tv.pages.dev/feedback/">问题反馈 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+      <a class="link-with-icon" href="#top">返回顶部 <svg class="arrow-icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg></a>
+    </nav>
+  </div>
+</footer>
+<dialog class="image-dialog" aria-label="放大实机画面">
+  <form method="dialog"><button class="button secondary compact" type="submit">关闭 <span aria-hidden="true">×</span></button></form>
+  <img id="dialog-img" alt="">
+</dialog>
 </body>
 </html>
