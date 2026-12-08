@@ -44,11 +44,11 @@ Download the APK for your edition and follow the TV's installation prompts. The 
 
 Standard and Guard share the same Android package ID, so choose one. Lite uses a separate package ID and supports its lightweight launcher guard on Android 5.0 or later.
 
-### HaloTV Mobile Assistant 1.2
+### HaloTV Mobile Assistant 1.2.1
 
 Use an Android 8.0 or later phone to connect to a TV on the same home network, select an official HaloTV edition, and check launcher guard status. Open the Install & Debug tab to check for phone-assistant updates over the Internet.
 
-[Download the Android app](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-1.2.apk) · [Setup guide](https://halo-tv.pages.dev/assistant/) · [GitHub release and source](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.2)
+[Download the Android app](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-1.2.1.apk) · [Setup guide](https://halo-tv.pages.dev/assistant/) · [GitHub release and source](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.2.1)
 
 ## Everyday features
 
