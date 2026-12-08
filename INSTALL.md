@@ -13,7 +13,7 @@ Standard / Guard：Android 5.0+，内部号 **348**；Lite：Android 4.0+，内�
 
 ## 手机助手安装
 
-1. 在 Android 8.0 或更高版本的手机上安装 [HaloTV 手机助手 1.1](https://halo-tv.pages.dev/assistant/)。
+1. 在 Android 8.0 或更高版本的手机上安装 [HaloTV 手机助手](https://halo-tv.pages.dev/assistant/)。
 2. 让手机和电视接入同一家庭网络。在电视的系统设置中启用可用的调试方式，按助手提示完成连接和电视端确认。
 3. 点「安装 HaloTV」，选择相应版别或导入官方 APK。审核安装选择后确认。部分机型仍需要用遥控器确认。
 
