@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "packageName": "app.halotv.assistant",
-  "versionCode": 12,
-  "versionName": "1.2",
+  "versionCode": 13,
+  "versionName": "1.2.1",
   "minSdk": 26,
-  "sha256": "04010bea5e22ec43fac3e0622bcd622e5b9a5c21c6d620f920dafcf868d3de91",
-  "notes": "改进电视发现与 ADB 连接，支持粘贴完整电视地址，区分连接端口与六位码配对端口，并修复连接后首条请求可能卡住的问题。"
+  "sha256": "db802d82f36df98be284feb8607a828d3631d0721521d17210f7cab3dab86aa9",
+  "notes": "修复部分手机将官方 HaloTV 安装包误判为无官方签名的问题。在线安装、本地导入和已安装版本识别均直接验证 APK 数字签名和官方证书。"
 }

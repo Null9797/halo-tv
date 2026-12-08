@@ -6,7 +6,7 @@
 
 | 我想做什么 | 从这里开始 |
 | :--- | :--- |
-| 下载手机助手 1.2 | [官网下载与使用](https://halo-tv.pages.dev/assistant/) · [发行页与源码](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.2) |
+| 下载手机助手 1.2.1 | [官网下载与使用](https://halo-tv.pages.dev/assistant/) · [发行页与源码](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.2.1) |
 | 下载或安装 HaloTV | [4.2.1 正式版](https://github.com/Null9797/halo-tv/releases/latest) · [安装教程](../INSTALL.md) |
 | 设置桌面守护 | [守护诊断工具](HALO_GUARD_TOOL.md) · [官网更新与守护指引](https://halo-tv.pages.dev/help/update-and-setup.html) |
 | 查询兼容性或反馈问题 | [常见问题](../FAQ.md) · [GitHub Issues](https://github.com/Null9797/halo-tv/issues) |
