@@ -44,11 +44,16 @@ Download the APK for your edition and follow the TV's installation prompts. The 
 
 Standard and Guard share the same Android package ID, so choose one. Lite uses a separate package ID and supports its lightweight launcher guard on Android 5.0 or later.
 
-### HaloTV Mobile Assistant 1.2.1
+### HaloTV Mobile Assistant
 
-Use an Android 8.0 or later phone to connect to a TV on the same home network, select an official HaloTV edition, and check launcher guard status. Open the Install & Debug tab to check for phone-assistant updates over the Internet.
+Connect your phone and TV to the same home network to install an official HaloTV edition or manage your TV. The TV must support network debugging for installation through the assistant.
 
-[Download the Android app](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-1.2.1.apk) · [Setup guide](https://halo-tv.pages.dev/assistant/) · [GitHub release and source](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.2.1)
+| Platform | Requirements | Download | GitHub |
+| --- | --- | --- | --- |
+| **Android 2.0** | Android 8.0 or later | [APK](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-2.0.apk) · [Source ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-2.0-source.zip) | [Release](https://github.com/Null9797/halo-tv/releases/tag/assistant-v2.0) |
+| **iOS 1.0** | iOS 16.0 or later. Self-sign the IPA before sideloading. | [IPA](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-1.0-unsigned.ipa) · [Source ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-1.0-source.zip) | [Release](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v1.0) |
+
+[Setup guide (Chinese)](https://halo-tv.pages.dev/assistant/) · [SHA-256 checksums](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 
 ## Everyday features
 
