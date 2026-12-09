@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "packageName": "app.halotv.assistant",
-  "versionCode": 13,
-  "versionName": "1.2.1",
+  "versionCode": 16,
+  "versionName": "2.0",
   "minSdk": 26,
-  "sha256": "db802d82f36df98be284feb8607a828d3631d0721521d17210f7cab3dab86aa9",
-  "notes": "修复部分手机将官方 HaloTV 安装包误判为无官方签名的问题。在线安装、本地导入和已安装版本识别均直接验证 APK 数字签名和官方证书。"
+  "sha256": "e4320ea539f9d988702888c7dcee763a4e110bedaba71cd423c18b9f8725e782",
+  "notes": "连接页重新布局，搜索电视和手动输入入口移到上次连接之前。底栏新增帮助，检查更新无需连接电视。"
 }

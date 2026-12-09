@@ -2,13 +2,19 @@
   background: radial-gradient(ellipse at 78% 26%, #193875 0%, #0d1b36 32%, transparent 68%), #080d1b;
   padding: clamp(58px, 8vw, 112px) 0;
 }
-.assistant-split {display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,32%);align-items:center;gap:clamp(32px,6vw,90px)}
-.assistant-kicker {color:#9dd8ff;font-size:1rem;font-weight:680;letter-spacing:.06em;margin:0 0 16px}
+.assistant-split {display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,37%);align-items:center;gap:clamp(24px,4vw,56px)}
 .assistant-hero h1 {font-size:clamp(2.4rem, 6.3vw, 5rem);line-height:1.08;letter-spacing:-.055em;margin:0;color:#f5f9ff}
 .assistant-intro {font-size:clamp(1rem,1.8vw,1.32rem);color:#c5d9ed;line-height:1.65;max-width:35ch;margin:22px 0 29px}
 .assistant-links {color:#b7cde5;line-height:1.7;font-size:.96rem;margin-top:22px}
 .assistant-links a {color:#a7ddff;text-underline-offset:4px}
-.assistant-demo {margin:0;justify-self:center;width:min(100%,260px);text-align:center}
+.assistant-platforms {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.assistant-platform {display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:16px;border:1px solid #4c6c9470;border-radius:14px;background:#0c1627}
+.assistant-platform h2 {font-size:1.15rem;margin:0;color:#eff6ff}
+.assistant-platform p {font-size:.9rem;line-height:1.5;margin:0;color:#b7cde5}
+.assistant-platform a:not(.button) {color:#a7ddff;text-underline-offset:4px}
+.assistant-platform .button {margin-top:auto}
+.assistant-demos {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:12px;width:min(100%,420px);margin-inline:auto}
+.assistant-demo {margin:0;text-align:center}
 .assistant-demo img {width:100%;height:auto;display:block;border-radius:22px;border:1px solid #a7ccff44;box-shadow:0 24px 46px #030a13bd}
 .assistant-demo figcaption {padding-top:12px;line-height:1.4;font-size:.82rem;color:#a9bfda}
 .assistant-help h2 {margin-top:0}
@@ -19,6 +25,6 @@
 .assistant-help details {margin:12px 0;border-bottom:1px solid #21354e;padding-bottom:14px;color:#d4e4f5}
 .assistant-help details summary {font-weight:640;cursor:pointer}
 .assistant-help details p{line-height:1.65}
-@media(max-width:650px){.assistant-split{grid-template-columns:1fr}.assistant-steps{grid-template-columns:1fr;gap:10px}.assistant-demo{width:min(61%,250px)}}
+@media(max-width:650px){.assistant-split{grid-template-columns:1fr}.assistant-steps{grid-template-columns:1fr;gap:10px}.assistant-demos{width:min(100%,370px)}}
 @media(max-width:430px){.assistant-hero .wrap,.assistant-help{width:calc(100% - 34px)}}
 .header-inner-compact{grid-template-columns:1fr auto}

@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#081022">
-  <meta name="description" content="HaloTV 手机助手 1.2.1。在安卓手机上给电视安装 HaloTV，保存电视链接后管理桌面设置。">
-  <meta property="og:title" content="HaloTV 手机助手 1.2.1">
-  <meta property="og:description" content="在安卓手机上安装 HaloTV 4.2.1，并管理电视桌面设置。">
+  <meta name="description" content="下载 HaloTV 手机助手 Android 2.0 与 iOS 1.0。在手机上给电视安装 HaloTV，保存电视链接后管理桌面设置。">
+  <meta property="og:title" content="HaloTV 手机助手">
+  <meta property="og:description" content="安卓手机和 iPhone 都可安装、调试和管理电视上的 HaloTV。">
   <link rel="icon" href="/images/brand/halotv.png">
   <link rel="canonical" href="https://halo-tv.pages.dev/assistant/">
   <link rel="stylesheet" href="/site.css">
   <link rel="stylesheet" href="/assistant/assistant.css">
-  <title>HaloTV 手机助手 1.2.1 · 官网</title>
+  <title>HaloTV 手机助手 · 官网</title>
 </head>
 <body>
   <a class="skip" href="#content">跳至正文</a>
@@ -25,16 +25,28 @@
     <section class="assistant-hero">
       <div class="wrap assistant-split">
         <div>
-          <p class="assistant-kicker">安卓手机端 · 1.2.1 正式版</p>
           <h1>HaloTV 手机助手</h1>
-          <p class="assistant-intro">用安卓手机给电视安装 HaloTV。也可保存电视的扫码设置链接，在手机助手里调整电视桌面。</p>
-          <div class="actions">
-            <a class="button button-primary" href="/assistant/HaloTV-Mobile-Assistant-1.2.1.apk" download>下载手机助手 1.2.1</a>
-            <a class="button button-outline" href="https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.2.1">GitHub 发行页</a>
+          <p class="assistant-intro">用安卓手机或 iPhone 给电视安装 HaloTV。保存电视的扫码设置链接后，也可以在手机上调整电视桌面。</p>
+          <div class="assistant-platforms">
+            <section class="assistant-platform" aria-labelledby="android-title">
+              <h2 id="android-title">Android 2.0</h2>
+              <p>Android 8.0 及以上</p>
+              <a class="button button-primary" href="/assistant/HaloTV-Mobile-Assistant-2.0.apk" download>下载 APK</a>
+              <p><a href="/assistant/HaloTV-Mobile-Assistant-2.0-source.zip" download>源码 ZIP</a><span aria-hidden="true"> · </span><a href="https://github.com/Null9797/halo-tv/releases/tag/assistant-v2.0">GitHub</a></p>
+            </section>
+            <section class="assistant-platform" aria-labelledby="ios-title">
+              <h2 id="ios-title">iOS 1.0</h2>
+              <p>iOS 16.0 及以上，需自签安装</p>
+              <a class="button button-primary" href="/assistant/HaloTV-Mobile-Assistant-iOS-1.0-unsigned.ipa" download>下载 IPA</a>
+              <p><a href="/assistant/HaloTV-Mobile-Assistant-iOS-1.0-source.zip" download>源码 ZIP</a><span aria-hidden="true"> · </span><a href="https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v1.0">GitHub</a></p>
+            </section>
           </div>
-          <p class="assistant-links">需要 Android 8.0 或更高版本。<br><a href="/assistant/HaloTV-Mobile-Assistant-1.2.1-source.zip" download>完整源码</a><span aria-hidden="true"> · </span><a href="/assistant/SHA256SUMS.txt">SHA-256 校验</a></p>
+          <p class="assistant-links"><a href="/assistant/SHA256SUMS.txt">SHA-256 校验值</a></p>
         </div>
-        <figure class="assistant-demo"><img src="/assistant/install-1.1.1.jpg" width="540" height="1170" alt="HaloTV 手机助手的安装与调试页，顶部显示手机助手更新入口" decoding="async"><figcaption>安装与调试首页</figcaption></figure>
+        <div class="assistant-demos">
+          <figure class="assistant-demo"><img src="/assistant/install-android-2.0.webp" width="560" height="995" alt="Android 版的连接电视页面" decoding="async"><figcaption>Android 2.0</figcaption></figure>
+          <figure class="assistant-demo"><img src="/assistant/install-ios-1.0.webp" width="544" height="1220" alt="iOS 版的连接电视页面" decoding="async"><figcaption>iOS 1.0</figcaption></figure>
+        </div>
       </div>
     </section>
     <section class="wrap band assistant-help" aria-labelledby="connect-title">
@@ -45,8 +57,8 @@
         <li><h3>检查桌面守护</h3><p>安装后可返回设备页查看状态。可用选项由电视固件决定。需要恢复原厂桌面时，先按提示恢复，再决定是否卸载。</p></li>
       </ol>
       <details><summary>如何在助手里打开电视的扫码设置？</summary><p>在电视上打开「手机扫码设置」，将显示的完整链接粘贴到助手的「管理 HaloTV」。也可以用手机扫描二维码，再将链接分享给助手。保存后可直接打开电视的设置网页，调整桌面、上传素材和管理儿童题库。</p></details>
-      <details><summary>1.2.1 有哪些变化？</summary><p>修复部分手机将官方 HaloTV 安装包误报为无官方签名的问题。在线安装、本地 APK 导入和识别电视上安装的 HaloTV 均直接核对 APK 数字签名与官方证书。</p></details>
-      <details><summary>已安装手机助手，怎么更新？</summary><p>旧版找不到更新入口时，可在本页下载 1.2.1，直接覆盖安装。升级后，打开「安装与调试」点击顶部的「手机助手更新」，再按安卓手机上的提示确认安装。</p></details>
+      <details><summary>iPhone 下载 IPA 后怎么安装？</summary><p>下载 IPA 后，用自己的签名在 iPhone 上侧载。安装完成后，按系统提示允许本地网络访问，助手才能搜索同一网络里的电视。</p></details>
+      <details><summary>已安装手机助手，怎么更新？</summary><p>在「安装与调试」顶部点「检查更新」，手机联网即可使用。安卓也可以从本页下载 APK 覆盖安装。iPhone 下载新版 IPA 后，按原来的自签方式安装。</p></details>
       <p class="assistant-links"><a href="https://github.com/Null9797/halo-tv/blob/main/INSTALL.md">完整安装指南</a><span aria-hidden="true"> · </span><a href="https://github.com/Null9797/halo-tv/issues/new/choose">提交问题</a></p>
     </section>
   </main>
