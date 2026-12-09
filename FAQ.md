@@ -11,7 +11,7 @@ Android 5.0+ 优先 Standard；明确拒绝注册第三方 HOME 时尝试 Guard�
 
 ## 手机助手与手机扫码设置怎么选？
 
-[HaloTV 手机助手](https://halo-tv.pages.dev/assistant/) 有 Android 2.0 和 iOS 1.0，可连接电视、安装官方 HaloTV 或查看守护状态。iPhone 版需要自签安装。电视上的「手机扫码设置」可以在助手的「管理 HaloTV」或手机浏览器中打开，用于修改设置、上传素材和管理题库。
+[HaloTV 手机助手](https://halo-tv.pages.dev/assistant/) 有 Android 2.1 和 iOS 1.0，可连接电视、安装官方 HaloTV 或查看守护状态。iPhone 版需要自签安装。电视上的「手机扫码设置」可以在助手的「管理 HaloTV」或手机浏览器中打开，用于修改设置、上传素材和管理题库。
 
 ## 如何显示灵动岛里的音乐？
 Standard 和 Guard 进入「HaloTV 设置 → 桌面灵动岛」，打开开关并授予通知使用权，选择音乐来源 App。播放歌曲后按 Home 返回桌面。播放器需要支持后台播放及安卓系统媒体会话。请在音乐软件内开启后台播放，再用遥控器选中灵动岛并确认。相关反馈见 [#110](https://github.com/Null9797/halo-tv/issues/110) 与 [#122](https://github.com/Null9797/halo-tv/issues/122)。
