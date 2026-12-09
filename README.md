@@ -13,7 +13,7 @@
   <a href="#网盘下载">网盘下载</a> ·
   <a href="#下载与安装">下载与安装</a> ·
   <a href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip">完整源码 ZIP</a> ·
-  <a href="https://halo-tv.pages.dev/assistant/">手机助手 1.2.1</a> ·
+  <a href="https://halo-tv.pages.dev/assistant/">手机助手 Android 2.0 / iOS 1.0</a> ·
   <a href="docs/README.md">文档</a> ·
   <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> ·
   <a href="docs/README.en.md">English</a>
@@ -31,7 +31,7 @@
 
 <p align="center">
   <a href="#下载与安装"><img src="website/images/showcase/redesign-cta-tv.png" width="135" alt="下载 HaloTV"></a>
-  <a href="https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-1.2.1.apk"><img src="website/images/showcase/redesign-cta-phone.png" width="172" alt="下载 HaloTV 手机助手"></a>
+  <a href="#用手机设置电视"><img src="website/images/showcase/redesign-cta-phone.png" width="172" alt="下载 HaloTV 手机助手"></a>
   <a href="https://halo-tv.pages.dev/#quark-download"><img src="website/images/showcase/redesign-cta-quark.png" width="184" alt="复制网盘链接下载安装包"></a>
 </p>
 
@@ -79,14 +79,19 @@
 
 ## 用手机设置电视
 
-**HaloTV 手机助手 1.2.1** 适用于 Android 8.0 及以上的手机。在同一家庭网络中连接电视，安装 HaloTV、管理桌面或上传素材。保存电视的设置链接后，可以从手机直接回到管理页。打开「安装与调试」，在顶部选择「手机助手更新」。手机联网即可检查更新，无需连接电视。
+让手机与电视连接同一家庭网络，即可搜索或手动连接电视、安装 HaloTV，或打开电视的扫码设置。电视需支持网络调试。
 
-[下载手机助手](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-1.2.1.apk) · [手机助手连接和使用指南](https://halo-tv.pages.dev/assistant/) · [GitHub 发布页](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.2.1)
+| 手机系统 | 版本与要求 | 官网下载 | GitHub |
+| :--- | :--- | :--- | :--- |
+| Android | **2.0** · Android 8.0+ | [APK](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-2.0.apk) · [源码 ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-2.0-source.zip) | [发行页](https://github.com/Null9797/halo-tv/releases/tag/assistant-v2.0) |
+| iPhone | **1.0** · iOS 16.0+，需自签 | [IPA](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-1.0-unsigned.ipa) · [源码 ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-1.0-source.zip) | [发行页](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v1.0) |
+
+[手机助手连接和使用指南](https://halo-tv.pages.dev/assistant/) · [SHA-256 校验值](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 
 <table align="center">
   <tr>
-    <td align="center"><a href="website/assistant/install-1.1.1.jpg"><img src="website/assistant/install-1.1.1.jpg" width="200" alt="HaloTV 手机助手安装与调试页面"></a><br>安装与调试</td>
-    <td align="center"><a href="website/images/showcase/redesign-phone-manage.webp"><img src="website/images/showcase/redesign-phone-manage.webp" width="200" alt="HaloTV 手机助手管理 HaloTV 页面"></a><br>管理 HaloTV</td>
+    <td align="center"><a href="website/assistant/install-android-2.0.webp"><img src="website/assistant/install-android-2.0.webp" width="200" alt="Android 版手机助手连接电视页面"></a><br>Android 2.0</td>
+    <td align="center"><a href="website/assistant/install-ios-1.0.webp"><img src="website/assistant/install-ios-1.0.webp" width="200" alt="iOS 版手机助手连接电视页面"></a><br>iOS 1.0</td>
   </tr>
 </table>
 
@@ -100,6 +105,6 @@
 
 ## 开源项目
 
-[电视源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip) · [助手源码](https://github.com/Null9797/halo-tv/releases/tag/assistant-v1.2.1) · [历史版本与源码](https://github.com/Null9797/halo-tv/releases) · [贡献说明](CONTRIBUTING.md)
+[电视源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip) · [Android 助手源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-2.0-source.zip) · [iOS 助手源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-1.0-source.zip) · [历史版本与源码](https://github.com/Null9797/halo-tv/releases) · [贡献说明](CONTRIBUTING.md)
 
 HaloTV 基于 [Aerial](https://github.com/pengchujin/aerial-tv) 二次开发，由 Null_ 整理发布。保留原版权和 [MIT 许可](LICENSE)。[开源致谢](docs/NOTICE.md)
