@@ -1,0 +1,38 @@
+{
+  "version": "4.3",
+  "tag": "v4.3-halo",
+  "unitTests": {
+    "standard": 897,
+    "guard": 897,
+    "lite": 259
+  },
+  "failed": 0,
+  "skipped": 0,
+  "apkSignerSha256": "ed28a19770dac5f926e7adf27224f05dd07d1a6dd54af89fc663bbcf102c41dd",
+  "tvPackages": {
+    "standard": {
+      "versionCode": 360,
+      "minSdk": 21,
+      "sha256": "e01b94f30a43d43c191fa83bbf3f79d0ed2ca7e3acc6e0230fa5df6d7777d1bd",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-standard.apk"
+    },
+    "guard": {
+      "versionCode": 360,
+      "minSdk": 21,
+      "sha256": "329e10b7faf8f83b92e20004cd83567a5632bd2b51e80cbee4cbbed5875ab5d5",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-guard.apk"
+    },
+    "lite": {
+      "versionCode": 202,
+      "minSdk": 14,
+      "sha256": "355f3c07c92f77b0b06a8320704beefa6bf82fb892f47afa5bced0bf88d85fc5",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-lite.apk"
+    }
+  },
+  "checks": [
+    "signed APK alignment and ZIP integrity",
+    "Android TV emulator: same-edition upgrade from 4.2.1 and 4.2.5 and launch, six paths",
+    "source archive matches tested source except release versioning and README",
+    "assistant downloads match their respective Android 2.1 and iOS 1.0 releases"
+  ]
+}

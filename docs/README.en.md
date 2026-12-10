@@ -2,8 +2,8 @@
   <img src="../website/images/brand/halotv.png" width="112" height="112" alt="HaloTV logo">
   <h1>HaloTV</h1>
   <p><strong>Your TV, your home screen.</strong></p>
-  <p>Free, open-source launcher for Android TV · Release 4.2.1</p>
-  <p><a href="https://halo-tv.pages.dev/">Official website</a> · <a href="#quark-drive-downloads">Quark Drive</a> · <a href="#download-and-install">Download and install</a> · <a href="https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip">Full source ZIP</a> · <a href="README.md">Documentation (Chinese)</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="../README.md">简体中文</a></p>
+  <p>Free, open-source launcher for Android TV · Release 4.3</p>
+  <p><a href="https://halo-tv.pages.dev/">Official website</a> · <a href="#quark-drive-downloads">Quark Drive</a> · <a href="#download-and-install">Download and install</a> · <a href="https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-source.zip">Full source ZIP</a> · <a href="README.md">Documentation (Chinese)</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="../README.md">简体中文</a></p>
 </div>
 
 [![HaloTV 4.2 on a TV showing a static wallpaper, clock, compact weather and app row](../website/images/showcase/main-4.2.jpg)](../website/images/showcase/main-4.2.jpg)
@@ -26,7 +26,7 @@ HaloTV is based on [Aerial](https://github.com/pengchujin/aerial-tv) and publish
 2. Sign in, choose Standard, Guard, or Lite, and save it to your drive.
 3. Download the APK and follow the [installation guide](../INSTALL.md) to install it on your TV.
 
-Keep the share link to check for newer uploads. Check the APK version before saving it. The direct links below provide 4.2 even if the share has yet to be updated.
+Keep the share link to check for newer uploads. Check the APK version before saving it. The direct links below provide 4.3 even if the share has yet to be updated.
 
 ### Direct downloads from the website and GitHub
 
@@ -34,11 +34,11 @@ If this is your first installation, choose the edition that fits your TV. If you
 
 | Edition | Use case | Website | GitHub |
 | --- | --- | --- | --- |
-| **Standard** | Android 5.0+; try this first | [APK](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-standard.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-standard.apk) |
-| **Guard** | Android 5.0+; try it on firmware that restricts third-party launchers | [APK](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-guard.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-guard.apk) |
-| **Lite** | Android 4.0+; designed for older or lower-powered TVs | [APK](https://halo-tv.pages.dev/updates/HaloTV-4.2.1-lite.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-lite.apk) |
+| **Standard** | Android 5.0+; try this first | [APK](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-4.3-%E6%A0%87%E5%87%86%E7%89%88.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-standard.apk) |
+| **Guard** | Android 5.0+; try it on firmware that restricts third-party launchers | [APK](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-4.3-%E5%AE%88%E6%8A%A4%E7%89%88.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-guard.apk) |
+| **Lite** | Android 4.0+; designed for older or lower-powered TVs | [APK](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-4.3-%E8%BD%BB%E9%87%8F%E7%89%88.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-lite.apk) |
 
-[Installation guide (Chinese)](../INSTALL.md) · [4.2.1 release](https://github.com/Null9797/halo-tv/releases/tag/v4.2.1-halo) · [SHA-256 checksums](releases/SHA256SUMS-4.2.1.txt)
+[Installation guide (Chinese)](../INSTALL.md) · [4.3 release](https://github.com/Null9797/halo-tv/releases/tag/v4.3-halo) · [SHA-256 checksums](releases/SHA256SUMS-4.3.txt)
 
 Download the APK for your edition and follow the TV's installation prompts. The installation guide covers transferring the APK and installing it with ADB. Existing independent installations can check for an update under **Control Center → Software Update**. HaloTV tries the official website first and uses GitHub as a fallback.
 
@@ -50,8 +50,8 @@ Connect your phone and TV to the same home network to install an official HaloTV
 
 | Platform | Requirements | Download | GitHub |
 | --- | --- | --- | --- |
-| **Android 2.1** | Android 8.0 or later | [APK](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-2.1.apk) · [Source ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-2.1-source.zip) | [Release](https://github.com/Null9797/halo-tv/releases/tag/assistant-v2.1) |
-| **iOS 1.0** | iOS 16.0 or later. Self-sign the IPA before sideloading. | [IPA](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-1.0-unsigned.ipa) · [Source ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-1.0-source.zip) | [Release](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v1.0) |
+| **Android 2.1** | Android 8.0 or later | [APK](https://halo-tv.pages.dev/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8B%E5%AE%89%E5%8D%93%E7%89%88-2.1.apk) · [Source ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-2.1-source.zip) | [Release](https://github.com/Null9797/halo-tv/releases/tag/assistant-v2.1) |
+| **iOS 1.0** | iOS 16.0 or later. Self-sign the IPA before sideloading. | [IPA](https://halo-tv.pages.dev/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8BiOS%E7%89%88-1.0%EF%BC%88%E9%9C%80%E8%87%AA%E7%AD%BE%E5%AE%89%E8%A3%85%EF%BC%89.ipa) · [Source ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-1.0-source.zip) | [Release](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v1.0) |
 
 [Setup guide (Chinese)](https://halo-tv.pages.dev/assistant/) · [SHA-256 checksums](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 
@@ -72,15 +72,15 @@ Connect your phone and TV to the same home network to install an official HaloTV
 
 The full-size screenshots are 1920 × 1080 and show HaloTV 4.2 on a real TV. What you see on your TV may vary with the device and your settings.
 
-## What's new in 4.2.1
+## What's new in 4.3
 
-Fresh installations show compact memory and network speed by default. 4.2.1 improves video transitions and remote focus. Mobile Assistant 1.1 saves the TV setup link after pairing.
+The Dock now rises under the focused app and settles when focus moves away. Inter, heavier Chinese text and a retuned flip clock improve readability. More preinstalled TV apps appear in the launcher, and all editions support custom folder names.
 
-HaloTV 4.2 redesigns the Control Center, settings, wallpapers and screensavers. It adds compact weather, available memory in the status area, dim flip-clock text, and filename ordering for local video wallpaper. The Kids mode question bank now has 5,077 new questions. The release notes include issue links and outstanding device retests.
+The new screensaver follows the current desktop wallpaper. Standard and Guard can also continue local or online videos. This release improves 4K still-image memory usage, first-frame display, remote focus and sound in settings, and photo and video upload feedback. Parents can set quiz length, passing score and reward time separately. Device-specific guard and standby fixes are detailed in the full release notes.
 
-Standard and Guard use build `346`. Lite uses build `188`.
+Standard and Guard use build **360**. Lite uses **202**. All three editions passed same-edition upgrade and launch checks from both 4.2.1 and the latest 4.2.5 test build on an Android TV emulator.
 
-[4.2.1 release notes (Chinese)](releases/RELEASE-4.2.1.md) · [Release history](../RELEASE_NOTES.md) · [Build verification](releases/VERIFICATION-4.2.json)
+[Full 4.3 release notes (Chinese)](releases/RELEASE-4.3.md) · [Release history](../RELEASE_NOTES.md) · [Build verification](releases/VERIFICATION-4.3.json)
 
 ## Installation help and feedback
 
@@ -90,11 +90,11 @@ Standard and Guard use build `346`. Lite uses build `188`.
 
 **Can I keep Aerial installed?** Yes. The independent edition of HaloTV can run alongside Aerial with separate permissions and app data. Enable only one launcher guard at a time.
 
-**Can I update my existing installation to 4.2.1?** You can update an independent installation by installing the same edition over it. The independent APK cannot replace a legacy installation with a different package ID. Version 3.2.4 removed settings import across package IDs.
+**Can I update my existing installation to 4.3?** You can update an independent installation by installing the same edition over it. The independent APK cannot replace a legacy installation with a different package ID. Version 3.2.4 removed settings import across package IDs.
 
 **Will the default launcher, start at boot, and launcher guard work on my TV?** Availability depends on your TV firmware and the permissions granted by the system. Use the diagnostic guide to check whether the guard is actually active.
 
-**What if the online update fails?** Manually download the matching 4.2.1 APK from the table and use an installation method your TV supports. The full FAQ covers download failures and system installation restrictions.
+**What if the online update fails?** Manually download the matching 4.3 APK from the table and use an installation method your TV supports. The full FAQ covers download failures and system installation restrictions.
 
 ### Report a problem or suggest a feature
 
@@ -106,4 +106,4 @@ Search [existing GitHub Issues](https://github.com/Null9797/halo-tv/issues) firs
 - The Bing wallpaper archive is provided by [YanGN](https://github.com/ygnstudio/bing_wallpaper_archive). The online video catalogue references [Aerial Views](https://github.com/theothernt/AerialViews), and the videos are from Apple. Media rights belong to their respective owners.
 - HaloTV is neither affiliated with nor endorsed by the original Aerial author, Apple, or TV manufacturers.
 
-[Full app source ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip) · [Contributing](../CONTRIBUTING.md) · [Past releases](https://github.com/Null9797/halo-tv/releases)
+[Full app source ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-source.zip) · [Contributing](../CONTRIBUTING.md) · [Past releases](https://github.com/Null9797/halo-tv/releases)

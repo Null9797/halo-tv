@@ -7,20 +7,22 @@
 | 我想做什么 | 从这里开始 |
 | :--- | :--- |
 | 下载手机助手 | [官网与使用指南](https://halo-tv.pages.dev/assistant/) · [Android 2.1](https://github.com/Null9797/halo-tv/releases/tag/assistant-v2.1) · [iOS 1.0](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v1.0) |
-| 下载或安装 HaloTV | [4.2.1 正式版](https://github.com/Null9797/halo-tv/releases/latest) · [安装教程](../INSTALL.md) |
+| 下载或安装 HaloTV | [4.3 正式版](https://github.com/Null9797/halo-tv/releases/latest) · [安装教程](../INSTALL.md) |
 | 设置桌面守护 | [守护诊断工具](HALO_GUARD_TOOL.md) · [官网更新与守护指引](https://halo-tv.pages.dev/help/update-and-setup.html) |
 | 查询兼容性或反馈问题 | [常见问题](../FAQ.md) · [GitHub Issues](https://github.com/Null9797/halo-tv/issues) |
-| 校验安装包、查看构建结果 | [4.2.1 校验值](releases/SHA256SUMS-4.2.1.txt) · [构建验证](releases/VERIFICATION-4.2.json) · [最新校验值](../SHA256SUMS.txt) |
+| 校验安装包、查看构建结果 | [4.3 校验值](releases/SHA256SUMS-4.3.txt) · [构建验证](releases/VERIFICATION-4.3.json) · [最新校验值](../SHA256SUMS.txt) |
 
 ## 版本记录
 
-[4.2.1 完整源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.2.1-halo/HaloTV-4.2.1-source.zip) · [贡献说明](../CONTRIBUTING.md)
+[4.3 完整源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-source.zip) · [贡献说明](../CONTRIBUTING.md)
 
-[4.2.1 更新说明](releases/RELEASE-4.2.1.md) · [累计更新记录](../RELEASE_NOTES.md) · [历史安装包、源码和校验文件](https://github.com/Null9797/halo-tv/releases)
+[4.3 更新说明](releases/RELEASE-4.3.md) · [累计更新记录](../RELEASE_NOTES.md) · [历史安装包、源码和校验文件](https://github.com/Null9797/halo-tv/releases)
 
 <details>
 <summary>历史版本文档</summary>
 
+- 4.2.1 · [更新说明](releases/RELEASE-4.2.1.md) · [校验值](releases/SHA256SUMS-4.2.1.txt)
+- 4.2 · [更新说明](releases/RELEASE-4.2.md) · [校验值](releases/SHA256SUMS-4.2.txt)
 - 4.1 · [更新说明](releases/RELEASE-4.1.md) · [校验值](releases/SHA256SUMS-4.1.txt) · [构建验证](releases/VERIFICATION-4.1.json)
 - 4.0 · [更新说明](releases/RELEASE-4.0.md) · [校验值](releases/SHA256SUMS-4.0.txt) · [构建验证](releases/VERIFICATION-4.0.json)
 - 3.6.1 · [更新说明](releases/RELEASE-3.6.1.md) · [校验值](releases/SHA256SUMS-3.6.1.txt) · [构建验证](releases/VERIFICATION-3.6.1.json)

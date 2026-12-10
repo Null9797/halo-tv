@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="从 HaloTV 4.2.1 到 4.3 的完整更新清单、适用机型和安装包。">
+  <title>HaloTV电视桌面 4.3 正式版 · 完整更新清单</title>
+  <link rel="icon" type="image/png" href="/images/brand/halotv.png">
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳至正文</a>
+  <header class="site-header"><div class="wrap header-inner header-inner-compact">
+    <a class="brand" href="/" aria-label="HaloTV 首页"><img src="/images/brand/halotv.png" width="42" height="42" alt=""><span>HaloTV</span></a>
+    <a class="button button-small button-outline header-download" href="/#download">下载</a>
+  </div></header>
+  <main id="content" class="document body-copy">
+    <a class="breadcrumb" href="/">← HaloTV 首页</a>
+    <h1>HaloTV电视桌面 4.3 正式版</h1>
+    <p class="intro">本次汇总自 4.2.1 正式版以来的全部更新。标准版和守护版构建号为 360，轻量版为 202。已安装 HaloTV 的用户可以在电视「控制中心 → 软件更新」检查更新，也可以选择与原来相同的版别覆盖安装，保留已有设置和素材。</p>
+    <p class="context-links"><a href="/#download">下载电视版</a><a href="/assistant/">下载手机助手</a><a href="https://github.com/Null9797/halo-tv/releases/tag/v4.3-halo">GitHub Releases</a></p>
+    <section class="panel"><h2>桌面外观和字体</h2>
+      <ul>
+        <li><strong>三版统一更名为「HaloTV电视桌面」</strong>。应用图标、电视启动器横幅和软件内的品牌图替换为新版 Logo，无障碍服务显示名简化为「HaloTV 桌面守护」。</li>
+        <li><strong>统一英文字体和数字字体</strong>。原先部分界面使用的 Outfit 换成 Inter，覆盖桌面、设置、弹窗、扫码页和手机管理网页。老系统继续使用系统字体和兼容字形。</li>
+        <li><strong>中文更易看清</strong>。适当加重中文笔画，改善日期、天气、问候语、设置说明和应用名称在电视上的可读性。</li>
+        <li><strong>调整桌面时钟</strong>。大号时间数字稍微减细，数字与冒号之间拉开一点距离。桌面设置按钮按底栏最后一项对齐。</li>
+        <li><strong>重调翻页时钟</strong>。时、分大数字统一可见高度，解决个别数字看起来特别大的问题。新数字更大、更修长，字重稍轻。秒数向内留出安全距离，底部日期等小字也略微放大。</li>
+      </ul>
+    </section>
+    <section class="panel"><h2>Dock、应用列表和文件夹</h2>
+      <ul>
+        <li><strong>新增 Dock 驼峰效果</strong>。遥控器选中应用时，图标放大，Dock 上沿在该图标上方抬起。左右移动时驼峰跟随，焦点离开后底栏恢复平整。</li>
+        <li><strong>改善 Dock 两端的过渡</strong>。首尾图标处的驼峰更低、更窄，贴合圆角。标准版和守护版支持平滑移动，轻量版直接切到新位置，减少额外动画开销。</li>
+        <li><strong>补齐部分电视预装应用</strong>。三版都能识别更多厂商提供的应用入口，覆盖电视应用列表里原先可能漏掉的项目。TCL 真机上已确认「多屏互动」可显示并启动，其他机型仍需逐台复测。</li>
+        <li><strong>文件夹可自定义名称</strong>。三版都可用键盘输入，最多 24 个字符，也可以选预设名称。 <a href="https://github.com/Null9797/halo-tv/issues/145">#145</a></li>
+        <li><strong>修正标准版和守护版的文件夹网格与焦点</strong>。整行图标统一尺寸，同一行左右移动时不再重复触发滚动。短行末尾按右键会留在当前项，避免跳到上一行。 <a href="https://github.com/Null9797/halo-tv/issues/149">#149</a> · <a href="https://github.com/Null9797/halo-tv/issues/152">#152</a> · <a href="https://github.com/Null9797/halo-tv/issues/153">#153</a></li>
+      </ul>
+    </section>
+    <section class="panel"><h2>壁纸、屏保和播放体验</h2>
+      <ul>
+        <li><strong>新增「桌面续播」屏保</strong>。标准版和守护版可接着显示桌面的本地或在线静态壁纸，也可从当前进度继续播放本地或在线视频壁纸。轻量版支持续用当前静态壁纸。该模式可设置是否显示时间。</li>
+        <li><strong>改善本地视频从屏保返回的衔接</strong>。当屏保里的片段符合桌面当前的视频选择时，返回桌面可接着播放该片段。轮播和单片模式会按各自的选择处理。</li>
+        <li><strong>修正动态壁纸首帧迟到时的显示</strong>。在线和本地动态壁纸都会在有效首帧到达后切换到视频，避免播放器已出画而桌面仍盖着静态封面。</li>
+        <li><strong>优化指定 TCL 机型的自动画质</strong>。对只报告最高 1080p 显示模式的 Android 11 TCL MT5879，在线动态壁纸选「自动」时优先使用 1080p，缩短从应用回桌面后的等待。</li>
+        <li><strong>减轻 4K 静态壁纸的内存压力</strong>。低内存设备会缩小壁纸的渲染尺寸。解码或处理时遇到内存不足，会再用较低分辨率重试一次。</li>
+        <li><strong>减少冷启动壁纸闪黑</strong>。启动时已有的壁纸封面会保留到桌面壁纸准备好，或等待超时。涉及厂商固件的冷启动表现仍需对应机型复测。 <a href="https://github.com/Null9797/halo-tv/issues/133">#133</a></li>
+        <li><strong>修正屏保左右键与设置焦点</strong>。静态「桌面续播」中按左或右可直接退出。遥控器从屏保设置左栏按右，优先进入「类型」。切换类型后同步刷新底部说明。</li>
+        <li><strong>减轻图库和预览首开的卡顿</strong>。在线静态图库在后台整理分类和加载缩略图。在线视频预览先显示封面和选中状态，再准备播放。</li>
+      </ul>
+    </section>
+    <section class="panel"><h2>设置、遥控器和家长密码</h2>
+      <ul>
+        <li><strong>优化设置首屏布局</strong>。普通设置页减少首次打开时的布局计算。</li>
+        <li><strong>修正设置弹卡焦点</strong>。时钟、底栏、性能等选择弹卡打开后优先聚焦当前可用项。白色焦点跟随遥控器，勾选标记表示已保存项。关闭弹卡后回到原设置行，灵动岛位置和来源弹卡也接入了这套焦点处理。 <a href="https://github.com/Null9797/halo-tv/issues/134">#134</a></li>
+        <li><strong>恢复弹卡按键声</strong>。在设置的选择弹卡里按方向键、确定或返回，会按用户选定的按键声音反馈。</li>
+        <li><strong>调整电源确认弹窗</strong>。打开时默认聚焦「取消」，降低误触系统电源菜单的概率。守护未连接时可从弹窗直接进入桌面守护设置。</li>
+        <li><strong>减少家长 PIN 输入后的卡顿</strong>。创建、保存和校验 PIN 在后台处理。校验期间可以返回，已经关闭的弹窗不会因为迟到的结果继续执行操作。</li>
+      </ul>
+    </section>
+    <section class="panel"><h2>儿童模式</h2>
+      <ul>
+        <li><strong>首次观看时长和答题奖励分开计算</strong>。例如先看 10 分钟，答题通过后可以续看家长设置的 60 分钟。续看时长可设为 1–120 分钟。</li>
+        <li><strong>可设置每轮题数和过关线</strong>。每轮可出 1–10 道题，家长可指定答对几道才过关。默认出 5 道、答对 4 道通过。</li>
+        <li><strong>只在通过并获得续看时扣次数</strong>。答错可以重试。当天最后一次通过后，仍可使用已经获得的那段时间。</li>
+        <li><strong>实际奖励按剩余额度计算</strong>。每日观看上限和家长设置的停看时间，以先到的为准。结果页显示实际能续看多久，以及时长被缩短的原因。</li>
+        <li><strong>改善换日和旧设置迁移</strong>。符合观看规则时，跨午夜可保留尚未用完的续看时间。升级时会接续旧版已获得的剩余时间。</li>
+        <li><strong>补齐题库和规则说明</strong>。题库按设定题数出题，优先使用家长题库和近期少见的题目，数量不足时补齐。电视端「观看规则」下方加入说明，手机扫码管理页也能设置题数、过关线和奖励。</li>
+      </ul>
+    </section>
+    <section class="panel"><h2>手机扫码管理和上传</h2>
+      <ul>
+        <li><strong>上传照片和视频有明确反馈</strong>。从选文件、传输进度到电视保存，页面都会显示当前状态。结果会列出保存数量和失败数量。</li>
+        <li><strong>补充异常反馈和查找入口</strong>。取消选择、文件过大、图片读取失败、桌面锁定或需要家长密码时有对应提示。电视迟迟未回执时，可以先打开本地素材列表确认是否已保存。</li>
+        <li><strong>减少重复上传和等待</strong>。上传期间防止重复提交。照片保存后尽快回执，视频保存和生成封面分开处理。</li>
+        <li><strong>优化扫码页</strong>。连接地址相同时复用已生成的二维码，手机网页同步支持新的「桌面续播」和儿童模式设置。</li>
+      </ul>
+    </section>
+    <section class="panel"><h2>电视兼容性和守护</h2>
+      <ul>
+        <li><strong>适配 TCL 指定固件的待机双击问题</strong>。针对 TCL MT5879 的 Android 11 V751 固件调整桌面守护的按键过滤，待机和唤醒交给电视固件处理。 <a href="https://github.com/Null9797/halo-tv/issues/144">#144</a></li>
+        <li><strong>改善部分创维电视在桌面内按 Home 的处理</strong>。当 HaloTV 已是默认桌面、且电视把 Home 键交给 HaloTV 时，由 HaloTV 直接处理返回，减少闪回原桌面的机会。 <a href="https://github.com/Null9797/halo-tv/issues/141">#141</a></li>
+        <li><strong>细化守护、信号源和图像设置的提示</strong>。曾连接的守护如果丢失无障碍授权，会给出对应提示。电视打不开信号源菜单或图像设置时，会提示原装遥控器上的可用入口。</li>
+      </ul>
+    </section>
+    <section class="panel"><h2>验证情况</h2><p>4.3 正式发布构建通过 2,053 项自动测试。标准版、守护版、轻量版均在 Android TV 模拟器上分别从 4.2.1 正式版和 4.2.5 最新测试版完成覆盖安装并启动，六条升级路径均通过。三个电视包已核对包名、版别和官方签名。安卓和 iOS 手机助手沿用各自正式发布的原包。</p><p>测试阶段另复测了本地动态壁纸回桌面、静态屏保左右键退出、电源弹窗和家长 PIN。TCL 真机记录来自较早的测试构建，覆盖 Dock 驼峰、静态桌面续播和预装应用启动。低内存电视及不同厂商固件的唤醒、Home 键和冷启动黑屏表现，仍需对应机型复测。</p></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner">
+    <p class="affiliation">HaloTV 基于 <a href="https://github.com/pengchujin/aerial-tv">Aerial</a> 二次开发，感谢原作者和开源贡献者。</p>
+  </div></footer>
+</body>
+</html>
