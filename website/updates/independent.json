@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "version": "4.3.1",
+  "version": "4.3.4",
   "distribution": "independent",
-  "notes": "# HaloTV电视桌面 4.3.1 正式版\n\n修复标准版和守护版设置二级菜单偶发丢失遥控器焦点的问题。\n\n- 打开天气、布局、性能模式等选择菜单时，优先聚焦当前可用设置项。白底表示遥控器所在的选项，勾表示已经保存的值。\n- 系统临时切走焦点时，菜单重新接收遥控器后会恢复到刚刚停留的选项。即使方向键或确认键先到，也会先恢复焦点。\n- 按返回会回到原设置行。灵动岛等共用选择菜单也使用这套焦点处理。\n\n相关反馈 [#134](https://github.com/Null9797/halo-tv/issues/134)、[#136](https://github.com/Null9797/halo-tv/issues/136)、[#140](https://github.com/Null9797/halo-tv/issues/140)。\n\n## 下载和升级\n\n请在电视上打开「控制中心 → 软件更新 → 检查更新」，或下载相同版别覆盖安装。标准版和守护版构建号为 361，轻量版为 203。轻量版使用独立设置界面，此次随版本同步打包。\n\n[官网下载](https://halo-tv.pages.dev/#download) · [安装指南](https://halo-tv.pages.dev/help/update-and-setup.html) · [4.3 完整更新记录](https://halo-tv.pages.dev/help/release-4.3.html) · [手机助手](https://halo-tv.pages.dev/assistant/)\n\n## 验证\n\n在 Android TV 模拟器验证了标准版和守护版从 4.3 覆盖安装，以及天气和布局菜单的上下移动、保存和返回。另用自动测试模拟焦点中断，确认恢复后仍能继续操作。出现过问题的电视请按原步骤复测。\n",
+  "notes": "# HaloTV电视桌面 4.3.4 正式版\n\n从 4.3.1 起，本次更新改进了设置菜单的遥控器操作，并调整了控制中心和桌面底板。\n\n## 设置菜单\n\n- 标准版和守护版的天气、布局、性能模式等选项列表改为在设置页同一窗口显示。打开时高亮当前可用项，上下键移动白底，确定后应用，返回会回到原设置行。勾号表示已保存的值。\n- 选项高亮和确认由列表状态管理。系统短暂切走焦点时保留当前位置，HaloTV 重新收到按键后即可继续操作。独立弹窗的焦点恢复也增加了诊断日志。\n\n## 控制中心与底板\n\n- 控制中心横向收窄，内部按钮更紧凑。第三排五个圆形快捷键的标签移到圆形下方，亮度提示简化为「在设置里调」。\n- 「设置 → 应用与底栏」新增「底板动效」。默认使用驼峰动效，也可以选「无动效」，让遥控器在应用之间移动时底板保持平整。\n\n## 下载和升级\n\n已安装独立版的朋友可在电视打开「控制中心 → 软件更新 → 检查更新」，也可以下载同一版别覆盖安装。标准版和守护版的构建号为 364，轻量版为 206。轻量版同步更新控制中心和底板动效，使用自己的设置界面。\n\n[官网下载](https://halo-tv.pages.dev/#download) · [安装指南](https://halo-tv.pages.dev/help/update-and-setup.html) · [4.3 完整更新清单](https://halo-tv.pages.dev/help/release-4.3.html)\n\n## 验证\n\n在 Android TV 模拟器验证了天气和布局选项的高亮、确认、取消和返回。自动测试也验证了模拟窗口失焦后，只要按键送达 HaloTV，列表仍可高亮和选择。出现过问题的电视还需要按原步骤复测。\n",
   "packages": {
     "standard": {
-      "versionCode": 361,
+      "versionCode": 364,
       "minSdk": 21,
-      "sha256": "e147943eae0661a029d6bb9aad877605f084cb0c2037bad2b4c7b86a8ed72c3a",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.3.1-halo/HaloTV-4.3.1-standard.apk"
+      "sha256": "e252e37961ec6e47e8a30159977f27fe2ba4a2d52b4ab0452450f3e17258de55",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.3.4-halo/HaloTV-4.3.4-standard.apk"
     },
     "guard": {
-      "versionCode": 361,
+      "versionCode": 364,
       "minSdk": 21,
-      "sha256": "e746ce3ebf60f17c20edd51c0c08a96759623f597db78416920a9f200c30b946",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.3.1-halo/HaloTV-4.3.1-guard.apk"
+      "sha256": "b31647f7ad41e22957c0251d2a0dfe319e1f23932d9ee5788fb09a44d489e658",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.3.4-halo/HaloTV-4.3.4-guard.apk"
     },
     "lite": {
-      "versionCode": 203,
+      "versionCode": 206,
       "minSdk": 14,
-      "sha256": "6bcad0413f48a0a4458d4a4e7af829e80cf6c87672df2554446688fd5bdb9b9c",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.3.1-halo/HaloTV-4.3.1-lite.apk"
+      "sha256": "43c7c9897d66ca1eac98dab58f6d1d8b0936177895127ac22fda1abf7dbe4cf5",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v4.3.4-halo/HaloTV-4.3.4-lite.apk"
     }
   }
 }
