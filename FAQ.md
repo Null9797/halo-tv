@@ -6,8 +6,8 @@ HaloTV 基于 Aerial 二次开发，由 Null_ 整理发布，非 Aerial 原作�
 ## 安装哪个版本？
 Android 5.0+ 优先 Standard；明确拒绝注册第三方 HOME 时尝试 Guard。Android 4.0–4.4 使用 Lite。Standard/Guard 同包名、二选一；Lite 是另一独立包，不含正式版动态桌面与 HomeGuardService。
 
-## 4.3 正式版如何升级？
-同类型独立版可直接覆盖，保留现有设置和素材。Standard / Guard 内部号为 360，Lite 为 202。可在电视「软件更新」检查，或通过官网下载对应的安装包。
+## 4.3.1 正式版如何升级？
+同类型独立版可直接覆盖，保留现有设置和素材。Standard / Guard 内部号为 361，Lite 为 203。可在电视「软件更新」检查，或通过官网下载对应的安装包。
 
 ## 手机助手与手机扫码设置怎么选？
 

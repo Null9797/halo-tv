@@ -4,7 +4,7 @@
 
 ## 本地构建
 
-从发布附件下载 [完整应用源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.3-halo/HaloTV-4.3-source.zip)，解压后按包内 README 配置 JDK 17 和 Android SDK 36。下载和构建的源码版本请在 PR 中注明。
+从发布附件下载 [完整应用源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v4.3.1-halo/HaloTV-4.3.1-source.zip)，解压后按包内 README 配置 JDK 17 和 Android SDK 36。下载和构建的源码版本请在 PR 中注明。
 
 ```sh
 ./gradlew :app:assembleStandardRelease :app:assembleGuardRelease :lite:assembleRelease
