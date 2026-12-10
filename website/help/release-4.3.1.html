@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="修复标准版和守护版设置二级菜单偶发丢失遥控器焦点的问题。">
+  <title>HaloTV电视桌面 4.3.1 正式版 · 更新说明</title>
+  <link rel="icon" type="image/png" href="/images/brand/halotv.png">
+  <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳至正文</a>
+  <header class="site-header"><div class="wrap header-inner header-inner-compact">
+    <a class="brand" href="/" aria-label="HaloTV 首页"><img src="/images/brand/halotv.png" width="42" height="42" alt=""><span>HaloTV</span></a>
+    <a class="button button-small button-outline header-download" href="/#download">下载</a>
+  </div></header>
+  <main id="content" class="document body-copy">
+    <a class="breadcrumb" href="/">← HaloTV 首页</a>
+    <h1>HaloTV电视桌面 4.3.1 正式版</h1>
+    <p class="intro">修复标准版和守护版设置二级菜单偶发丢失遥控器焦点的问题。</p>
+    <p class="context-links"><a href="/#download">下载电视版</a><a href="https://github.com/Null9797/halo-tv/releases/tag/v4.3.1-halo">GitHub Releases</a><a href="/help/release-4.3.html">4.3 完整更新清单</a></p>
+    <section class="panel"><h2>设置菜单焦点</h2><ul>
+        <li>打开天气、布局、性能模式等选择菜单时，优先聚焦当前可用设置项。白底表示遥控器所在的选项，勾表示已经保存的值。</li>
+        <li>系统临时切走焦点时，菜单重新接收遥控器后会恢复到刚刚停留的选项。即使方向键或确认键先到，也会先恢复焦点。</li>
+        <li>按返回会回到原设置行。灵动岛等共用选择菜单也使用这套焦点处理。</li>
+    </ul></section>
+    <section class="panel"><h2>升级方式</h2><p>请在电视上打开「控制中心 → 软件更新 → 检查更新」，或下载相同版别覆盖安装。标准版和守护版构建号为 361，轻量版为 203。轻量版使用独立设置界面，此次随版本同步打包。</p></section>
+    <section class="panel"><h2>验证情况</h2><p>在 Android TV 模拟器验证了标准版和守护版从 4.3 覆盖安装，以及天气和布局菜单的上下移动、保存和返回。另用自动测试模拟焦点中断，确认恢复后仍能继续操作。出现过问题的电视请按原步骤复测。</p></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner">
+    <p class="affiliation">HaloTV 基于 <a href="https://github.com/pengchujin/aerial-tv">Aerial</a> 二次开发，感谢原作者和开源贡献者。</p>
+  </div></footer>
+</body>
+</html>
