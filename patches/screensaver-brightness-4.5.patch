@@ -1,0 +1,857 @@
+diff --git a/app/src/main/java/app/orchard/tv/MainActivity.kt b/app/src/main/java/app/orchard/tv/MainActivity.kt
+index 80044f2..07a8f1c 100644
+--- a/app/src/main/java/app/orchard/tv/MainActivity.kt
++++ b/app/src/main/java/app/orchard/tv/MainActivity.kt
+@@ -100,6 +100,7 @@ import app.orchard.tv.system.SystemScreensaver
+ import app.orchard.tv.system.WhaleyCecSwitch
+ import app.orchard.tv.system.Diagnostics
+ import app.orchard.tv.system.MissingClipboard
++import app.orchard.tv.system.ScreensaverBrightness
+ import app.orchard.tv.system.Sounds
+ import app.orchard.tv.system.NetKind
+ import app.orchard.tv.system.SystemProbe
+@@ -855,6 +856,7 @@ class MainActivity : ComponentActivity() {
+         }
+         DiagLog.i("screensaver starts (${Wallpapers.screensaver})")
+         vm.screensaverVisible = true
++        ScreensaverBrightness.enter(this, AerialSettings.screensaverBrightness)
+         // Holding the screen on keeps the firmware's screensaver from starting over ours. After a
+         // long stretch, let go so the TV's own power policy can still turn the panel off. Not
+         // where the screen never goes off: letting go only handed it to the firmware's
+@@ -976,7 +978,10 @@ class MainActivity : ComponentActivity() {
+     }
+ 
+     private fun hideScreensaver() {
+-        if (vm.screensaverVisible) DiagLog.i("screensaver ends")
++        if (vm.screensaverVisible) {
++            DiagLog.i("screensaver ends")
++            ScreensaverBrightness.exit(this)
++        }
+         vm.screensaverVisible = false
+         idleHandler.removeCallbacks(releaseScreen)
+         window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+diff --git a/app/src/main/java/app/orchard/tv/dream/AerialDream.kt b/app/src/main/java/app/orchard/tv/dream/AerialDream.kt
+index bdd0550..2d30b9a 100644
+--- a/app/src/main/java/app/orchard/tv/dream/AerialDream.kt
++++ b/app/src/main/java/app/orchard/tv/dream/AerialDream.kt
+@@ -16,6 +16,7 @@ import app.orchard.tv.MainActivity
+ import app.orchard.tv.settings.AerialSettings
+ import app.orchard.tv.system.DiagLog
+ import app.orchard.tv.system.MissingClipboard
++import app.orchard.tv.system.ScreensaverBrightness
+ import app.orchard.tv.ui.theme.canvasDensity
+ import app.orchard.tv.weather.Weather
+ import androidx.lifecycle.Lifecycle
+@@ -130,11 +131,13 @@ class AerialDream : DreamService(), LifecycleOwner, SavedStateRegistryOwner {
+         super.onDreamingStarted()
+         running = this
+         registry.currentState = Lifecycle.State.RESUMED
++        ScreensaverBrightness.enter(this, AerialSettings.screensaverBrightness)
+         runCatching { registerReceiver(screenOff, IntentFilter(Intent.ACTION_SCREEN_OFF)) }
+     }
+ 
+     override fun onDreamingStopped() {
+         if (running === this) running = null
++        ScreensaverBrightness.exit(this)
+         runCatching { unregisterReceiver(screenOff) }
+         // Since Android 11 the dream lives in an activity: a key press finishes it, the window is
+         // detached first (DESTROYED), and only then is the dream stopped. Moving back to CREATED
+@@ -145,6 +148,8 @@ class AerialDream : DreamService(), LifecycleOwner, SavedStateRegistryOwner {
+ 
+     override fun onDetachedFromWindow() {
+         if (running === this) running = null
++        // Some firmware detaches without a later stop callback. The queue makes this idempotent.
++        ScreensaverBrightness.exit(this)
+         registry.currentState = Lifecycle.State.DESTROYED
+         super.onDetachedFromWindow()
+     }
+diff --git a/app/src/main/java/app/orchard/tv/settings/AerialSettings.kt b/app/src/main/java/app/orchard/tv/settings/AerialSettings.kt
+index 8344a1b..0149b7d 100644
+--- a/app/src/main/java/app/orchard/tv/settings/AerialSettings.kt
++++ b/app/src/main/java/app/orchard/tv/settings/AerialSettings.kt
+@@ -23,6 +23,7 @@ import app.orchard.tv.apps.IconLibrary
+ import app.orchard.tv.guard.GuardSetup
+ import app.orchard.tv.system.DeviceClass
+ import app.orchard.tv.system.DeviceCapacityDisplay
++import app.orchard.tv.system.ScreensaverBrightness
+ import app.orchard.tv.wallpaper.AerialFormats
+ import app.orchard.tv.wallpaper.AerialQuality
+ 
+@@ -309,6 +310,8 @@ object AerialSettings {
+      */
+     var autoCleanIdle by mutableStateOf(false); private set
+     var screensaverMinutes by mutableStateOf(DEFAULT_SCREENSAVER_MINUTES); private set
++    /** Percentage of the brightness at screensaver entry; 100 keeps the existing behavior. */
++    var screensaverBrightness by mutableIntStateOf(ScreensaverBrightness.ORIGINAL); private set
+ 
+ 
+     const val NEVER = 0
+@@ -339,6 +342,7 @@ object AerialSettings {
+         if (started) return
+         started = true
+         app = context.applicationContext
++        ScreensaverBrightness.recover(app)
+         ParentPin.init(context)
+         val prefs = app.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+         chosenFocusStyle = FocusStyle.of(prefs.getString("focus_style", FocusStyle.ClassicGlassSlide.key))
+@@ -406,6 +410,8 @@ object AerialSettings {
+         backStartsScreensaver = prefs.getBoolean("back_starts_screensaver", true)
+         autoCleanIdle = prefs.getBoolean("auto_clean_idle", true)
+         screensaverMinutes = prefs.getInt("screensaver_minutes", DEFAULT_SCREENSAVER_MINUTES).takeIf { it in screensaverChoices } ?: DEFAULT_SCREENSAVER_MINUTES
++        screensaverBrightness = prefs.getInt("screensaver_brightness", ScreensaverBrightness.ORIGINAL)
++            .takeIf { it == 30 || it == 50 || it == ScreensaverBrightness.ORIGINAL } ?: ScreensaverBrightness.ORIGINAL
+         aerialQuality = AerialQuality.of(prefs.getString("aerial_quality", null))
+         videoWallpaperMuted = prefs.getBoolean("video_wallpaper_muted", true)
+         videoWallpaperFit = prefs.getBoolean("video_wallpaper_fit", false)
+@@ -682,6 +688,12 @@ object AerialSettings {
+         GuardSetup.setSystemScreensaverOff(app, minutes == NEVER)
+     }
+ 
++    fun chooseScreensaverBrightness(percent: Int) {
++        if (percent != 30 && percent != 50 && percent != ScreensaverBrightness.ORIGINAL) return
++        screensaverBrightness = percent
++        app.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit { putInt("screensaver_brightness", percent) }
++    }
++
+     fun chooseCecSwitch(on: Boolean) {
+         cecSwitch = on
+         app.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit { putBoolean("cec_switch", on) }
+diff --git a/app/src/main/java/app/orchard/tv/system/Brightness.kt b/app/src/main/java/app/orchard/tv/system/Brightness.kt
+index c71396a..163b80c 100644
+--- a/app/src/main/java/app/orchard/tv/system/Brightness.kt
++++ b/app/src/main/java/app/orchard/tv/system/Brightness.kt
+@@ -181,6 +181,88 @@ object Brightness {
+         return next / max.toFloat()
+     }
+ 
++    /**
++     * Sets an absolute level without turning the panel off. The optional mode lets the screensaver
++     * restore automatic brightness; vendor backends ignore it.
++     */
++    fun set(
++        context: Context,
++        target: Float,
++        screenBrightnessMode: Int? = null,
++    ): Boolean {
++        if (!target.isFinite()) return false
++        val level = target.coerceIn(0f, 1f)
++        val percent = Math.round(level * 100).coerceIn(1, 100)
++        val androidLevel = Math.round(level * 255).coerceIn(1, 255)
++        if (SystemProbe.hidesBrightness(context)) return false
++        HisenseLaserPanel.level(context)?.let {
++            // Its eleven hardware notches include zero; a screensaver target must not select it.
++            HisenseLaserPanel.setLevel(context, level.coerceAtLeast(1f / HisenseLaserPanel.LEVEL_MAX))
++            return true
++        }
++        SystemProbe.xgimiBrightnessLevel()?.let {
++            val max = SystemProbe.xgimiBrightnessMax
++            return SystemProbe.setXgimiBrightnessLevel(Math.round(level * max).coerceIn(1, max))
++        }
++        if (ChanghongPicture.available(context)) {
++            if (ChanghongPicture.failed) return false
++            ChanghongPicture.backlight(context)?.let {
++                ChanghongPicture.setBacklight(context, percent)
++                return !ChanghongPicture.failed && ChanghongPicture.backlight(context) == percent
++            }
++        }
++        val r = context.contentResolver
++        if (isTcl(context)) TclPicture.backlight(context)?.let {
++            TclPicture.setBacklight(context, percent)
++            return TclPicture.backlight(context) == percent
++        }
++        when {
++            usesXiaomiBacklight(context) -> {
++                if (ContextCompat.checkSelfPermission(context, Manifest.permission.WRITE_SECURE_SETTINGS) != PackageManager.PERMISSION_GRANTED) return false
++                return runCatching {
++                    if (Settings.Global.getString(r, XIAOMI_PANEL_BACKLIGHT) != null) {
++                        check(Settings.Global.putInt(r, XIAOMI_PANEL_BACKLIGHT, percent))
++                    }
++                    check(Settings.Global.putInt(r, XIAOMI_BACKLIGHT, percent))
++                    true
++                }.onFailure { retryAfter = SystemClock.elapsedRealtime() + WRITE_COOLDOWN_MS }.getOrDefault(false)
++            }
++            MitvPanel.usable(context) -> {
++                val applied = runCatching {
++                    val from = mitvLevel ?: MitvPanel.level(context) ?: storedLevel(context) ?: 50
++                    check(MitvPanel.setBacklight(context, from, percent)) { "Panel refused backlight write" }
++                    mitvLevel = percent
++                    context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
++                        .edit().putInt(KEY_MITV_LEVEL, percent).apply()
++                    true
++                }.getOrDefault(false)
++                if (!applied) retryAfter = SystemClock.elapsedRealtime() + WRITE_COOLDOWN_MS
++                return applied
++            }
++            isXiaomi(context) || isTcl(context) || isSony(context) || isVidaa(context) || isLetv(context) ||
++                SystemProbe.skyworthPicturePanel(context) || DeviceProfile.current(context).ignoresScreenBrightness ||
++                Build.VERSION.SDK_INT >= 23 && !Settings.System.canWrite(context) -> return false
++        }
++        val tianci = TianciBacklight.backlight(context)
++        if (tianci != null) return TianciBacklight.setBacklight(context, percent)
++        if (TianciBacklight.supported) return false
++        val skyworth = SkyworthPicture.backlight(context)
++        if (skyworth != null) {
++            SkyworthPicture.setBacklight(context, percent)
++            return SkyworthPicture.backlight(context) == percent
++        }
++        return runCatching {
++            if (screenBrightnessMode == null) {
++                check(Settings.System.putInt(r, Settings.System.SCREEN_BRIGHTNESS_MODE, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL))
++            }
++            check(Settings.System.putInt(r, Settings.System.SCREEN_BRIGHTNESS, androidLevel))
++            if (screenBrightnessMode != null) {
++                check(Settings.System.putInt(r, Settings.System.SCREEN_BRIGHTNESS_MODE, screenBrightnessMode))
++            }
++            true
++        }.onFailure { retryAfter = SystemClock.elapsedRealtime() + WRITE_COOLDOWN_MS }.getOrDefault(false)
++    }
++
+     /**
+      * Steps brightness one notch up or down and returns the new level. Never to 0: Xiaomi turns the
+      * backlight off at picture_backlight 0 and the screen goes black, with Control Center still open
+diff --git a/app/src/main/java/app/orchard/tv/system/ScreensaverBrightness.kt b/app/src/main/java/app/orchard/tv/system/ScreensaverBrightness.kt
+new file mode 100644
+index 0000000..c0ee1dd
+--- /dev/null
++++ b/app/src/main/java/app/orchard/tv/system/ScreensaverBrightness.kt
+@@ -0,0 +1,86 @@
++package app.orchard.tv.system
++
++import android.content.Context
++import android.content.SharedPreferences
++import android.provider.Settings
++import java.util.concurrent.Executors
++
++/**
++ * Saves the panel state before a screensaver dims it and restores that state on every exit. The
++ * pending state is committed before the first write, so a process death or an APK upgrade cannot
++ * strand the TV at the dimmed level. All transitions share one queue: a repeated entry must not
++ * save the already-dimmed level as the original, and a late exit must not race the next entry.
++ */
++object ScreensaverBrightness {
++    const val ORIGINAL = 100
++
++    private const val PREFS = "screensaver_brightness_state"
++    private const val PENDING = "pending"
++    private const val LEVEL = "original_level"
++    private const val MODE = "original_screen_brightness_mode"
++
++    private val work = Executors.newSingleThreadExecutor { task ->
++        Thread(task, "halo-screensaver-brightness").apply { isDaemon = true }
++    }
++
++    fun enter(context: Context, percent: Int) {
++        val app = context.applicationContext
++        work.execute { enterNow(app, percent) }
++    }
++
++    fun exit(context: Context) {
++        val app = context.applicationContext
++        work.execute { restoreNow(app) }
++    }
++
++    /** Called from settings initialization in both the full app and Lite. */
++    fun recover(context: Context) {
++        val app = context.applicationContext
++        work.execute { restoreNow(app) }
++    }
++
++    internal fun enterNow(context: Context, percent: Int) {
++        val fraction = when (percent) {
++            30 -> 0.30f
++            50 -> 0.50f
++            else -> return // Original is the default and invalid values fail safe without writes.
++        }
++        val prefs = prefs(context)
++        if (prefs.getBoolean(PENDING, false)) return
++        val level = Brightness.level(context)?.takeIf { it.isFinite() && it in 0f..1f } ?: return
++        val target = (level * fraction).coerceAtLeast(0.01f)
++        if (level <= 0f || target >= level) return
++
++        val mode = runCatching {
++            Settings.System.getInt(context.contentResolver, Settings.System.SCREEN_BRIGHTNESS_MODE)
++        }.getOrNull()?.takeIf {
++            it == Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL || it == Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC
++        } ?: -1
++        if (!prefs.edit().putBoolean(PENDING, true).putFloat(LEVEL, level).putInt(MODE, mode).commit()) return
++
++        if (!Brightness.set(context, target)) {
++            // A vendor write can be partially applied. Restore immediately; if that also fails,
++            // the pending record stays on disk for the next exit or process start.
++            restoreNow(context)
++        }
++    }
++
++    /** Returns false with the record intact when restoration needs a later retry. */
++    internal fun restoreNow(context: Context): Boolean {
++        val prefs = prefs(context)
++        if (!prefs.getBoolean(PENDING, false)) return true
++        val level = prefs.getFloat(LEVEL, Float.NaN)
++        if (!level.isFinite() || level !in 0f..1f) return prefs.edit().clear().commit()
++        val restored = Brightness.set(
++            context,
++            level,
++            prefs.getInt(MODE, -1).takeIf {
++                it == Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL || it == Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC
++            },
++        )
++        return restored && prefs.edit().clear().commit()
++    }
++
++    private fun prefs(context: Context): SharedPreferences =
++        context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
++}
+diff --git a/app/src/main/java/app/orchard/tv/ui/wallpaper/WallpaperSheet.kt b/app/src/main/java/app/orchard/tv/ui/wallpaper/WallpaperSheet.kt
+index 4cb29ec..73bd55a 100644
+--- a/app/src/main/java/app/orchard/tv/ui/wallpaper/WallpaperSheet.kt
++++ b/app/src/main/java/app/orchard/tv/ui/wallpaper/WallpaperSheet.kt
+@@ -143,6 +143,8 @@ import app.orchard.tv.settings.FocusStyle
+ import app.orchard.tv.settings.UiSounds
+ import app.orchard.tv.settings.Effects
+ import app.orchard.tv.system.Sounds
++import app.orchard.tv.system.Brightness
++import app.orchard.tv.system.ScreensaverBrightness
+ import app.orchard.tv.system.DeviceCapacityDisplay
+ import app.orchard.tv.ui.components.settingsBackground
+ import app.orchard.tv.ui.components.applySettingsBackground
+@@ -407,6 +409,9 @@ private fun ScreensaverSettings(
+ ) {
+     val context = LocalContext.current
+     val mode = Wallpapers.screensaver
++    val brightnessSupported by produceState(false, mode) {
++        value = mode != ScreensaverMode.System && withContext(Dispatchers.Default) { Brightness.level(context) != null }
++    }
+     var mediaHint by remember(mode) { mutableStateOf<String?>(null) }
+     var timingHint by remember(mode) { mutableStateOf<String?>(null) }
+     val footer = mediaHint ?: timingHint
+@@ -477,6 +482,11 @@ private fun ScreensaverSettings(
+                     },
+                     AerialSettings.screensaverMinutes, AerialSettings::chooseScreensaverMinutes,
+                 )
++                if (mode != ScreensaverMode.System && brightnessSupported) Choices(
++                    R.string.ss_brightness, stringResource(R.string.ss_brightness_hint), note,
++                    listOf(ScreensaverBrightness.ORIGINAL to R.string.ss_brightness_original, 30 to "30%", 50 to "50%"),
++                    AerialSettings.screensaverBrightness, AerialSettings::chooseScreensaverBrightness,
++                )
+                 Choices(
+                     R.string.ss_back, stringResource(R.string.ss_back_choice_hint), note,
+                     listOf(true to R.string.ss_back_on, false to R.string.ss_back_off),
+diff --git a/app/src/main/res/values-kk/strings.xml b/app/src/main/res/values-kk/strings.xml
+index 6e4c48f..28af584 100644
+--- a/app/src/main/res/values-kk/strings.xml
++++ b/app/src/main/res/values-kk/strings.xml
+@@ -116,6 +116,9 @@
+     <string name="ss_delay_system">Жүйе бойынша</string>
+     <string name="ss_delay_system_off">Жүйе бойынша · өшірулі</string>
+     <string name="ss_delay_system_minutes">Жүйе бойынша · %d мин</string>
++    <string name="ss_brightness">Экран қорғауыштың жарықтығы</string>
++    <string name="ss_brightness_original">Бастапқы жарықтық</string>
++    <string name="ss_brightness_hint">Экран қорғауыш іске қосылғанда жарықтық сол сәттегі мәннің осы үлесіне төмендейді. Шыққанда немесе қолданба қайта іске қосылғанда бастапқы жарықтық пен автоматты/қолмен режим қалпына келеді.</string>
+     <string name="ss_back_hint">Кеңес: экран қорғауышты бастау үшін басты экранның жоғарғы қатарында «Артқа» түймесін басыңыз.</string>
+     <string name="ss_back">«Артқа» түймесі</string>
+     <string name="ss_back_on">Бастайды</string>
+diff --git a/app/src/main/res/values-ru/strings.xml b/app/src/main/res/values-ru/strings.xml
+index b147974..73b985c 100644
+--- a/app/src/main/res/values-ru/strings.xml
++++ b/app/src/main/res/values-ru/strings.xml
+@@ -116,6 +116,9 @@
+     <string name="ss_delay_system">Как в системе</string>
+     <string name="ss_delay_system_off">Как в системе · выкл.</string>
+     <string name="ss_delay_system_minutes">Как в системе · %d мин</string>
++    <string name="ss_brightness">Яркость заставки</string>
++    <string name="ss_brightness_original">Исходная яркость</string>
++    <string name="ss_brightness_hint">При запуске заставки яркость снижается до этой доли от исходной. После выхода или перезапуска приложения восстанавливаются исходная яркость и автоматический/ручной режим.</string>
+     <string name="ss_back_hint">Совет: нажмите «Назад» в верхнем ряду главного экрана, чтобы запустить заставку.</string>
+     <string name="ss_back">Кнопка «Назад»</string>
+     <string name="ss_back_on">Запускает её</string>
+diff --git a/app/src/main/res/values-uk/strings.xml b/app/src/main/res/values-uk/strings.xml
+index 7f78a9b..c63df17 100644
+--- a/app/src/main/res/values-uk/strings.xml
++++ b/app/src/main/res/values-uk/strings.xml
+@@ -116,6 +116,9 @@
+     <string name="ss_delay_system">Як у системі</string>
+     <string name="ss_delay_system_off">Як у системі · вимк.</string>
+     <string name="ss_delay_system_minutes">Як у системі · %d хв</string>
++    <string name="ss_brightness">Яскравість заставки</string>
++    <string name="ss_brightness_original">Початкова яскравість</string>
++    <string name="ss_brightness_hint">Під час запуску заставки яскравість знижується до цієї частки від початкової. Після виходу або перезапуску застосунку відновлюються початкова яскравість та автоматичний/ручний режим.</string>
+     <string name="ss_back_hint">Порада: натисніть «Назад» у верхньому ряду головного екрана, щоб запустити заставку.</string>
+     <string name="ss_back">Кнопка «Назад»</string>
+     <string name="ss_back_on">Запускає її</string>
+diff --git a/app/src/main/res/values-zh/strings.xml b/app/src/main/res/values-zh/strings.xml
+index 386295c..051afae 100644
+--- a/app/src/main/res/values-zh/strings.xml
++++ b/app/src/main/res/values-zh/strings.xml
+@@ -121,6 +121,9 @@
+     <string name="ss_delay_system">跟随系统</string>
+     <string name="ss_delay_system_off">跟随系统 · 已关闭</string>
+     <string name="ss_delay_system_minutes">跟随系统 · %d 分钟</string>
++    <string name="ss_brightness">屏保亮度</string>
++    <string name="ss_brightness_original">原亮度</string>
++    <string name="ss_brightness_hint">进入屏保时，按当时亮度的这个百分比调暗；退出屏保或应用重新启动后，恢复原亮度和自动／手动亮度模式。</string>
+     <string name="ss_back_hint">提示：在主页第一行按返回键，也可以立即开始屏保。</string>
+     <string name="ss_back">返回键</string>
+     <string name="ss_back_on">开始屏保</string>
+diff --git a/app/src/main/res/values/strings.xml b/app/src/main/res/values/strings.xml
+index eb92035..edafc62 100644
+--- a/app/src/main/res/values/strings.xml
++++ b/app/src/main/res/values/strings.xml
+@@ -122,6 +122,9 @@
+     <string name="ss_delay_system">Follows the TV</string>
+     <string name="ss_delay_system_off">Follows the TV · off</string>
+     <string name="ss_delay_system_minutes">Follows the TV · %d min</string>
++    <string name="ss_brightness">Screensaver Brightness</string>
++    <string name="ss_brightness_original">Original Brightness</string>
++    <string name="ss_brightness_hint">Use this share of the brightness measured when the screensaver starts. The original brightness and automatic/manual mode are restored on exit or after an app restart.</string>
+     <string name="ss_back_hint">Tip: press Back on the top row of Home to start the screensaver.</string>
+     <string name="ss_back">Back Button</string>
+     <string name="ss_back_on">Starts It</string>
+diff --git a/app/src/test/java/app/orchard/tv/system/ScreensaverBrightnessTest.kt b/app/src/test/java/app/orchard/tv/system/ScreensaverBrightnessTest.kt
+new file mode 100644
+index 0000000..7cfbdc5
+--- /dev/null
++++ b/app/src/test/java/app/orchard/tv/system/ScreensaverBrightnessTest.kt
+@@ -0,0 +1,144 @@
++package app.orchard.tv.system
++
++import android.app.AppOpsManager
++import android.content.Context
++import android.os.Process
++import android.provider.Settings
++import com.changhong.tvos.common.TVManager
++import com.xgimi.gmpf.api.DisplayManager
++import org.junit.After
++import org.junit.Assert.assertEquals
++import org.junit.Assert.assertFalse
++import org.junit.Assert.assertTrue
++import org.junit.Before
++import org.junit.Test
++import org.junit.runner.RunWith
++import org.robolectric.RobolectricTestRunner
++import org.robolectric.RuntimeEnvironment
++import org.robolectric.Shadows.shadowOf
++import org.robolectric.annotation.Config
++import org.robolectric.shadows.ShadowBuild
++
++@RunWith(RobolectricTestRunner::class)
++@Config(sdk = [28])
++class ScreensaverBrightnessTest {
++    private val context: Context = RuntimeEnvironment.getApplication()
++    private val state = context.getSharedPreferences("screensaver_brightness_state", Context.MODE_PRIVATE)
++
++    @Before
++    fun prepare() {
++        ShadowBuild.setManufacturer("Google")
++        ShadowBuild.setBrand("generic")
++        ShadowBuild.setModel("test")
++        ShadowBuild.setProduct("test")
++        DeviceProfile.setOwn(context, null)
++        TVManager.instance = TVManager().apply { providesPicture = false }
++        ChanghongPicture.javaClass.getDeclaredField("failed").apply { isAccessible = true }.set(null, false)
++        DisplayManager.getInstance().unavailable = true
++        Brightness.javaClass.getDeclaredField("retryAfter").apply { isAccessible = true }.setLong(null, 0L)
++        state.edit().clear().commit()
++        allowWriteSettings()
++        setAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++    }
++
++    @After
++    fun release() {
++        state.edit().clear().commit()
++        DisplayManager.getInstance().unavailable = false
++    }
++
++    @Test
++    fun originalAndInvalidSettingsDoNotChangeAndroidState() {
++        setAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
++
++        for (percent in listOf(ScreensaverBrightness.ORIGINAL, 0, 10, 90, 120)) {
++            ScreensaverBrightness.enterNow(context, percent)
++        }
++
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
++        assertFalse(state.getBoolean("pending", false))
++    }
++
++    @Test
++    fun halfDimsAndRestoresExactValueAndAutomaticMode() {
++        setAndroidBrightness(97, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
++
++        ScreensaverBrightness.enterNow(context, 50)
++        assertAndroidBrightness(49, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertTrue(state.getBoolean("pending", false))
++
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(97, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
++        assertFalse(state.getBoolean("pending", false))
++    }
++
++    @Test
++    fun thirtyPercentOfNinetySixIsTwentyNine() {
++        ScreensaverBrightness.enterNow(context, 30)
++        assertAndroidBrightness(29, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++    }
++
++    @Test
++    fun repeatedEntryDoesNotReplaceOriginalWithDimmedLevel() {
++        ScreensaverBrightness.enterNow(context, 50)
++        ScreensaverBrightness.enterNow(context, 30)
++
++        assertAndroidBrightness(48, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++    }
++
++    @Test
++    fun startupRecoveryUsesPendingStateLeftByLostProcess() {
++        ScreensaverBrightness.enterNow(context, 30)
++        assertAndroidBrightness(29, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++
++        // No exit callback: this is the path used by settings initialization in a later process.
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertFalse(state.getBoolean("pending", false))
++    }
++
++    @Test
++    fun failedRestorationKeepsPendingStateForLaterRetry() {
++        ScreensaverBrightness.enterNow(context, 50)
++        ShadowBuild.setManufacturer("Sony")
++
++        assertFalse(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(48, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertTrue(state.getBoolean("pending", false))
++
++        ShadowBuild.setManufacturer("Google")
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertFalse(state.getBoolean("pending", false))
++    }
++
++    @Test
++    fun lowOriginalBrightnessStillHasNonzeroTarget() {
++        setAndroidBrightness(4, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++
++        ScreensaverBrightness.enterNow(context, 30)
++        assertAndroidBrightness(3, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(4, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++    }
++
++    private fun setAndroidBrightness(value: Int, mode: Int) {
++        Settings.System.putInt(context.contentResolver, Settings.System.SCREEN_BRIGHTNESS, value)
++        Settings.System.putInt(context.contentResolver, Settings.System.SCREEN_BRIGHTNESS_MODE, mode)
++    }
++
++    private fun assertAndroidBrightness(value: Int, mode: Int) {
++        assertEquals(value, Settings.System.getInt(context.contentResolver, Settings.System.SCREEN_BRIGHTNESS))
++        assertEquals(mode, Settings.System.getInt(context.contentResolver, Settings.System.SCREEN_BRIGHTNESS_MODE))
++    }
++
++    private fun allowWriteSettings() {
++        shadowOf(context.getSystemService(Context.APP_OPS_SERVICE) as AppOpsManager)
++            .setMode(AppOpsManager.OPSTR_WRITE_SETTINGS, Process.myUid(), context.packageName, AppOpsManager.MODE_ALLOWED)
++    }
++}
+diff --git a/lite/build.gradle.kts b/lite/build.gradle.kts
+index 2649d36..2b08081 100644
+--- a/lite/build.gradle.kts
++++ b/lite/build.gradle.kts
+@@ -170,6 +170,7 @@ val copySources by tasks.registering(Sync::class) {
+     from(rootProject.file("app/src/main/java/app/orchard/tv/system/LocalSetupPage.kt"))
+     from(rootProject.file("app/src/main/java/app/orchard/tv/system/DeviceProfile.kt"))
+     from(rootProject.file("app/src/main/java/app/orchard/tv/system/DirectionalKeyFilter.kt"))
++    from(rootProject.file("app/src/main/java/app/orchard/tv/system/ScreensaverBrightness.kt"))
+     from(rootProject.file("app/src/main/java/app/orchard/tv/system/OutputDevice.kt"))
+     into(sharedSources.map { it.dir("app/orchard/tv/lite") })
+     // Into Lite's package; Compose's state and AndroidX's prefs.edit {} come from Lite's Shims.kt.
+diff --git a/lite/src/main/java/app/orchard/tv/lite/Brightness.kt b/lite/src/main/java/app/orchard/tv/lite/Brightness.kt
+index 0beb2b1..eff1f9f 100644
+--- a/lite/src/main/java/app/orchard/tv/lite/Brightness.kt
++++ b/lite/src/main/java/app/orchard/tv/lite/Brightness.kt
+@@ -79,6 +79,75 @@ object Brightness {
+         }
+     }
+ 
++    /** Sets an absolute level; the optional mode restores Android's automatic brightness. */
++    fun set(
++        context: Context,
++        target: Float,
++        screenBrightnessMode: Int? = null,
++    ): Boolean {
++        if (!target.isFinite() || hidden(context)) return false
++        val level = target.coerceIn(0f, 1f)
++        val percent = Math.round(level * 100).coerceIn(1, 100)
++        val androidLevel = Math.round(level * 255).coerceIn(1, 255)
++        HisenseLaserPanel.level(context)?.let {
++            HisenseLaserPanel.setLevel(context, level.coerceAtLeast(0.1f))
++            return true
++        }
++        if (TclMs901Picture.available(context)) {
++            return runCatching {
++                TclMs901Picture.setBacklight(context, percent)
++                TclMs901Picture.level(context) == percent
++            }.getOrDefault(false)
++        }
++        val r = context.contentResolver
++        if (installed(context, "com.tcl.settings")) TclPicture.backlight(context)?.let {
++            return runCatching {
++                TclPicture.setBacklight(context, percent)
++                TclPicture.backlight(context) == percent
++            }.getOrDefault(false)
++        }
++        when {
++            usesXiaomiBacklight(context) -> {
++                if (context.checkCallingOrSelfPermission("android.permission.WRITE_SECURE_SETTINGS") != PackageManager.PERMISSION_GRANTED) return false
++                return runCatching {
++                    if (Settings.Global.getString(r, XIAOMI_PANEL_BACKLIGHT) != null) {
++                        check(Settings.Global.putInt(r, XIAOMI_PANEL_BACKLIGHT, percent))
++                    }
++                    check(Settings.Global.putInt(r, XIAOMI_BACKLIGHT, percent))
++                    true
++                }.onFailure { retryAfter = SystemClock.elapsedRealtime() + WRITE_COOLDOWN_MS }.getOrDefault(false)
++            }
++            MitvPanel.usable(context) -> {
++                val applied = runCatching {
++                    val from = mitvLevel ?: MitvPanel.level(context) ?: storedLevel(context) ?: 50
++                    check(MitvPanel.setBacklight(context, from, percent)) { "Panel refused backlight write" }
++                    mitvLevel = percent
++                    context.getSharedPreferences("settings", Context.MODE_PRIVATE)
++                        .edit().putInt("mitv_backlight", percent).apply()
++                    true
++                }.getOrDefault(false)
++                if (!applied) retryAfter = SystemClock.elapsedRealtime() + WRITE_COOLDOWN_MS
++                return applied
++            }
++            installed(context, "com.xiaomi.mitv.settings") || installed(context, "com.mitv.settings") ||
++                Build.MANUFACTURER.equals("Xiaomi", true) || Build.BRAND.equals("Redmi", true) ||
++                installed(context, "com.tcl.settings") || installed(context, "com.sony.dtv.configsettings") ||
++                Build.MANUFACTURER.equals("Sony", ignoreCase = true) ||
++                DeviceProfile.current(context).ignoresScreenBrightness ||
++                Build.VERSION.SDK_INT >= 23 && !Settings.System.canWrite(context) -> return false
++        }
++        return runCatching {
++            if (screenBrightnessMode == null) {
++                check(Settings.System.putInt(r, Settings.System.SCREEN_BRIGHTNESS_MODE, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL))
++            }
++            check(Settings.System.putInt(r, Settings.System.SCREEN_BRIGHTNESS, androidLevel))
++            if (screenBrightnessMode != null) {
++                check(Settings.System.putInt(r, Settings.System.SCREEN_BRIGHTNESS_MODE, screenBrightnessMode))
++            }
++            true
++        }.onFailure { retryAfter = SystemClock.elapsedRealtime() + WRITE_COOLDOWN_MS }.getOrDefault(false)
++    }
++
+     /** One notch (5%) up or down, never to 0 (Xiaomi turns the backlight off there, issue #174). */
+     fun adjust(context: Context, direction: Int): Float? {
+         if (hidden(context)) return null
+diff --git a/lite/src/main/java/app/orchard/tv/lite/HomeActivity.kt b/lite/src/main/java/app/orchard/tv/lite/HomeActivity.kt
+index eaf0031..6bbf2f4 100644
+--- a/lite/src/main/java/app/orchard/tv/lite/HomeActivity.kt
++++ b/lite/src/main/java/app/orchard/tv/lite/HomeActivity.kt
+@@ -1111,6 +1111,7 @@ class HomeActivity : Activity(), HomeView.Host {
+         val s = SaverView(this, Wallpapers.screensaver, wallpaperPicture)
+         saver = s
+         root.addView(s)
++        ScreensaverBrightness.enter(this, LiteSettings.screensaverBrightness)
+         // Home underneath would be drawn for nothing: hide it and the wallpaper.
+         home.setIconActive(false)
+         home.visibility = android.view.View.INVISIBLE
+@@ -1126,6 +1127,7 @@ class HomeActivity : Activity(), HomeView.Host {
+     private fun hideSaver() {
+         val s = saver ?: return
+         saver = null
++        ScreensaverBrightness.exit(this)
+         s.release()
+         root.removeView(s)
+         handler.removeCallbacks(releaseScreen)
+diff --git a/lite/src/main/java/app/orchard/tv/lite/LiteSettings.kt b/lite/src/main/java/app/orchard/tv/lite/LiteSettings.kt
+index 5f4969f..da1d684 100644
+--- a/lite/src/main/java/app/orchard/tv/lite/LiteSettings.kt
++++ b/lite/src/main/java/app/orchard/tv/lite/LiteSettings.kt
+@@ -106,6 +106,8 @@ object LiteSettings {
+     var uiSounds = UiSounds.Pop; private set
+     var autoCleanIdle = true; private set
+     var screensaverMinutes = 5; private set
++    /** Percentage of the brightness at screensaver entry; 100 keeps the existing behavior. */
++    var screensaverBrightness = ScreensaverBrightness.ORIGINAL; private set
+     var bootApp: String? = null; private set
+ 
+     const val NEVER = 0
+@@ -121,6 +123,7 @@ object LiteSettings {
+     fun init(context: Context) {
+         if (::prefs.isInitialized) return
+         prefs = context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
++        ScreensaverBrightness.recover(context)
+         ParentPin.init(context)
+         chosenFocusStyle = FocusStyle.of(prefs.getString("focus_style", null))
+         oneRowHome = prefs.getBoolean("one_row_home", true)
+@@ -178,6 +181,8 @@ object LiteSettings {
+ 
+         autoCleanIdle = prefs.getBoolean("auto_clean_idle", true)
+         screensaverMinutes = prefs.getInt("screensaver_minutes", 5).takeIf { it in screensaverChoices } ?: 5
++        screensaverBrightness = prefs.getInt("screensaver_brightness", ScreensaverBrightness.ORIGINAL)
++            .takeIf { it == 30 || it == 50 || it == ScreensaverBrightness.ORIGINAL } ?: ScreensaverBrightness.ORIGINAL
+         bootApp = prefs.getString("boot_app", null)
+         pinSet = prefs.contains("pin_hash")
+         pinArrows = prefs.getBoolean("pin_arrows", false)
+@@ -295,6 +300,11 @@ object LiteSettings {
+     fun chooseAutoCleanIdle(v: Boolean) { autoCleanIdle = v; put { putBoolean("auto_clean_idle", v) } }
+     fun chooseUiSounds(v: UiSounds) { uiSounds = v; put { putString("ui_sounds_kind", v.key) } }
+     fun chooseScreensaverMinutes(v: Int) { if (v !in screensaverChoices) return; screensaverMinutes = v; put { putInt("screensaver_minutes", v) } }
++    fun chooseScreensaverBrightness(v: Int) {
++        if (v != 30 && v != 50 && v != ScreensaverBrightness.ORIGINAL) return
++        screensaverBrightness = v
++        put { putInt("screensaver_brightness", v) }
++    }
+     fun chooseBootApp(pkg: String?) { bootApp = pkg; put { putString("boot_app", pkg) } }
+ 
+     /** Animations and the focused tile's shadow: with hardware acceleration, unless Effects says Lite. */
+diff --git a/lite/src/main/java/app/orchard/tv/lite/Panels.kt b/lite/src/main/java/app/orchard/tv/lite/Panels.kt
+index 5080be1..9311724 100644
+--- a/lite/src/main/java/app/orchard/tv/lite/Panels.kt
++++ b/lite/src/main/java/app/orchard/tv/lite/Panels.kt
+@@ -1006,6 +1006,7 @@ internal class Personalize(
+     private var saverVideoIds: Set<String>? = null
+     private var saverVideoTask: java.util.concurrent.Future<*>? = null
+     private var saverVideoRevision = 0
++    private var saverBrightnessSupported = false
+ 
+     private fun loadSaverVideoIds() {
+         if (saverVideoIds != null || saverVideoTask != null) return
+@@ -1134,6 +1135,17 @@ internal class Personalize(
+                 cardNote?.text = cardNotes[c] ?: ""
+             }
+         }
++        if (media) {
++            val generation = thumbnailGeneration
++            thumbnailWorker.execute {
++                val supported = Brightness.level(context) != null
++                post {
++                    if (generation != thumbnailGeneration) return@post
++                    saverBrightnessSupported = supported
++                    if (supported && tab == 3) refreshChips()
++                }
++            }
++        }
+         build()
+         val firstPhotoRow = if (localGallery) {
+             val index = Wallpapers.items.indexOfFirst { it.kind == WallpaperKind.Photo }
+@@ -1499,6 +1511,11 @@ internal class Personalize(
+                 listOf(true to R.string.st_on, false to R.string.st_off), LiteSettings.screensaverClock) { LiteSettings.chooseScreensaverClock(it) }
+             choices(R.string.ss_delay, null, LiteSettings.screensaverChoices.map { it to if (it == LiteSettings.NEVER) string(R.string.ss_never) else context.getString(R.string.ss_minutes, it) },
+                 LiteSettings.screensaverMinutes) { LiteSettings.chooseScreensaverMinutes(it) }
++            if (saverBrightnessSupported) choices(
++                R.string.ss_brightness, string(R.string.ss_brightness_hint),
++                listOf(ScreensaverBrightness.ORIGINAL to R.string.ss_brightness_original, 30 to "30%", 50 to "50%"),
++                LiteSettings.screensaverBrightness,
++            ) { LiteSettings.chooseScreensaverBrightness(it) }
+             choices(R.string.ss_back, string(R.string.ss_back_choice_hint), listOf(true to R.string.ss_back_on, false to R.string.ss_back_off),
+                 LiteSettings.backStartsScreensaver) { LiteSettings.chooseBackStartsScreensaver(it) }
+         }
+diff --git a/lite/src/test/java/app/orchard/tv/lite/ScreensaverBrightnessTest.kt b/lite/src/test/java/app/orchard/tv/lite/ScreensaverBrightnessTest.kt
+new file mode 100644
+index 0000000..023b468
+--- /dev/null
++++ b/lite/src/test/java/app/orchard/tv/lite/ScreensaverBrightnessTest.kt
+@@ -0,0 +1,97 @@
++package app.orchard.tv.lite
++
++import android.app.AppOpsManager
++import android.content.Context
++import android.os.Process
++import android.provider.Settings
++import org.junit.Assert.assertEquals
++import org.junit.Assert.assertFalse
++import org.junit.Assert.assertTrue
++import org.junit.Before
++import org.junit.Test
++import org.junit.runner.RunWith
++import org.robolectric.RobolectricTestRunner
++import org.robolectric.RuntimeEnvironment
++import org.robolectric.Shadows.shadowOf
++import org.robolectric.annotation.Config
++import org.robolectric.shadows.ShadowBuild
++
++@RunWith(RobolectricTestRunner::class)
++@Config(sdk = [28])
++class ScreensaverBrightnessTest {
++    private val context: Context = RuntimeEnvironment.getApplication()
++    private val state = context.getSharedPreferences("screensaver_brightness_state", Context.MODE_PRIVATE)
++
++    @Before
++    fun prepare() {
++        ShadowBuild.setManufacturer("Google")
++        ShadowBuild.setBrand("generic")
++        DeviceProfile.setOwn(context, null)
++        state.edit().clear().commit()
++        shadowOf(context.getSystemService(Context.APP_OPS_SERVICE) as AppOpsManager)
++            .setMode(AppOpsManager.OPSTR_WRITE_SETTINGS, Process.myUid(), context.packageName, AppOpsManager.MODE_ALLOWED)
++        setAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++    }
++
++    @Test
++    fun originalAndInvalidSettingsDoNotChangeAndroidState() {
++        setAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
++        for (percent in listOf(100, 0, 10, 90, 120)) ScreensaverBrightness.enterNow(context, percent)
++
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
++        assertFalse(state.getBoolean("pending", false))
++    }
++
++    @Test
++    fun halfAndThirtyPercentRestoreExactAndroidState() {
++        setAndroidBrightness(97, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
++        ScreensaverBrightness.enterNow(context, 50)
++        assertAndroidBrightness(49, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(97, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
++
++        setAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        ScreensaverBrightness.enterNow(context, 30)
++        assertAndroidBrightness(29, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++    }
++
++    @Test
++    fun repeatedEntryAndProcessRecoveryKeepOriginal() {
++        ScreensaverBrightness.enterNow(context, 50)
++        ScreensaverBrightness.enterNow(context, 30)
++        assertAndroidBrightness(48, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertFalse(state.getBoolean("pending", false))
++    }
++
++    @Test
++    fun failedRestorationKeepsRecordAndLowTargetStaysNonzero() {
++        ScreensaverBrightness.enterNow(context, 50)
++        ShadowBuild.setManufacturer("Sony")
++        assertFalse(ScreensaverBrightness.restoreNow(context))
++        assertTrue(state.getBoolean("pending", false))
++        ShadowBuild.setManufacturer("Google")
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++
++        setAndroidBrightness(4, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        ScreensaverBrightness.enterNow(context, 30)
++        assertAndroidBrightness(3, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(4, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++    }
++
++    private fun setAndroidBrightness(value: Int, mode: Int) {
++        Settings.System.putInt(context.contentResolver, Settings.System.SCREEN_BRIGHTNESS, value)
++        Settings.System.putInt(context.contentResolver, Settings.System.SCREEN_BRIGHTNESS_MODE, mode)
++    }
++
++    private fun assertAndroidBrightness(value: Int, mode: Int) {
++        assertEquals(value, Settings.System.getInt(context.contentResolver, Settings.System.SCREEN_BRIGHTNESS))
++        assertEquals(mode, Settings.System.getInt(context.contentResolver, Settings.System.SCREEN_BRIGHTNESS_MODE))
++    }
++}
