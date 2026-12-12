@@ -66,7 +66,7 @@ index bdd0550..2d30b9a 100644
          super.onDetachedFromWindow()
      }
 diff --git a/app/src/main/java/app/orchard/tv/settings/AerialSettings.kt b/app/src/main/java/app/orchard/tv/settings/AerialSettings.kt
-index 8344a1b..0149b7d 100644
+index 8344a1b..2b979f5 100644
 --- a/app/src/main/java/app/orchard/tv/settings/AerialSettings.kt
 +++ b/app/src/main/java/app/orchard/tv/settings/AerialSettings.kt
 @@ -23,6 +23,7 @@ import app.orchard.tv.apps.IconLibrary
@@ -99,7 +99,7 @@ index 8344a1b..0149b7d 100644
          autoCleanIdle = prefs.getBoolean("auto_clean_idle", true)
          screensaverMinutes = prefs.getInt("screensaver_minutes", DEFAULT_SCREENSAVER_MINUTES).takeIf { it in screensaverChoices } ?: DEFAULT_SCREENSAVER_MINUTES
 +        screensaverBrightness = prefs.getInt("screensaver_brightness", ScreensaverBrightness.ORIGINAL)
-+            .takeIf { it == 30 || it == 50 || it == ScreensaverBrightness.ORIGINAL } ?: ScreensaverBrightness.ORIGINAL
++            .takeIf { ScreensaverBrightness.isValid(it) } ?: ScreensaverBrightness.ORIGINAL
          aerialQuality = AerialQuality.of(prefs.getString("aerial_quality", null))
          videoWallpaperMuted = prefs.getBoolean("video_wallpaper_muted", true)
          videoWallpaperFit = prefs.getBoolean("video_wallpaper_fit", false)
@@ -108,7 +108,7 @@ index 8344a1b..0149b7d 100644
      }
  
 +    fun chooseScreensaverBrightness(percent: Int) {
-+        if (percent != 30 && percent != 50 && percent != ScreensaverBrightness.ORIGINAL) return
++        if (!ScreensaverBrightness.isValid(percent)) return
 +        screensaverBrightness = percent
 +        app.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit { putInt("screensaver_brightness", percent) }
 +    }
@@ -211,10 +211,10 @@ index c71396a..163b80c 100644
       * backlight off at picture_backlight 0 and the screen goes black, with Control Center still open
 diff --git a/app/src/main/java/app/orchard/tv/system/ScreensaverBrightness.kt b/app/src/main/java/app/orchard/tv/system/ScreensaverBrightness.kt
 new file mode 100644
-index 0000000..c0ee1dd
+index 0000000..b6e18cf
 --- /dev/null
 +++ b/app/src/main/java/app/orchard/tv/system/ScreensaverBrightness.kt
-@@ -0,0 +1,86 @@
+@@ -0,0 +1,88 @@
 +package app.orchard.tv.system
 +
 +import android.content.Context
@@ -230,6 +230,9 @@ index 0000000..c0ee1dd
 + */
 +object ScreensaverBrightness {
 +    const val ORIGINAL = 100
++    const val CUSTOM_MIN = 5
++    const val CUSTOM_MAX = 95
++    const val CUSTOM_STEP = 5
 +
 +    private const val PREFS = "screensaver_brightness_state"
 +    private const val PENDING = "pending"
@@ -256,12 +259,11 @@ index 0000000..c0ee1dd
 +        work.execute { restoreNow(app) }
 +    }
 +
++    fun isValid(percent: Int): Boolean = percent == ORIGINAL || percent in CUSTOM_MIN..CUSTOM_MAX
++
 +    internal fun enterNow(context: Context, percent: Int) {
-+        val fraction = when (percent) {
-+            30 -> 0.30f
-+            50 -> 0.50f
-+            else -> return // Original is the default and invalid values fail safe without writes.
-+        }
++        if (percent !in CUSTOM_MIN..CUSTOM_MAX) return // Original and invalid values need no writes.
++        val fraction = percent / 100f
 +        val prefs = prefs(context)
 +        if (prefs.getBoolean(PENDING, false)) return
 +        val level = Brightness.level(context)?.takeIf { it.isFinite() && it in 0f..1f } ?: return
@@ -301,20 +303,94 @@ index 0000000..c0ee1dd
 +    private fun prefs(context: Context): SharedPreferences =
 +        context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 +}
+diff --git a/app/src/main/java/app/orchard/tv/system/ScreensaverBrightnessDialog.kt b/app/src/main/java/app/orchard/tv/system/ScreensaverBrightnessDialog.kt
+new file mode 100644
+index 0000000..55084f8
+--- /dev/null
++++ b/app/src/main/java/app/orchard/tv/system/ScreensaverBrightnessDialog.kt
+@@ -0,0 +1,67 @@
++package app.orchard.tv.system
++
++import android.app.AlertDialog
++import android.view.Gravity
++import android.view.KeyEvent
++import android.view.SoundEffectConstants
++import android.widget.Button
++import app.orchard.tv.R
++import app.orchard.tv.ui.components.HaloSettingsMaterial
++
++/** A TV remote stepper: Left/Right changes the value, OK saves, and Back cancels without saving. */
++internal fun customScreensaverBrightness(context: android.content.Context, current: Int, save: (Int) -> Unit) {
++    var selected = current.takeIf { it in ScreensaverBrightness.CUSTOM_MIN..ScreensaverBrightness.CUSTOM_MAX }
++        ?.let { (it / ScreensaverBrightness.CUSTOM_STEP) * ScreensaverBrightness.CUSTOM_STEP }
++        ?.coerceAtLeast(ScreensaverBrightness.CUSTOM_MIN) ?: 30
++    val density = context.resources.displayMetrics.density
++    val control = Button(context).apply {
++        id = android.R.id.custom
++        isAllCaps = false
++        textSize = 32f
++        gravity = Gravity.CENTER
++        minHeight = (72 * density).toInt()
++        setPadding((24 * density).toInt(), 0, (24 * density).toInt(), 0)
++    }
++    fun render() {
++        control.text = "\u2039  $selected%  \u203a"
++        control.contentDescription = context.getString(R.string.ss_brightness_custom_value, selected)
++    }
++    render()
++
++    val dialog = AlertDialog.Builder(context)
++        .setTitle(R.string.ss_brightness_custom)
++        .setMessage(R.string.ss_brightness_custom_hint)
++        .setView(control)
++        .setNegativeButton(android.R.string.cancel, null)
++        .setPositiveButton(android.R.string.ok, null)
++        .create()
++    fun commit() {
++        save(selected)
++        dialog.dismiss()
++    }
++    control.setOnClickListener { commit() }
++    control.setOnKeyListener { view, code, event ->
++        val direction = when (code) {
++            KeyEvent.KEYCODE_DPAD_LEFT -> -1
++            KeyEvent.KEYCODE_DPAD_RIGHT -> 1
++            else -> return@setOnKeyListener false
++        }
++        if (event.action == KeyEvent.ACTION_DOWN) {
++            val next = (selected + direction * ScreensaverBrightness.CUSTOM_STEP)
++                .coerceIn(ScreensaverBrightness.CUSTOM_MIN, ScreensaverBrightness.CUSTOM_MAX)
++            if (next != selected) {
++                selected = next
++                render()
++                view.playSoundEffect(if (direction < 0) SoundEffectConstants.NAVIGATION_LEFT else SoundEffectConstants.NAVIGATION_RIGHT)
++            }
++        }
++        true
++    }
++    dialog.setOnShowListener {
++        dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener { commit() }
++        control.requestFocus()
++    }
++    dialog.show()
++    HaloSettingsMaterial.styleDialog(dialog)
++    control.requestFocus()
++}
 diff --git a/app/src/main/java/app/orchard/tv/ui/wallpaper/WallpaperSheet.kt b/app/src/main/java/app/orchard/tv/ui/wallpaper/WallpaperSheet.kt
-index 4cb29ec..73bd55a 100644
+index 4cb29ec..3156709 100644
 --- a/app/src/main/java/app/orchard/tv/ui/wallpaper/WallpaperSheet.kt
 +++ b/app/src/main/java/app/orchard/tv/ui/wallpaper/WallpaperSheet.kt
-@@ -143,6 +143,8 @@ import app.orchard.tv.settings.FocusStyle
+@@ -143,6 +143,9 @@ import app.orchard.tv.settings.FocusStyle
  import app.orchard.tv.settings.UiSounds
  import app.orchard.tv.settings.Effects
  import app.orchard.tv.system.Sounds
 +import app.orchard.tv.system.Brightness
 +import app.orchard.tv.system.ScreensaverBrightness
++import app.orchard.tv.system.customScreensaverBrightness
  import app.orchard.tv.system.DeviceCapacityDisplay
  import app.orchard.tv.ui.components.settingsBackground
  import app.orchard.tv.ui.components.applySettingsBackground
-@@ -407,6 +409,9 @@ private fun ScreensaverSettings(
+@@ -407,6 +410,9 @@ private fun ScreensaverSettings(
  ) {
      val context = LocalContext.current
      val mode = Wallpapers.screensaver
@@ -324,94 +400,122 @@ index 4cb29ec..73bd55a 100644
      var mediaHint by remember(mode) { mutableStateOf<String?>(null) }
      var timingHint by remember(mode) { mutableStateOf<String?>(null) }
      val footer = mediaHint ?: timingHint
-@@ -477,6 +482,11 @@ private fun ScreensaverSettings(
+@@ -477,6 +483,24 @@ private fun ScreensaverSettings(
                      },
                      AerialSettings.screensaverMinutes, AerialSettings::chooseScreensaverMinutes,
                  )
-+                if (mode != ScreensaverMode.System && brightnessSupported) Choices(
-+                    R.string.ss_brightness, stringResource(R.string.ss_brightness_hint), note,
-+                    listOf(ScreensaverBrightness.ORIGINAL to R.string.ss_brightness_original, 30 to "30%", 50 to "50%"),
-+                    AerialSettings.screensaverBrightness, AerialSettings::chooseScreensaverBrightness,
-+                )
++                if (mode != ScreensaverMode.System && brightnessSupported) {
++                    val brightness = AerialSettings.screensaverBrightness
++                    val custom = brightness != ScreensaverBrightness.ORIGINAL && brightness != 30 && brightness != 50
++                    val customLabel = if (custom) stringResource(R.string.ss_brightness_custom_value, brightness)
++                        else stringResource(R.string.ss_brightness_custom)
++                    Choices(
++                        R.string.ss_brightness, stringResource(R.string.ss_brightness_hint), note,
++                        listOf(
++                            ScreensaverBrightness.ORIGINAL to R.string.ss_brightness_original,
++                            30 to "30%", 50 to "50%", -1 to customLabel,
++                        ),
++                        if (custom) -1 else brightness,
++                        choose = { value ->
++                        if (value == -1) customScreensaverBrightness(context, brightness, AerialSettings::chooseScreensaverBrightness)
++                        else AerialSettings.chooseScreensaverBrightness(value)
++                        },
++                    )
++                }
                  Choices(
                      R.string.ss_back, stringResource(R.string.ss_back_choice_hint), note,
                      listOf(true to R.string.ss_back_on, false to R.string.ss_back_off),
 diff --git a/app/src/main/res/values-kk/strings.xml b/app/src/main/res/values-kk/strings.xml
-index 6e4c48f..28af584 100644
+index 6e4c48f..8836136 100644
 --- a/app/src/main/res/values-kk/strings.xml
 +++ b/app/src/main/res/values-kk/strings.xml
-@@ -116,6 +116,9 @@
+@@ -116,6 +116,12 @@
      <string name="ss_delay_system">Жүйе бойынша</string>
      <string name="ss_delay_system_off">Жүйе бойынша · өшірулі</string>
      <string name="ss_delay_system_minutes">Жүйе бойынша · %d мин</string>
 +    <string name="ss_brightness">Экран қорғауыштың жарықтығы</string>
 +    <string name="ss_brightness_original">Бастапқы жарықтық</string>
++    <string name="ss_brightness_custom">Теңшеу</string>
++    <string name="ss_brightness_custom_value">Теңшеу · %1$d%%</string>
++    <string name="ss_brightness_custom_hint">Солға/оңға — 5% қадам. OK — сақтау, Артқа — бас тарту.</string>
 +    <string name="ss_brightness_hint">Экран қорғауыш іске қосылғанда жарықтық сол сәттегі мәннің осы үлесіне төмендейді. Шыққанда немесе қолданба қайта іске қосылғанда бастапқы жарықтық пен автоматты/қолмен режим қалпына келеді.</string>
      <string name="ss_back_hint">Кеңес: экран қорғауышты бастау үшін басты экранның жоғарғы қатарында «Артқа» түймесін басыңыз.</string>
      <string name="ss_back">«Артқа» түймесі</string>
      <string name="ss_back_on">Бастайды</string>
 diff --git a/app/src/main/res/values-ru/strings.xml b/app/src/main/res/values-ru/strings.xml
-index b147974..73b985c 100644
+index b147974..bf6d584 100644
 --- a/app/src/main/res/values-ru/strings.xml
 +++ b/app/src/main/res/values-ru/strings.xml
-@@ -116,6 +116,9 @@
+@@ -116,6 +116,12 @@
      <string name="ss_delay_system">Как в системе</string>
      <string name="ss_delay_system_off">Как в системе · выкл.</string>
      <string name="ss_delay_system_minutes">Как в системе · %d мин</string>
 +    <string name="ss_brightness">Яркость заставки</string>
 +    <string name="ss_brightness_original">Исходная яркость</string>
++    <string name="ss_brightness_custom">Настроить</string>
++    <string name="ss_brightness_custom_value">Настроить · %1$d%%</string>
++    <string name="ss_brightness_custom_hint">Влево/вправо — шаг 5%. OK — сохранить, Назад — отмена.</string>
 +    <string name="ss_brightness_hint">При запуске заставки яркость снижается до этой доли от исходной. После выхода или перезапуска приложения восстанавливаются исходная яркость и автоматический/ручной режим.</string>
      <string name="ss_back_hint">Совет: нажмите «Назад» в верхнем ряду главного экрана, чтобы запустить заставку.</string>
      <string name="ss_back">Кнопка «Назад»</string>
      <string name="ss_back_on">Запускает её</string>
 diff --git a/app/src/main/res/values-uk/strings.xml b/app/src/main/res/values-uk/strings.xml
-index 7f78a9b..c63df17 100644
+index 7f78a9b..31aef5f 100644
 --- a/app/src/main/res/values-uk/strings.xml
 +++ b/app/src/main/res/values-uk/strings.xml
-@@ -116,6 +116,9 @@
+@@ -116,6 +116,12 @@
      <string name="ss_delay_system">Як у системі</string>
      <string name="ss_delay_system_off">Як у системі · вимк.</string>
      <string name="ss_delay_system_minutes">Як у системі · %d хв</string>
 +    <string name="ss_brightness">Яскравість заставки</string>
 +    <string name="ss_brightness_original">Початкова яскравість</string>
++    <string name="ss_brightness_custom">Власне значення</string>
++    <string name="ss_brightness_custom_value">Власне · %1$d%%</string>
++    <string name="ss_brightness_custom_hint">Уліво/вправо — крок 5%. OK — зберегти, Назад — скасувати.</string>
 +    <string name="ss_brightness_hint">Під час запуску заставки яскравість знижується до цієї частки від початкової. Після виходу або перезапуску застосунку відновлюються початкова яскравість та автоматичний/ручний режим.</string>
      <string name="ss_back_hint">Порада: натисніть «Назад» у верхньому ряду головного екрана, щоб запустити заставку.</string>
      <string name="ss_back">Кнопка «Назад»</string>
      <string name="ss_back_on">Запускає її</string>
 diff --git a/app/src/main/res/values-zh/strings.xml b/app/src/main/res/values-zh/strings.xml
-index 386295c..051afae 100644
+index 386295c..85b9422 100644
 --- a/app/src/main/res/values-zh/strings.xml
 +++ b/app/src/main/res/values-zh/strings.xml
-@@ -121,6 +121,9 @@
+@@ -121,6 +121,12 @@
      <string name="ss_delay_system">跟随系统</string>
      <string name="ss_delay_system_off">跟随系统 · 已关闭</string>
      <string name="ss_delay_system_minutes">跟随系统 · %d 分钟</string>
 +    <string name="ss_brightness">屏保亮度</string>
 +    <string name="ss_brightness_original">原亮度</string>
++    <string name="ss_brightness_custom">自定义</string>
++    <string name="ss_brightness_custom_value">自定义 · %1$d%%</string>
++    <string name="ss_brightness_custom_hint">左右键每次调整 5%，确定保存，返回取消。</string>
 +    <string name="ss_brightness_hint">进入屏保时，按当时亮度的这个百分比调暗；退出屏保或应用重新启动后，恢复原亮度和自动／手动亮度模式。</string>
      <string name="ss_back_hint">提示：在主页第一行按返回键，也可以立即开始屏保。</string>
      <string name="ss_back">返回键</string>
      <string name="ss_back_on">开始屏保</string>
 diff --git a/app/src/main/res/values/strings.xml b/app/src/main/res/values/strings.xml
-index eb92035..edafc62 100644
+index eb92035..8a37ea2 100644
 --- a/app/src/main/res/values/strings.xml
 +++ b/app/src/main/res/values/strings.xml
-@@ -122,6 +122,9 @@
+@@ -122,6 +122,12 @@
      <string name="ss_delay_system">Follows the TV</string>
      <string name="ss_delay_system_off">Follows the TV · off</string>
      <string name="ss_delay_system_minutes">Follows the TV · %d min</string>
 +    <string name="ss_brightness">Screensaver Brightness</string>
 +    <string name="ss_brightness_original">Original Brightness</string>
++    <string name="ss_brightness_custom">Custom</string>
++    <string name="ss_brightness_custom_value">Custom · %1$d%%</string>
++    <string name="ss_brightness_custom_hint">Left/Right adjusts by 5%. OK saves; Back cancels.</string>
 +    <string name="ss_brightness_hint">Use this share of the brightness measured when the screensaver starts. The original brightness and automatic/manual mode are restored on exit or after an app restart.</string>
      <string name="ss_back_hint">Tip: press Back on the top row of Home to start the screensaver.</string>
      <string name="ss_back">Back Button</string>
      <string name="ss_back_on">Starts It</string>
 diff --git a/app/src/test/java/app/orchard/tv/system/ScreensaverBrightnessTest.kt b/app/src/test/java/app/orchard/tv/system/ScreensaverBrightnessTest.kt
 new file mode 100644
-index 0000000..7cfbdc5
+index 0000000..f1656c5
 --- /dev/null
 +++ b/app/src/test/java/app/orchard/tv/system/ScreensaverBrightnessTest.kt
-@@ -0,0 +1,144 @@
+@@ -0,0 +1,153 @@
 +package app.orchard.tv.system
 +
 +import android.app.AppOpsManager
@@ -465,7 +569,7 @@ index 0000000..7cfbdc5
 +    fun originalAndInvalidSettingsDoNotChangeAndroidState() {
 +        setAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
 +
-+        for (percent in listOf(ScreensaverBrightness.ORIGINAL, 0, 10, 90, 120)) {
++        for (percent in listOf(ScreensaverBrightness.ORIGINAL, 0, 4, 96, 120)) {
 +            ScreensaverBrightness.enterNow(context, percent)
 +        }
 +
@@ -490,6 +594,15 @@ index 0000000..7cfbdc5
 +    fun thirtyPercentOfNinetySixIsTwentyNine() {
 +        ScreensaverBrightness.enterNow(context, 30)
 +        assertAndroidBrightness(29, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++    }
++
++    @Test
++    fun customPercentageDimsAndRestoresExactValue() {
++        ScreensaverBrightness.enterNow(context, 25)
++        assertAndroidBrightness(24, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
 +
 +        assertTrue(ScreensaverBrightness.restoreNow(context))
 +        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
@@ -557,14 +670,15 @@ index 0000000..7cfbdc5
 +    }
 +}
 diff --git a/lite/build.gradle.kts b/lite/build.gradle.kts
-index 2649d36..2b08081 100644
+index 2649d36..c7da290 100644
 --- a/lite/build.gradle.kts
 +++ b/lite/build.gradle.kts
-@@ -170,6 +170,7 @@ val copySources by tasks.registering(Sync::class) {
+@@ -170,6 +170,8 @@ val copySources by tasks.registering(Sync::class) {
      from(rootProject.file("app/src/main/java/app/orchard/tv/system/LocalSetupPage.kt"))
      from(rootProject.file("app/src/main/java/app/orchard/tv/system/DeviceProfile.kt"))
      from(rootProject.file("app/src/main/java/app/orchard/tv/system/DirectionalKeyFilter.kt"))
 +    from(rootProject.file("app/src/main/java/app/orchard/tv/system/ScreensaverBrightness.kt"))
++    from(rootProject.file("app/src/main/java/app/orchard/tv/system/ScreensaverBrightnessDialog.kt"))
      from(rootProject.file("app/src/main/java/app/orchard/tv/system/OutputDevice.kt"))
      into(sharedSources.map { it.dir("app/orchard/tv/lite") })
      // Into Lite's package; Compose's state and AndroidX's prefs.edit {} come from Lite's Shims.kt.
@@ -669,7 +783,7 @@ index eaf0031..6bbf2f4 100644
          root.removeView(s)
          handler.removeCallbacks(releaseScreen)
 diff --git a/lite/src/main/java/app/orchard/tv/lite/LiteSettings.kt b/lite/src/main/java/app/orchard/tv/lite/LiteSettings.kt
-index 5f4969f..da1d684 100644
+index 5f4969f..c1adfbb 100644
 --- a/lite/src/main/java/app/orchard/tv/lite/LiteSettings.kt
 +++ b/lite/src/main/java/app/orchard/tv/lite/LiteSettings.kt
 @@ -106,6 +106,8 @@ object LiteSettings {
@@ -694,7 +808,7 @@ index 5f4969f..da1d684 100644
          autoCleanIdle = prefs.getBoolean("auto_clean_idle", true)
          screensaverMinutes = prefs.getInt("screensaver_minutes", 5).takeIf { it in screensaverChoices } ?: 5
 +        screensaverBrightness = prefs.getInt("screensaver_brightness", ScreensaverBrightness.ORIGINAL)
-+            .takeIf { it == 30 || it == 50 || it == ScreensaverBrightness.ORIGINAL } ?: ScreensaverBrightness.ORIGINAL
++            .takeIf { ScreensaverBrightness.isValid(it) } ?: ScreensaverBrightness.ORIGINAL
          bootApp = prefs.getString("boot_app", null)
          pinSet = prefs.contains("pin_hash")
          pinArrows = prefs.getBoolean("pin_arrows", false)
@@ -703,7 +817,7 @@ index 5f4969f..da1d684 100644
      fun chooseUiSounds(v: UiSounds) { uiSounds = v; put { putString("ui_sounds_kind", v.key) } }
      fun chooseScreensaverMinutes(v: Int) { if (v !in screensaverChoices) return; screensaverMinutes = v; put { putInt("screensaver_minutes", v) } }
 +    fun chooseScreensaverBrightness(v: Int) {
-+        if (v != 30 && v != 50 && v != ScreensaverBrightness.ORIGINAL) return
++        if (!ScreensaverBrightness.isValid(v)) return
 +        screensaverBrightness = v
 +        put { putInt("screensaver_brightness", v) }
 +    }
@@ -711,7 +825,7 @@ index 5f4969f..da1d684 100644
  
      /** Animations and the focused tile's shadow: with hardware acceleration, unless Effects says Lite. */
 diff --git a/lite/src/main/java/app/orchard/tv/lite/Panels.kt b/lite/src/main/java/app/orchard/tv/lite/Panels.kt
-index 5080be1..9311724 100644
+index 5080be1..edaf91f 100644
 --- a/lite/src/main/java/app/orchard/tv/lite/Panels.kt
 +++ b/lite/src/main/java/app/orchard/tv/lite/Panels.kt
 @@ -1006,6 +1006,7 @@ internal class Personalize(
@@ -740,24 +854,54 @@ index 5080be1..9311724 100644
          build()
          val firstPhotoRow = if (localGallery) {
              val index = Wallpapers.items.indexOfFirst { it.kind == WallpaperKind.Photo }
-@@ -1499,6 +1511,11 @@ internal class Personalize(
+@@ -1499,6 +1511,7 @@ internal class Personalize(
                  listOf(true to R.string.st_on, false to R.string.st_off), LiteSettings.screensaverClock) { LiteSettings.chooseScreensaverClock(it) }
              choices(R.string.ss_delay, null, LiteSettings.screensaverChoices.map { it to if (it == LiteSettings.NEVER) string(R.string.ss_never) else context.getString(R.string.ss_minutes, it) },
                  LiteSettings.screensaverMinutes) { LiteSettings.chooseScreensaverMinutes(it) }
-+            if (saverBrightnessSupported) choices(
-+                R.string.ss_brightness, string(R.string.ss_brightness_hint),
-+                listOf(ScreensaverBrightness.ORIGINAL to R.string.ss_brightness_original, 30 to "30%", 50 to "50%"),
-+                LiteSettings.screensaverBrightness,
-+            ) { LiteSettings.chooseScreensaverBrightness(it) }
++            if (saverBrightnessSupported) screensaverBrightnessChoices()
              choices(R.string.ss_back, string(R.string.ss_back_choice_hint), listOf(true to R.string.ss_back_on, false to R.string.ss_back_off),
                  LiteSettings.backStartsScreensaver) { LiteSettings.chooseBackStartsScreensaver(it) }
          }
+@@ -1804,6 +1817,33 @@ internal class Personalize(
+         }
+     }
+ 
++    private fun screensaverBrightnessChoices() {
++        val brightness = LiteSettings.screensaverBrightness
++        val custom = brightness != ScreensaverBrightness.ORIGINAL && brightness != 30 && brightness != 50
++        val labels = listOf(
++            ScreensaverBrightness.ORIGINAL to R.string.ss_brightness_original,
++            30 to "30%",
++            50 to "50%",
++            -1 to if (custom) context.getString(R.string.ss_brightness_custom_value, brightness) else string(R.string.ss_brightness_custom),
++        )
++        val chips = labels.map { (value, text) ->
++            val caption = if (text is Int) string(text) else text.toString()
++            Chip(context, caption, { if (value == -1) custom else brightness == value }, settingOption = true).apply {
++                contentDescription = caption
++                action = {
++                    if (value == -1) customScreensaverBrightness(context, brightness) {
++                        LiteSettings.chooseScreensaverBrightness(it)
++                        refreshChips()
++                    } else if (brightness != value) {
++                        LiteSettings.chooseScreensaverBrightness(value)
++                        refreshChips()
++                    }
++                }
++            }
++        }
++        settingRow(R.string.ss_brightness, string(R.string.ss_brightness_hint), chips)
++    }
++
+     private fun editWeatherCity() {
+         val input = android.widget.EditText(context).apply {
+             setSingleLine()
 diff --git a/lite/src/test/java/app/orchard/tv/lite/ScreensaverBrightnessTest.kt b/lite/src/test/java/app/orchard/tv/lite/ScreensaverBrightnessTest.kt
 new file mode 100644
-index 0000000..023b468
+index 0000000..f0fa6cf
 --- /dev/null
 +++ b/lite/src/test/java/app/orchard/tv/lite/ScreensaverBrightnessTest.kt
-@@ -0,0 +1,97 @@
+@@ -0,0 +1,107 @@
 +package app.orchard.tv.lite
 +
 +import android.app.AppOpsManager
@@ -796,7 +940,7 @@ index 0000000..023b468
 +    @Test
 +    fun originalAndInvalidSettingsDoNotChangeAndroidState() {
 +        setAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
-+        for (percent in listOf(100, 0, 10, 90, 120)) ScreensaverBrightness.enterNow(context, percent)
++        for (percent in listOf(100, 0, 4, 96, 120)) ScreensaverBrightness.enterNow(context, percent)
 +
 +        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC)
 +        assertFalse(state.getBoolean("pending", false))
@@ -822,6 +966,16 @@ index 0000000..023b468
 +        ScreensaverBrightness.enterNow(context, 50)
 +        ScreensaverBrightness.enterNow(context, 30)
 +        assertAndroidBrightness(48, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++
++        assertTrue(ScreensaverBrightness.restoreNow(context))
++        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
++        assertFalse(state.getBoolean("pending", false))
++    }
++
++    @Test
++    fun customPercentageDimsAndRestoresExactValue() {
++        ScreensaverBrightness.enterNow(context, 25)
++        assertAndroidBrightness(24, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
 +
 +        assertTrue(ScreensaverBrightness.restoreNow(context))
 +        assertAndroidBrightness(96, Settings.System.SCREEN_BRIGHTNESS_MODE_MANUAL)
