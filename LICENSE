@@ -1,22 +1,10 @@
-MIT License
+HaloTV 5.0 许可指引 / License guide
 
-Copyright (c) 2026 pengchujin
-Copyright (c) 2026 Null9797 (original HaloTV modifications)
+本项目按内容分别授权，请先阅读 LICENSE-SCOPE.md。
+本仓库发布的电视桌面 5.0 标准版、守护版和轻量版原包可供个人及家庭免费使用，允许非商业免费分享未改动的官方原包。
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. LICENSE-HaloTV.md 仅适用于清单列明且维护者有权许可的新增内容。允许个人非商业学习、研究、修改和编译自用。对外发布含受限内容的修改版须先取得书面授权，并依协议公开对应源码。未经授权不得将受限内容用于商业销售、广告、付费会员、商业预装或批量刷机销售。
+2. HaloTV 名称、Logo 及原创设计素材的使用见该协议第六条，不得冒充官方发行或声称获得未经授予的背书。
+3. 既有 MIT 内容和上游版权声明完整保存在 LICENSE-MIT.txt，历史许可继续有效。各独立项目和第三方依其各自条款。来源和致谢见 docs/NOTICE.md。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+See LICENSE-SCOPE.md for the exact coverage. LICENSE-HaloTV.md applies only to the specified new material. Existing MIT rights are preserved in LICENSE-MIT.txt. Other components remain under their respective terms.

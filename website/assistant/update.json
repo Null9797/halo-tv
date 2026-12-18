@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "packageName": "app.halotv.assistant",
-  "versionCode": 18,
-  "versionName": "2.1",
+  "versionCode": 20,
+  "versionName": "3.0",
   "minSdk": 26,
-  "sha256": "44ecf8e34f3e3b9a2ca536098816a09e97497988689709dbacb431bc8942ca4e",
-  "notes": "修复连接电视后设备详情和底栏被标题栏遮挡的问题，已保存的电视可继续重连。"
+  "sha256": "a2065a21a1632cfce283bb2f7fac4020e5c9295e02ed46fa49c5ffa91c31657d",
+  "notes": "改进电视刚开机、调试端口变化和配对后的重连。支持带中文冒号的地址，保留手动端口和设备身份核对。"
 }

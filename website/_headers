@@ -29,3 +29,9 @@
   Cache-Control: public, max-age=0, must-revalidate
 /updates/version.txt
   Cache-Control: no-store, max-age=0
+
+/assistant/*.ipa
+  Content-Type: application/octet-stream
+  Cache-Control: public, max-age=0, must-revalidate
+/images/5.0/*.mp4
+  Content-Type: video/mp4

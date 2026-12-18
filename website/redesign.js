@@ -7,11 +7,31 @@ const galleryDescription = document.getElementById('gallery-description');
 const dialog = document.querySelector('.image-dialog');
 const dialogImage = document.getElementById('dialog-img');
 const screenshotInfo = {
-  control: ['/images/showcase/redesign-control.webp', 'HaloTV 控制中心，使用毛玻璃的常用功能和音量亮度控件', '音量、亮度和常用设置，用遥控器快速调整。'],
-  wallpaper: ['/images/showcase/redesign-wallpaper.webp', 'HaloTV 壁纸与屏保，静态壁纸和动态壁纸分类浏览', '静态壁纸、动态壁纸和屏保分类展示，线上和本地素材更好找。'],
-  clock: ['/images/showcase/redesign-clock.webp', 'HaloTV 低亮翻页时钟屏保', '翻页时钟开启低亮文字，夜间看时间更柔和。'],
-  settings: ['/images/showcase/redesign-settings.webp', 'HaloTV 设置页，左侧栏目和右侧选项', '按栏目浏览设置，进入前先看这栏可以调些什么。'],
-  kids: ['/images/showcase/redesign-kids.webp', 'HaloTV 儿童模式与定时休息设置', '设置休息时间，也可以通过答题换取使用时间。']
+  "view-control": [
+    "/images/5.0/control.webp",
+    "HaloTV 5.0 控制中心",
+    "集中调整常用设置。点下方的「编辑控制中心」，可替换或隐藏快捷入口。"
+  ],
+  "view-editor": [
+    "/images/5.0/editor.webp",
+    "HaloTV 5.0 编辑控制中心",
+    "选中一个可编辑的位置，再到右侧挑选新功能。"
+  ],
+  "view-double": [
+    "/images/5.0/double.webp",
+    "HaloTV 5.0 双排桌面",
+    "每排可放 4 到 8 个应用，单排、第二排预览、双排随你选。"
+  ],
+  "view-mapping": [
+    "/images/5.0/mapping.webp",
+    "HaloTV 5.0 按键映射",
+    "为常用应用设置 3 个遥控器快捷键，只在普通桌面生效。"
+  ],
+  "view-clock": [
+    "/images/5.0/clock.webp",
+    "HaloTV 5.0 翻页时钟",
+    "播放音乐时，时钟下方也可以显示歌曲信息。"
+  ]
 };
 
 function selectTab(tabs, selected) {
