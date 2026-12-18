@@ -1,17 +1,17 @@
 # HaloTV 常见问题
 
 ## HaloTV 与 Aerial 是什么关系？
-HaloTV 基于 Aerial 二次开发，由 Null_ 整理发布，非 Aerial 原作者或官方发行版。感谢原作者及贡献者，保留版权与 MIT 许可；完全免费下载使用。其他渠道收费不代表作者收费，自愿打赏不影响功能。
+HaloTV 基于 Aerial 二次开发，由 Null_ 整理发布，非 Aerial 原作者或官方发行版。感谢原作者及贡献者，保留既有版权与 MIT 许可。个人可免费下载使用，详见[许可范围](LICENSE-SCOPE.md)。其他渠道收费不代表作者收费，自愿打赏不影响功能。
 
 ## 安装哪个版本？
 Android 5.0+ 优先 Standard；明确拒绝注册第三方 HOME 时尝试 Guard。Android 4.0–4.4 使用 Lite。Standard/Guard 同包名、二选一；Lite 是另一独立包，不含正式版动态桌面与 HomeGuardService。
 
-## 4.5 正式版如何升级？
-同类型独立版可直接覆盖，保留现有设置和素材。Standard / Guard 内部号为 380，Lite 为 222。可在电视「软件更新」检查，或通过官网下载对应的安装包。已安装同构建号测试版时，请下载同版别手动覆盖。
+## 5.0 正式版如何升级？
+同类型独立版可直接覆盖，首次升级到 5.0 会切换当前壁纸。标准版和守护版启用动态神奇 App 效果并联动天气，Lite 启用静态效果。之后可在「控制中心 → 壁纸与屏保」重新选择。Standard / Guard 内部号为 421，Lite 为 259。可在电视「软件更新」检查，或通过官网下载对应的安装包。已安装同构建号测试版时，请下载同版别手动覆盖。
 
 ## 手机助手与手机扫码设置怎么选？
 
-[HaloTV 手机助手](https://halo-tv.pages.dev/assistant/) 有 Android 2.1 和 iOS 1.0，可连接电视、安装官方 HaloTV 或查看守护状态。iPhone 版需要自签安装。电视上的「手机扫码设置」可以在助手的「管理 HaloTV」或手机浏览器中打开，用于修改设置、上传素材和管理题库。
+[HaloTV 手机助手](https://halo-tv.pages.dev/assistant/) 有 Android 3.0 和 iOS 2.0，可连接电视、安装官方 HaloTV 或查看守护状态。iPhone 版需要自签安装。电视上的「手机扫码设置」可以在助手的「管理 HaloTV」或手机浏览器中打开，用于修改设置、上传素材和管理题库。
 
 ## 如何显示灵动岛里的音乐？
 Standard 和 Guard 进入「HaloTV 设置 → 桌面灵动岛」，打开开关并授予通知使用权，选择音乐来源 App。播放歌曲后按 Home 返回桌面。播放器需要支持后台播放及安卓系统媒体会话。请在音乐软件内开启后台播放，再用遥控器选中灵动岛并确认。相关反馈见 [#110](https://github.com/Null9797/halo-tv/issues/110) 与 [#122](https://github.com/Null9797/halo-tv/issues/122)。
