@@ -166,7 +166,7 @@ document.querySelectorAll('.disk button').forEach((button,i) => {
   const link = button.previousElementSibling;
   const provider = link.querySelector('.mark').nextSibling.textContent.trim();
   function useShareText() {
-    return i === 0 && !['#assistant-android', '#assistant-ios'].includes(location.hash);
+    return i === 0 && !document.getElementById(location.hash.slice(1))?.classList.contains('cloud-target');
   }
   if (i === 0) {
     function updateCopyLabel() {

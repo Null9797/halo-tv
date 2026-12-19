@@ -220,26 +220,26 @@ h3{font-size:26px}
  .hero{padding:20px 0 12px}.cinema{margin-top:40px}.version{font-size:12px}.actions{margin-top:14px}h1{margin:10px 0}.hero-copy>p{font-size:14px;line-height:1.5}
 }
 
-/* Only direct links from the two assistant cards expand the shared mirror list. */
-.assistant-cloud,.close-cloud{display:none}
-.assistant-cloud:target{display:block;flex:0 0 30%;padding:0 28px 0 0;scroll-margin-top:32px;outline:none}
-.assistant-cloud h2{font-size:clamp(19px,1.7vw,24px);letter-spacing:0}
-.assistant-cloud p{color:var(--muted);font-size:14px;margin-top:8px}
-.assistant-cloud:target ~ .release-link{display:none}
-.assistant-cloud:target ~ .close-cloud{display:grid;place-items:center;border-radius:50%;width:36px;height:36px;position:absolute;top:14px;right:14px;color:#c2d2ee;background:#ffffff0d}
-.assistant-cloud:target ~ .close-cloud:hover{color:white;background:#ffffff1c}
-.assistant-cloud:target ~ .mirrors{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0;padding-right:44px}
-.assistant-cloud:target ~ .mirrors .disk{background:#080e1b99;border:1px solid #263550;border-radius:14px;height:auto;padding:12px;align-items:flex-start;gap:6px}
-.assistant-cloud:target ~ .mirrors .disk a{display:grid;grid-template-columns:auto 1fr;gap:6px 9px;min-width:0;flex:1;padding:0;font-size:16px}
-.assistant-cloud:target ~ .mirrors .disk a::after{content:attr(href);grid-column:1/-1;white-space:normal;overflow-wrap:anywhere;line-height:1.45;font-size:13px;font-weight:400;color:#afc8ed}
-.assistant-cloud:target ~ .mirrors button{width:40px;height:40px;background:#8dc5ff10;color:#aad6ff}
-.assistant-cloud:target ~ .mirrors button:hover{background:#8dc5ff30}
+/* Download cards expand the same mirror list for each edition. */
+.cloud-target,.close-cloud{display:none}
+.cloud-target:target{display:block;flex:0 0 30%;padding:0 28px 0 0;scroll-margin-top:32px;outline:none}
+.cloud-target h2{font-size:clamp(19px,1.7vw,24px);letter-spacing:0}
+.cloud-target p{color:var(--muted);font-size:14px;margin-top:8px}
+.cloud-target:target ~ .release-link{display:none}
+.cloud-target:target ~ .close-cloud{display:grid;place-items:center;border-radius:50%;width:36px;height:36px;position:absolute;top:14px;right:14px;color:#c2d2ee;background:#ffffff0d}
+.cloud-target:target ~ .close-cloud:hover{color:white;background:#ffffff1c}
+.cloud-target:target ~ .mirrors{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0;padding-right:44px}
+.cloud-target:target ~ .mirrors .disk{background:#080e1b99;border:1px solid #263550;border-radius:14px;height:auto;padding:12px;align-items:flex-start;gap:6px}
+.cloud-target:target ~ .mirrors .disk a{display:grid;grid-template-columns:auto 1fr;gap:6px 9px;min-width:0;flex:1;padding:0;font-size:16px}
+.cloud-target:target ~ .mirrors .disk a::after{content:attr(href);grid-column:1/-1;white-space:normal;overflow-wrap:anywhere;line-height:1.45;font-size:13px;font-weight:400;color:#afc8ed}
+.cloud-target:target ~ .mirrors button{width:40px;height:40px;background:#8dc5ff10;color:#aad6ff}
+.cloud-target:target ~ .mirrors button:hover{background:#8dc5ff30}
 @media(max-width:920px){
- .assistant-cloud:target{padding:4px 36px 16px 2px}
- .assistant-cloud:target ~ .mirrors{padding:0}
+ .cloud-target:target{padding:4px 36px 16px 2px}
+ .cloud-target:target ~ .mirrors{padding:0}
 }
 @media(max-width:660px){
- .assistant-cloud:target ~ .mirrors{grid-template-columns:minmax(0,1fr);gap:8px}
- .assistant-cloud:target ~ .mirrors .disk{padding:10px 12px}
- .assistant-cloud:target ~ .close-cloud{top:8px;right:9px}
+ .cloud-target:target ~ .mirrors{grid-template-columns:minmax(0,1fr);gap:8px}
+ .cloud-target:target ~ .mirrors .disk{padding:10px 12px}
+ .cloud-target:target ~ .close-cloud{top:8px;right:9px}
 }

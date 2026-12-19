@@ -16,5 +16,5 @@
 
 写出实际测试的命令，或设备型号、Android 版本、遥控器操作步骤和结果。界面改动可附截图。
 
-- [ ] 已阅读 [贡献说明](CONTRIBUTING.md)
+- [ ] 已阅读 [贡献说明](https://github.com/Null9797/halo-tv/blob/main/.github/CONTRIBUTING.md)
 - [ ] 已核对上传文件中的版权声明和来源说明

@@ -26,17 +26,17 @@ HaloTV is based on [Aerial](https://github.com/pengchujin/aerial-tv) and publish
 2. Sign in, choose Standard, Guard, or Lite, and save it to your drive.
 3. Download the APK and follow the [installation guide](../INSTALL.md) to install it on your TV.
 
-Keep the share link to check for newer uploads. Check the APK version before saving it. The direct links below provide 5.0 even if the share has yet to be updated.
+Keep the share link to check for newer uploads. Check the APK version before saving it. If the file you need is missing, use the GitHub link for your edition.
 
-### Direct downloads from the website and GitHub
+### Cloud storage and GitHub downloads
 
 If this is your first installation, choose the edition that fits your TV. If you already use independent HaloTV, install the same edition over it to keep your settings.
 
-| Edition | Use case | Website | GitHub |
+| Edition | Use case | Cloud storage | GitHub |
 | --- | --- | --- | --- |
-| **Standard** | Android 5.0+; try this first | [APK](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.0-%E6%A0%87%E5%87%86%E7%89%88.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-standard.apk) |
-| **Guard** | Android 5.0+; try it on firmware that restricts third-party launchers | [APK](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.0-%E5%AE%88%E6%8A%A4%E7%89%88.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-guard.apk) |
-| **Lite** | Android 4.0+; designed for older or lower-powered TVs | [APK](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.0-%E8%BD%BB%E9%87%8F%E7%89%88.apk) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-lite.apk) |
+| **Standard** | Android 5.0+; try this first | [Choose a drive](https://halo-tv.pages.dev/#tv-standard) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-standard.apk) |
+| **Guard** | Android 5.0+; try it on firmware that restricts third-party launchers | [Choose a drive](https://halo-tv.pages.dev/#tv-guard) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-guard.apk) |
+| **Lite** | Android 4.0+; designed for older or lower-powered TVs | [Choose a drive](https://halo-tv.pages.dev/#tv-lite) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-lite.apk) |
 
 [Installation guide (Chinese)](../INSTALL.md) · [5.0 release](https://github.com/Null9797/halo-tv/releases/tag/v5.0-halo) · [SHA-256 checksums](releases/SHA256SUMS-5.0.txt)
 
@@ -50,8 +50,8 @@ Connect your phone and TV to the same home network to install an official HaloTV
 
 | Platform | Requirements | Download | GitHub |
 | --- | --- | --- | --- |
-| **Android 3.0** | Android 8.0 or later | [APK](https://halo-tv.pages.dev/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8B%E5%AE%89%E5%8D%93%E7%89%88-3.0.apk) · [Source ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip) | [Release](https://github.com/Null9797/halo-tv/releases/tag/assistant-v3.0) |
-| **iOS 2.0** | iOS 16.0 or later. Self-sign the IPA before sideloading. | [IPA](https://halo-tv.pages.dev/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8BiOS%E7%89%88-2.0%EF%BC%88%E9%9C%80%E8%87%AA%E7%AD%BE%E5%AE%89%E8%A3%85%EF%BC%89.ipa) · [Source ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip) | [Release](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v2.0) |
+| **Android 3.0** | Android 8.0 or later | [Choose a drive](https://halo-tv.pages.dev/#assistant-android) · [Source ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip) | [Release](https://github.com/Null9797/halo-tv/releases/tag/assistant-v3.0) |
+| **iOS 2.0** | iOS 16.0 or later. Self-sign the IPA before sideloading. | [Choose a drive](https://halo-tv.pages.dev/#assistant-ios) · [Source ZIP](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip) | [Release](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v2.0) |
 
 [Setup guide (Chinese)](https://halo-tv.pages.dev/assistant/) · [SHA-256 checksums](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 
@@ -102,6 +102,6 @@ Search [existing GitHub Issues](https://github.com/Null9797/halo-tv/issues) firs
 - The Bing wallpaper archive is provided by [YanGN](https://github.com/ygnstudio/bing_wallpaper_archive). The online video catalogue references [Aerial Views](https://github.com/theothernt/AerialViews), and the videos are from Apple. Media rights belong to their respective owners.
 - HaloTV is neither affiliated with nor endorsed by the original Aerial author, Apple, or TV manufacturers.
 
-[Full app source ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-source.zip) · [Contributing](../CONTRIBUTING.md) · [Past releases](https://github.com/Null9797/halo-tv/releases)
+[Full app source ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-source.zip) · [Contributing](../.github/CONTRIBUTING.md) · [Past releases](https://github.com/Null9797/halo-tv/releases)
 
 Existing MIT rights and third-party terms are preserved. The [HaloTV terms](../LICENSE-HaloTV.md) cover only the [listed new material](../LICENSE-SCOPE.md). Official TV packages may be shared unchanged for free.

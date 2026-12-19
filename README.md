@@ -48,20 +48,20 @@
 
 ## 下载与安装
 
-首次安装优先试标准版。已安装独立版，请选相同类型覆盖升级。[复制网盘链接](https://halo-tv.pages.dev/#quark-download)
+首次安装优先试标准版。已安装独立版，请选相同类型覆盖升级。[查看网盘链接](https://halo-tv.pages.dev/#tv-download)
 
 <p align="center">
-  <a href="https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.0-%E6%A0%87%E5%87%86%E7%89%88.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-standard-sm.svg"><img width="76%" src="docs/scenes/get-standard.svg" alt="标准版 · Android 5.0+ · 适合大多数电视，首次安装优先选 · 官网下载 APK"></picture></a>
+  <a href="https://halo-tv.pages.dev/#tv-standard"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-standard-sm.svg"><img width="76%" src="docs/scenes/get-standard.svg" alt="标准版 · Android 5.0+ · 适合大多数电视，首次安装优先选 · 网盘下载 APK"></picture></a>
   <a href="https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-standard.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-github-sm.svg"><img width="20%" src="docs/scenes/get-github.svg" alt="从 GitHub 下载 HaloTV 5.0 标准版 APK"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.0-%E5%AE%88%E6%8A%A4%E7%89%88.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-guard-sm.svg"><img width="76%" src="docs/scenes/get-guard.svg" alt="守护版 · Android 5.0+ · 电视限制第三方桌面时可尝试 · 官网下载 APK"></picture></a>
+  <a href="https://halo-tv.pages.dev/#tv-guard"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-guard-sm.svg"><img width="76%" src="docs/scenes/get-guard.svg" alt="守护版 · Android 5.0+ · 电视限制第三方桌面时可尝试 · 网盘下载 APK"></picture></a>
   <a href="https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-guard.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-github-sm.svg"><img width="20%" src="docs/scenes/get-github.svg" alt="从 GitHub 下载 HaloTV 5.0 守护版 APK"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.0-%E8%BD%BB%E9%87%8F%E7%89%88.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-lite-sm.svg"><img width="76%" src="docs/scenes/get-lite.svg" alt="轻量版 · Android 4.0+ · 适合老电视或配置较低的设备 · 官网下载 APK"></picture></a>
+  <a href="https://halo-tv.pages.dev/#tv-lite"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-lite-sm.svg"><img width="76%" src="docs/scenes/get-lite.svg" alt="轻量版 · Android 4.0+ · 适合老电视或配置较低的设备 · 网盘下载 APK"></picture></a>
   <a href="https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-lite.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-github-sm.svg"><img width="20%" src="docs/scenes/get-github.svg" alt="从 GitHub 下载 HaloTV 5.0 轻量版 APK"></picture></a>
 </p>
 
@@ -109,7 +109,7 @@ Android 3.0 和 iOS 2.0 改进了设备发现、配对后的端口识别与重�
 
 ## 源码与许可
 
-[电视源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-source.zip) · [Android 助手源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip) · [iOS 助手源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip) · [历史版本与源码](https://github.com/Null9797/halo-tv/releases) · [贡献说明](CONTRIBUTING.md)
+[电视源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.0-halo/HaloTV-5.0-source.zip) · [Android 助手源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip) · [iOS 助手源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip) · [历史版本与源码](https://github.com/Null9797/halo-tv/releases) · [贡献说明](.github/CONTRIBUTING.md)
 
 HaloTV 基于 [Aerial](https://github.com/pengchujin/aerial-tv) 二次开发，由 Null_ 整理发布。保留原版权和 [MIT 许可](LICENSE-MIT.txt)。[开源致谢](docs/NOTICE.md)
 

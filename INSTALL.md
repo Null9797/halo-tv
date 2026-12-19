@@ -1,10 +1,10 @@
 # HaloTV 5.0 安装、升级与守护配置
 
-[官网](https://halo-tv.pages.dev/) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v5.0-halo) · [网盘下载](README.md#夸克网盘下载)
+[官网](https://halo-tv.pages.dev/) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v5.0-halo) · [网盘下载](https://halo-tv.pages.dev/#tv-download)
 
 Standard / Guard：Android 5.0+，内部号 **421**；Lite：Android 4.0+，内部号 **259**。三个包均显示 **5.0**，使用 HaloTV 独立包名和专属签名。Lite 在 Android 5.0 及以上可从「控制中心 → 桌面守护设置」主动授权轻量守护。
 
-- 新用户：Android 5.0+ 优先 Standard；固件明确拒绝第三方 HOME 桌面时尝试 Guard；Android 4.0–4.4 使用 Lite。
+- 首次安装时，Android 5.0 及以上优先选[标准版](https://halo-tv.pages.dev/#tv-standard)。如果电视限制第三方桌面，可尝试[守护版](https://halo-tv.pages.dev/#tv-guard)。Android 4.0–4.4 或配置较低的设备可选[轻量版](https://halo-tv.pages.dev/#tv-lite)。
 - 已安装独立版：可安装 5.0（Standard / Guard 421，Lite 259）同类型包覆盖升级。首次升级到 5.0 会切换当前壁纸。标准版和守护版启用动态神奇 App 效果并联动天气，Lite 启用静态效果。之后可在「控制中心 → 壁纸与屏保」重新选择。
 
 不要同时启用两套桌面守护。旧 `app.orchard.tv` 可能是 Aerial 或旧 HaloTV，不能只凭包名自动卸载它。新包名不等于旧应用的原地覆盖。
