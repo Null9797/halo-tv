@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="258.4" height="94" viewBox="0 0 258.4 94" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
-  <title>轻量版 · Android 4.0+ · 适合老电视或配置较低的设备 · 官网下载 APK</title>
+  <title>轻量版 · Android 4.0+ · 适合老电视或配置较低的设备 · 网盘下载 APK</title>
   <defs>
     <radialGradient id="glow" cx="100%" cy="0%" r="100%">
       <stop stop-color="#68ddcb" stop-opacity=".15"/>
@@ -13,5 +13,5 @@
   <text x="245.39999999999998" y="27" font-size="12" fill="#68ddcb" font-weight="500" text-anchor="end">Android 4.0+</text>
   <text x="13" y="51" font-size="12" fill="#c1cee2" font-weight="450" text-anchor="start">适合老电视或配置较低的设备</text>
   <svg x="12" y="63" width="17" height="17" viewBox="0 0 24 24" color="#68ddcb" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11m-4-4 4 4 4-4m-10.5 5v3a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-3"/></svg>
-  <text x="34" y="77" font-size="13" fill="#68ddcb" font-weight="600" text-anchor="start">官网下载 APK</text>
+  <text x="34" y="77" font-size="13" fill="#68ddcb" font-weight="600" text-anchor="start">网盘下载 APK</text>
 </svg>

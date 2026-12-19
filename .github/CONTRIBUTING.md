@@ -13,4 +13,4 @@
 
 Android 电视的触控和遥控器焦点路径不同。改动界面时，请用方向键、确定和返回走一遍相关页面。涉及共享逻辑时，说明 Standard、Guard 和 Lite 分别验证了哪些路径。
 
-请查看[许可范围](LICENSE-SCOPE.md)，保留 [MIT 许可](LICENSE-MIT.txt) 中的版权行和 [Aerial 来源说明](docs/NOTICE.md)。提交前请检查改动里没有签名密钥、本机配置、真实二维码或个人日志。
+请查看[许可范围](../LICENSE-SCOPE.md)，保留 [MIT 许可](../LICENSE-MIT.txt) 中的版权行和 [Aerial 来源说明](../docs/NOTICE.md)。提交前请检查改动里没有签名密钥、本机配置、真实二维码或个人日志。
