@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68.0" height="94" viewBox="0 0 68.0 94" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+  <title>GitHub 发行页</title>
+  <defs>
+    <radialGradient id="glow" cx="100%" cy="0%" r="100%">
+      <stop stop-color="#86a6e0" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#86a6e0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="67.0" height="93" rx="12" fill="#0d1320" fill-opacity="1" stroke="none" stroke-opacity="1"/>
+  <rect x="0.5" y="0.5" width="67.0" height="93" rx="12" fill="url(#glow)" fill-opacity="1" stroke="#303e53" stroke-opacity="1"/>
+  <svg x="23" y="17" width="22" height="22" viewBox="0 0 24 24" color="#e5ecff" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 0A12 12 0 0 0 8.2 23.38c.6.1.82-.26.82-.58v-2.22c-3.34.72-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.82 1.31 3.5 1 .1-.78.41-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.96 0-1.31.47-2.39 1.24-3.23-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0C17.3 4.62 18.3 4.94 18.3 4.94c.66 1.66.25 2.88.12 3.18.78.84 1.24 1.92 1.24 3.23 0 4.63-2.81 5.65-5.48 5.95.43.37.82 1.1.82 2.23v3.27c0 .32.21.69.82.58A12 12 0 0 0 12 0Z"/></svg>
+  <text x="34" y="59" font-size="12" fill="#ebf3ff" font-weight="550" text-anchor="middle">GitHub</text>
+  <text x="34" y="76" font-size="12" fill="#ebf3ff" font-weight="550" text-anchor="middle">发行页</text>
+</svg>

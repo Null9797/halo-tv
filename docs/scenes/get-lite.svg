@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="100" viewBox="0 0 608 100" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+  <title>轻量版 · Android 4.0+ · 适合老电视或配置较低的设备 · 官网下载 APK</title>
+  <defs>
+    <radialGradient id="glow" cx="100%" cy="0%" r="100%">
+      <stop stop-color="#68ddcb" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#68ddcb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="607" height="99" rx="17" fill="#0d1320" fill-opacity="1" stroke="none" stroke-opacity="1"/>
+  <rect x="0.5" y="0.5" width="607" height="99" rx="17" fill="url(#glow)" fill-opacity="1" stroke="#303e53" stroke-opacity="1"/>
+  <rect x="20" y="24" width="52" height="52" rx="15" fill="#68ddcb" fill-opacity="0.09" stroke="#68ddcb" stroke-opacity="0.18"/>
+  <svg x="32" y="36" width="28" height="28" viewBox="0 0 24 24" color="#68ddcb" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 15 9M7 17A6 6 0 0 1 5 9q4-5 16-6-1 17-12 15m1-4h4"/></svg>
+  <text x="90" y="46" font-size="21" fill="#f5f9ff" font-weight="600" text-anchor="start">轻量版</text>
+  <rect x="166" y="24" width="119" height="27" rx="13.5" fill="#68ddcb" fill-opacity="0.09" stroke="none" stroke-opacity="1"/>
+  <text x="225.5" y="43" font-size="14" fill="#68ddcb" font-weight="550" text-anchor="middle">Android 4.0+</text>
+  <text x="90" y="73" font-size="15" fill="#bac9e3" font-weight="450" text-anchor="start">适合老电视或配置较低的设备</text>
+  <rect x="435" y="29" width="153" height="42" rx="21" fill="#68ddcb" fill-opacity="0.14" stroke="#68ddcb" stroke-opacity="0.38"/>
+  <svg x="453.5" y="40" width="20" height="20" viewBox="0 0 24 24" color="#68ddcb" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11m-4-4 4 4 4-4m-10.5 5v3a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-3"/></svg>
+  <text x="524.5" y="56" font-size="15" fill="#68ddcb" font-weight="600" text-anchor="middle">官网下载 APK</text>
+</svg>

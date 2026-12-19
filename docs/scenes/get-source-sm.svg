@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68.0" height="94" viewBox="0 0 68.0 94" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+  <title>源码 ZIP</title>
+  <defs>
+    <radialGradient id="glow" cx="100%" cy="0%" r="100%">
+      <stop stop-color="#86a6e0" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#86a6e0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="67.0" height="93" rx="12" fill="#0d1320" fill-opacity="1" stroke="none" stroke-opacity="1"/>
+  <rect x="0.5" y="0.5" width="67.0" height="93" rx="12" fill="url(#glow)" fill-opacity="1" stroke="#303e53" stroke-opacity="1"/>
+  <svg x="23" y="17" width="22" height="22" viewBox="0 0 24 24" color="#90d4ff" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>
+  <text x="34" y="59" font-size="12" fill="#ebf3ff" font-weight="550" text-anchor="middle">源码</text>
+  <text x="34" y="76" font-size="12" fill="#ebf3ff" font-weight="550" text-anchor="middle">ZIP</text>
+</svg>
