@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="100" viewBox="0 0 448 100" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+  <title>iOS 版 2.0 · iOS 16.0+，需自签 · 网盘下载 IPA</title>
+  <defs>
+    <radialGradient id="glow" cx="100%" cy="0%" r="100%">
+      <stop stop-color="#95bfff" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#95bfff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="447" height="99" rx="17" fill="#0d1320" fill-opacity="1" stroke="none" stroke-opacity="1"/>
+  <rect x="0.5" y="0.5" width="447" height="99" rx="17" fill="url(#glow)" fill-opacity="1" stroke="#303e53" stroke-opacity="1"/>
+  <rect x="20" y="24" width="52" height="52" rx="15" fill="#95bfff" fill-opacity="0.09" stroke="#95bfff" stroke-opacity="0.18"/>
+  <svg x="32" y="36" width="28" height="28" viewBox="0 0 24 24" color="#95bfff" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="1.5" width="14" height="21" rx="3.5"/><path d="M10.5 5h3M10 19.5h4"/></svg>
+  <text x="90" y="46" font-size="21" fill="#f5f9ff" font-weight="600" text-anchor="start">iOS 版 2.0</text>
+  <text x="90" y="73" font-size="15" fill="#bac9e3" font-weight="450" text-anchor="start">iOS 16.0+，需自签</text>
+  <rect x="285" y="29" width="143" height="42" rx="21" fill="#95bfff" fill-opacity="0.14" stroke="#95bfff" stroke-opacity="0.38"/>
+  <svg x="298.5" y="40" width="20" height="20" viewBox="0 0 24 24" color="#95bfff" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11m-4-4 4 4 4-4m-10.5 5v3a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-3"/></svg>
+  <text x="369.5" y="56" font-size="15" fill="#95bfff" font-weight="600" text-anchor="middle">网盘下载 IPA</text>
+</svg>

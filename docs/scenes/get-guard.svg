@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="100" viewBox="0 0 608 100" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+  <title>守护版 · Android 5.0+ · 电视限制第三方桌面时可尝试 · 官网下载 APK</title>
+  <defs>
+    <radialGradient id="glow" cx="100%" cy="0%" r="100%">
+      <stop stop-color="#b9a6ff" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#b9a6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="607" height="99" rx="17" fill="#0d1320" fill-opacity="1" stroke="none" stroke-opacity="1"/>
+  <rect x="0.5" y="0.5" width="607" height="99" rx="17" fill="url(#glow)" fill-opacity="1" stroke="#303e53" stroke-opacity="1"/>
+  <rect x="20" y="24" width="52" height="52" rx="15" fill="#b9a6ff" fill-opacity="0.09" stroke="#b9a6ff" stroke-opacity="0.18"/>
+  <svg x="32" y="36" width="28" height="28" viewBox="0 0 24 24" color="#b9a6ff" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2q4 3 9 3 0 13-9 17Q3 18 3 5q5 0 9-3ZM8 12l3 3 5-6"/></svg>
+  <text x="90" y="46" font-size="21" fill="#f5f9ff" font-weight="600" text-anchor="start">守护版</text>
+  <rect x="166" y="24" width="119" height="27" rx="13.5" fill="#b9a6ff" fill-opacity="0.09" stroke="none" stroke-opacity="1"/>
+  <text x="225.5" y="43" font-size="14" fill="#b9a6ff" font-weight="550" text-anchor="middle">Android 5.0+</text>
+  <text x="90" y="73" font-size="15" fill="#bac9e3" font-weight="450" text-anchor="start">电视限制第三方桌面时可尝试</text>
+  <rect x="435" y="29" width="153" height="42" rx="21" fill="#b9a6ff" fill-opacity="0.14" stroke="#b9a6ff" stroke-opacity="0.38"/>
+  <svg x="453.5" y="40" width="20" height="20" viewBox="0 0 24 24" color="#b9a6ff" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11m-4-4 4 4 4-4m-10.5 5v3a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-3"/></svg>
+  <text x="524.5" y="56" font-size="15" fill="#b9a6ff" font-weight="600" text-anchor="middle">官网下载 APK</text>
+</svg>

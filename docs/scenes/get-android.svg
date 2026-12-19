@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="100" viewBox="0 0 448 100" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
+  <title>Android 版 3.0 · Android 8.0+ · 网盘下载 APK</title>
+  <defs>
+    <radialGradient id="glow" cx="100%" cy="0%" r="100%">
+      <stop stop-color="#68ddcb" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#68ddcb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="447" height="99" rx="17" fill="#0d1320" fill-opacity="1" stroke="none" stroke-opacity="1"/>
+  <rect x="0.5" y="0.5" width="447" height="99" rx="17" fill="url(#glow)" fill-opacity="1" stroke="#303e53" stroke-opacity="1"/>
+  <rect x="20" y="24" width="52" height="52" rx="15" fill="#68ddcb" fill-opacity="0.09" stroke="#68ddcb" stroke-opacity="0.18"/>
+  <svg x="32" y="36" width="28" height="28" viewBox="0 0 24 24" color="#68ddcb" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17a10 10 0 0 1 20 0ZM5 4l3 4m11-4-3 4"/><path stroke-width="2.4" d="M8 13h.01M16 13h.01"/></svg>
+  <text x="90" y="46" font-size="21" fill="#f5f9ff" font-weight="600" text-anchor="start">Android 版 3.0</text>
+  <text x="90" y="73" font-size="15" fill="#bac9e3" font-weight="450" text-anchor="start">Android 8.0+</text>
+  <rect x="285" y="29" width="143" height="42" rx="21" fill="#68ddcb" fill-opacity="0.14" stroke="#68ddcb" stroke-opacity="0.38"/>
+  <svg x="298.5" y="40" width="20" height="20" viewBox="0 0 24 24" color="#68ddcb" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11m-4-4 4 4 4-4m-10.5 5v3a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-3"/></svg>
+  <text x="369.5" y="56" font-size="15" fill="#68ddcb" font-weight="600" text-anchor="middle">网盘下载 APK</text>
+</svg>
