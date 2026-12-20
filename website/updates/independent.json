@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "version": "5.1",
+  "version": "5.2",
   "distribution": "independent",
-  "notes": "# HaloTV 电视桌面 5.1 正式版\n\n## 新增功能\n\n- 内置壁纸新增「山海一日」和「黑胶唱片」。山海随时间变换，黑胶随选中应用切换配色。标准版和守护版在音乐灵动岛读到专辑图后，还会把它放上唱片和封套。\n- 「壁纸与屏保」新增独立的内置壁纸入口。一个天气开关就能让所有内置场景联动当地天气。\n- 神奇 App 效果会跟随桌面图标形状，在长方形、圆角正方形和圆形之间切换。\n\n## 体验优化\n\n- 黑胶唱片复用背景光影，从底栏进入第二排时减少重复绘制。内置场景避开时钟和右上角状态信息。\n- 调整高对比度、边框玻璃和通透玻璃三种焦点样式，改善文件夹和神奇 App 浮动图标的边缘显示。应用名称默认使用神奇气泡。\n- 标准版和守护版的视频壁纸默认关闭。开启前有 15 秒提示，在线视频、本地视频壁纸及视频屏保最高支持 1080p。上传超出规格的视频时会提示重新选择。\n- 改进音乐灵动岛对 QQ 音乐等播放器的识别与控制。实际可用的操作取决于播放器提供的媒体控制能力。\n\n## 问题修复\n\n- 修复文件夹内选中应用时，边框玻璃焦点不明显或缺失的问题（#195）。\n- 修正部分 Android 14 TCL 电视的 HDMI 端口匹配，减少选择信号源后仍回到上次端口的情况（#194）。\n- 针对反馈机型 8R701_A5DP 的 Android 13 固件，优化符合条件的本地 SDR 视频壁纸返回桌面时的短暂黑屏。其他机型和视频格式仍需分别验证（#200）。\n- 修复部分电视上儿童答题选中标记缺失、长歌名导致灵动岛展开错位，以及部分遥控器菜单键无法唤出应用菜单的问题。\n- 修复部分 iPhone 在手机设置页推送 APK 时无法选择安装包的问题，并改善异常文件夹数据的恢复。\n\n## 安装与升级\n\n- 标准版和守护版内部版本号 438，适用于 Android 5.0 及以上。轻量版内部版本号 274，适用于 Android 4.0 及以上。轻量版保留静态神奇 App，不提供视频桌面和音乐灵动岛。\n- 已安装独立版请按原版别覆盖升级，保留应用数据。首次从 4.x 跨版本升级时可能切换到神奇 App。旧版视频桌面用户请在「壁纸与屏保」确认是否需要重新开启。\n- 个人及家庭免费使用，允许按许可免费分享未修改的官方原包。新增许可仅覆盖清单列明的独立原创部分，历史 MIT 授权及第三方许可继续有效。",
+  "notes": "# HaloTV 电视桌面 5.2 正式版\n\n## 新增功能\n\n- 新增「4K 视频」开关。标准版和守护版在「壁纸与屏保 → 动态壁纸」或视频屏保设置中均可开启，两处开关同步。轻量版仅支持本地视频屏保。\n- 视频默认最高 1080p。在电视上阅读提示满 15 秒并确认后，可上传和播放最高 3840 × 2160 的视频，也支持竖屏。动态壁纸仍需单独开启。\n- 「神奇 App 效果」新增「跟随应用图标形状」，默认开启。关闭后，壁纸中的图标固定为圆角正方形，桌面应用图标保持不变。\n\n## 优化与修复\n\n- 手机上传页面同步电视的分辨率上限。关闭 4K 后保留已上传的文件，跳过超限视频。当前单独使用的超限视频壁纸会切回神奇 App 效果。\n- 在线 4K 视频播放报错时尝试回退到 1080p。实际清晰度和流畅度取决于片源、网络和电视解码能力，开启 4K 不会改变桌面画布分辨率。\n- 修复「山海一日」灯塔旁小屋悬空的问题。\n\n## 升级提示\n\n- 标准版、守护版构建号 439，轻量版 275。请按原版别覆盖安装，无需卸载或清除数据。同构建号测试版可手动覆盖安装正式包。\n- 如出现卡顿、花屏或黑屏，请关闭「4K 视频」，改用 1080p 视频或静态壁纸。",
   "packages": {
     "standard": {
-      "versionCode": 438,
+      "versionCode": 439,
       "minSdk": 21,
-      "sha256": "cfe0a3db988b3fc8256ebaa2574c687a542a0cfac9d77c7fb5e28e3d47176510",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.1-halo/HaloTV-5.1-standard.apk"
+      "sha256": "1ddcf5eee689154291cd291a099892e91e256751df006bb3d776e7ea7da08341",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-standard.apk"
     },
     "guard": {
-      "versionCode": 438,
+      "versionCode": 439,
       "minSdk": 21,
-      "sha256": "78a0a0664779d2126d054b092bbe391c60a0be52f777fd13f0383047a483b1e4",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.1-halo/HaloTV-5.1-guard.apk"
+      "sha256": "79cce10026c77fd4b6fb789ef1ae9e3fe18eb05f43685e95bcf62505a0877a99",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-guard.apk"
     },
     "lite": {
-      "versionCode": 274,
+      "versionCode": 275,
       "minSdk": 14,
-      "sha256": "7f299607b11f5c3bd57214117caa59a659b8a18b9ed4662d971a114813c7194c",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.1-halo/HaloTV-5.1-lite.apk"
+      "sha256": "8bb35a43827736adda1faa0fec131b5dbbc983e64bd2c382b6c03c096ac3b394",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-lite.apk"
     }
   }
 }
