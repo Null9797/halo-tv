@@ -1,9 +1,30 @@
-# HaloTV 5.0 正式版许可范围
+# HaloTV 5.1 正式版许可范围
 
-标准版、守护版 421 和 Lite 259。以下按文件区分，未列入新增范围的内容不自动变更许可。
+适用于标准版、守护版 438 和 Lite 274。具体条款见 LICENSE-HaloTV.md 第 1.0 版。只对维护者有权许可的独立原创内容适用，文件路径均相对于本源码包根目录。
 
-- 新增的个人使用与非商业许可（LICENSE-HaloTV.md 第 1.0 版）仅覆盖本次新编写、维护者有权许可的 app/src/main/java/app/orchard/tv/ui/home/GridNeighbours.kt、app/src/test/java/app/orchard/tv/ui/home/GridNeighboursTest.kt 及本清单的原创说明。对应编译实现随标准版和守护版提供，测试文件仅随源码提供。Lite 不含这段 Compose 实现。三版均附品牌使用说明和许可全文。
-- 本次之前的 MIT 代码及原有授权不变。其余对既有 MIT 文件的补丁仍按原许可提供。MIT 全文及版权行见源码 LICENSE 或包内 assets/licenses/Aerial-MIT.txt。第三方代码、字体、图标和媒体仍依各自条款，见 NOTICE.md 和各版 assets/licenses。独立行使既有权利无需另行授权。
-- 三版的 HaloTV 名称、启动图标、横幅、网页 Logo 与原创视觉素材仅在维护者依法拥有的权利范围内按第六条保护，不授予冒充官方或暗示背书的权利。既有授权、第三方素材及用户内容除外。
-- 本次公开发行的 5.0 电视桌面原包允许按第三条免费分享。未经授权不得分发含受限内容的修改版，不得将受限内容用于商业销售、广告、会员付费、商业预装或批量刷机销售。获准对外分发此类修改版时还须按第四条同步公开对应源码。不得冒充官方。
-- 官网、仓库及下载归档中的既有 MIT 授权与上游 Aerial 权利不受影响。手机助手和其他独立项目不因与电视桌面同时发布而自动适用本许可。未核实归属的旧素材不纳入新增独占范围。
+## 延续 5.0 的范围
+
+- app/src/main/java/app/orchard/tv/ui/home/GridNeighbours.kt
+- app/src/test/java/app/orchard/tv/ui/home/GridNeighboursTest.kt
+- 本范围清单的原创说明。
+
+## 5.1 新增范围
+
+本次新增的原生场景选择、山海一日画面、黑胶唱片、神奇 App 光影、天气绘制与相应测试中的独立原创部分包括以下文件。
+
+- app/src/main/java/app/orchard/tv/system/Landscapes.kt
+- app/src/main/java/app/orchard/tv/system/LandscapeCanvas.kt
+- app/src/main/java/app/orchard/tv/system/VinylScene.kt
+- app/src/main/java/app/orchard/tv/system/MagicFlow.kt
+- app/src/main/java/app/orchard/tv/ui/home/MagicWeatherLayer.kt
+- app/src/test/java/app/orchard/tv/system/LandscapesTest.kt
+
+包括以上文件在相应版本内实际使用的编译实现，以及 Lite 构建时由这些文件同步生成的对应实现。Lite 不含 Compose 的 GridNeighbours 实现。测试文件只随源码提供。文件中的上游代码、从已有 MIT 内容抽取或改写的部分、独立第三方贡献及其他权利人的内容一律按其原许可处理。
+
+## 既有授权与用户权利
+
+- 个人及家庭可免费使用。允许个人非商业学习、研究、修改与自用编译。可以按协议第三条免费分享上述未修改的完整官方安装包，请注明版本和官方来源。
+- 未经授权，不得对外提供包含受限内容的修改版，不得将受限内容用于商业销售、广告、会员付费、商业预装或批量刷机销售。经授权对外提供此类修改版时按第四条提供相应源码。
+- 不得冒充 HaloTV 官方。品牌名称、Logo、应用横幅及原创设计素材见协议第六条，仅限维护者依法享有权利的部分。用户媒体、第三方应用图标、专辑封面及在线壁纸素材的权利归各自权利人。
+- 既有 MIT 代码、对其所作的普通补丁及其他未列入本范围的既有许可内容不因本清单改变。MIT 全文与原版权行见源码 LICENSE-MIT.txt 或安装包 assets/licenses/Aerial-MIT.txt。独立行使既有权利无需另行授权。
+- 第三方组件各自适用原条款，见源码 NOTICE.md 与安装包 assets/licenses/。手机助手和其他独立项目不属于本次许可范围。未经核实的旧素材不纳入新增独占范围。
