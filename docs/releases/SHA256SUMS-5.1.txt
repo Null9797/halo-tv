@@ -1,0 +1,7 @@
+78a0a0664779d2126d054b092bbe391c60a0be52f777fd13f0383047a483b1e4  HaloTV-5.1-guard.apk
+1ce0000f78e4fec566a6cc499bad815beca728d5f3f595d1771c5bd613ed53b4  HaloTV-5.1-installers.zip
+7f299607b11f5c3bd57214117caa59a659b8a18b9ed4662d971a114813c7194c  HaloTV-5.1-lite.apk
+cf2baeed548efa68d763f1e1b899682303fd7f6f65f9166d7c1c084b7f1c6b4f  HaloTV-5.1-source.zip
+cfe0a3db988b3fc8256ebaa2574c687a542a0cfac9d77c7fb5e28e3d47176510  HaloTV-5.1-standard.apk
+a2065a21a1632cfce283bb2f7fac4020e5c9295e02ed46fa49c5ffa91c31657d  HaloTV-Mobile-Assistant-3.0.apk
+c3bdd1122cd56aca3fc3f22749362ef8c6d51204208d3e8f4f42572b6cd623e1  HaloTV-Mobile-Assistant-iOS-2.0-unsigned.ipa

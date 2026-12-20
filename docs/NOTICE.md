@@ -1,4 +1,4 @@
-# HaloTV 5.0 来源与声明
+# HaloTV 5.1 来源与声明
 
 HaloTV 基于 pengchujin/aerial-tv（https://github.com/pengchujin/aerial-tv）二次开发，由 Null_ 整理与发布，非原作者或官方发行版。保留原始 [MIT 许可](../LICENSE-MIT.txt) 和版权声明。HaloTV 品牌与改动不代表上游、Apple 或电视厂商背书。
 
@@ -16,4 +16,4 @@ https://github.com/phosphor-icons/core/tree/2b75f3ad12b420c9504ef05df8d2564a28f8
 The full license is included in app/src/main/assets/licenses/Phosphor-MIT.txt and in assets/licenses/Phosphor-MIT.txt in all three APKs. See third_party/phosphor/icons.tsv for original asset paths and hashes.
 
 
-**HaloTV 5.0 正式版**　请先查阅 [适用范围](../LICENSE-SCOPE.md) 与 [个人使用与非商业许可](../LICENSE-HaloTV.md)。历史 MIT 及第三方授权继续适用。
+**HaloTV 5.1 正式版**　请先查阅 [适用范围](../LICENSE-SCOPE.md) 与 [个人使用与非商业许可](../LICENSE-HaloTV.md)。历史 MIT 及第三方授权继续适用。

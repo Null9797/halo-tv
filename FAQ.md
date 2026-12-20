@@ -1,6 +1,6 @@
 # HaloTV 常见问题
 
-[5.0 安装指南](INSTALL.md) · [网盘下载](https://halo-tv.pages.dev/#tv-download) · [5.0 更新说明](docs/releases/RELEASE-5.0.md)
+[5.1 安装指南](INSTALL.md) · [网盘下载](https://halo-tv.pages.dev/#tv-download) · [5.1 更新说明](docs/releases/RELEASE-5.1.md)
 
 ## HaloTV 与 Aerial 是什么关系？
 HaloTV 基于 Aerial 二次开发，由 Null_ 整理发布，非 Aerial 原作者或官方发行版。感谢原作者及贡献者，保留既有版权与 MIT 许可。个人可免费下载使用，详见[许可范围](LICENSE-SCOPE.md)。其他渠道收费不代表作者收费，自愿打赏不影响功能。
@@ -11,8 +11,8 @@ HaloTV 基于 Aerial 二次开发，由 Null_ 整理发布，非 Aerial 原作�
 - [守护版](https://halo-tv.pages.dev/#tv-guard)适合限制第三方桌面的 Android 5.0 及以上电视。标准版和守护版共用包名，二选一。
 - [轻量版](https://halo-tv.pages.dev/#tv-lite)支持 Android 4.0 及以上，适合老电视或配置较低的设备。它有独立包名，支持静态神奇 App 效果，不含动态桌面壁纸、音乐灵动岛和全局悬浮显示。Android 5.0 及以上可尝试开启轻量守护。
 
-## 5.0 正式版如何升级？
-同类型独立版可直接覆盖，首次升级到 5.0 会切换当前壁纸。标准版和守护版启用动态神奇 App 效果并联动天气，Lite 启用静态效果。之后可在「控制中心 → 壁纸与屏保」重新选择。Standard / Guard 内部号为 421，Lite 为 259。可在电视「软件更新」检查，或通过官网下载对应的安装包。已安装同构建号测试版时，请下载同版别手动覆盖。
+## 5.1 正式版如何升级？
+已安装独立版请按原版别覆盖升级。从 4.x 首次升级时可能切换为神奇 App。标准版和守护版的视频壁纸默认关闭，可在「壁纸与屏保」中开启，最高支持 1080p。Standard / Guard 内部号为 438，Lite 为 274。可在电视「软件更新」检查，或通过官网下载对应的安装包。已安装同构建号测试版时，请下载同版别手动覆盖。
 
 ## 手机助手与手机扫码设置怎么选？
 
@@ -36,7 +36,7 @@ Android 不会跨包名转移无障碍、通知使用权、自启动等系统授
 
 ## 在线下载或安装失败怎么办？
 
-先检查网络和剩余空间，再核对安装包版别。可从[四个网盘](https://halo-tv.pages.dev/#tv-download)或 [GitHub 发行页](https://github.com/Null9797/halo-tv/releases/tag/v5.0-halo)下载对应的 5.0 APK，用 U 盘或手机助手安装。网盘文件请核对名称和版本，必要时比对 [SHA-256 校验值](docs/releases/SHA256SUMS-5.0.txt)。
+先检查网络和剩余空间，再核对安装包版别。可从[四个网盘](https://halo-tv.pages.dev/#tv-download)或 [GitHub 发行页](https://github.com/Null9797/halo-tv/releases/tag/v5.1-halo)下载对应的 5.1 APK，用 U 盘或手机助手安装。网盘文件请核对名称和版本，必要时比对 [SHA-256 校验值](docs/releases/SHA256SUMS-5.1.txt)。
 
 已安装独立版时，先尝试同版别覆盖安装。不要为解决网络问题卸载应用或清除数据。若系统拒绝安装，请记录电视型号、系统版本、已安装版别和完整报错。
 
