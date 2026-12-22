@@ -1,6 +1,21 @@
 {
   "schema": 1,
   "enabled": true,
+  "holiday": {
+    "enabled": true,
+    "id": "halotv-christmas-2026",
+    "startsAt": "2026-12-23T16:00:00Z",
+    "endsAt": "2026-12-25T16:00:00Z",
+    "sound": true,
+    "small": {
+      "file": "gift-720.mp4",
+      "sha256": "a6b4931f0bd9185acaa018bd66ff422bdf51a00bd7fa383fe36e86daf4059dc0"
+    },
+    "standard": {
+      "file": "gift-1080.mp4",
+      "sha256": "5f74cc236ee255e91f09108756987d571d6ab930c35666aae80d26b8e819f88e"
+    }
+  },
   "announcements": [
     {
       "id": "halotv-20261115-update-and-setup",
