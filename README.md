@@ -1,7 +1,7 @@
-<a href="https://halo-tv.pages.dev/"><img src="docs/motion/focus.webp" alt="HaloTV 5.2 安卓电视桌面，神奇 App 效果随选中的应用变换" width="100%"></a>
+<a href="https://halo-tv.pages.dev/"><img src="docs/motion/focus.webp" alt="HaloTV 5.3 安卓电视桌面，神奇 App 效果随选中的应用变换" width="100%"></a>
 
 <p align="center">
-  <a href="https://github.com/Null9797/halo-tv/releases/tag/v5.2-halo"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-5.2-0969da?style=flat" alt="电视正式版 5.2"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/tag/v5.3-halo"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-5.3-0969da?style=flat" alt="电视正式版 5.3"></a>
   <a href="https://github.com/Null9797/halo-tv/stargazers"><img src="https://img.shields.io/github/stars/Null9797/halo-tv?style=flat&amp;label=Stars&amp;color=bf8700&amp;cacheSeconds=3600" alt="GitHub Stars"></a>
   <a href="https://github.com/Null9797/halo-tv/releases"><img src="https://img.shields.io/github/downloads/Null9797/halo-tv/total?style=flat&amp;label=GitHub%20%E4%B8%8B%E8%BD%BD&amp;color=238636&amp;cacheSeconds=3600" alt="GitHub 发布附件累计下载量"></a>
   <a href="LICENSE-SCOPE.md"><img src="https://img.shields.io/badge/License-HaloTV%20%2B%20MIT-0969da?style=flat" alt="分项许可"></a>
@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://halo-tv.pages.dev/#download"><img src="docs/motion/official.png" width="129" alt="官网下载"></a>
-  <a href="https://github.com/Null9797/halo-tv/releases/tag/v5.2-halo"><img src="docs/motion/github.png" width="129" alt="GitHub 下载"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/tag/v5.3-halo"><img src="docs/motion/github.png" width="129" alt="GitHub 下载"></a>
   <a href="https://pan.quark.cn/s/96c264d59e08"><img src="docs/motion/quark.png" width="129" alt="夸克网盘下载"></a>
   <a href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"><img src="docs/motion/baidu.png" width="129" alt="百度网盘下载"></a>
   <a href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"><img src="docs/motion/xunlei.png" width="129" alt="迅雷网盘下载"></a>
@@ -42,7 +42,7 @@
   <a href="website/images/5.0/snow.webp"><img src="docs/scenes/snow.webp" width="390" alt="天气联动 · 神奇 App 效果里的飘雪"></a>
 </p>
 
-<p align="center"><a href="https://halo-tv.pages.dev/images/5.0/tour.mp4">天气联动录屏</a>　·　<a href="docs/GALLERY.md">完整画廊</a>　·　<a href="docs/releases/RELEASE-5.2.md">5.2 更新说明</a></p>
+<p align="center"><a href="https://halo-tv.pages.dev/images/5.0/tour.mp4">天气联动录屏</a>　·　<a href="docs/GALLERY.md">完整画廊</a>　·　<a href="docs/releases/RELEASE-5.3.md">5.3 更新说明</a></p>
 
 <a name="下载"></a>
 
@@ -52,22 +52,22 @@
 
 <p align="center">
   <a href="https://halo-tv.pages.dev/#tv-standard"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-standard-sm.svg"><img width="76%" src="docs/scenes/get-standard.svg" alt="标准版 · Android 5.0+ · 适合大多数电视，首次安装优先选 · 网盘下载 APK"></picture></a>
-  <a href="https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-standard.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-github-sm.svg"><img width="20%" src="docs/scenes/get-github.svg" alt="从 GitHub 下载 HaloTV 5.2 标准版 APK"></picture></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-standard.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-github-sm.svg"><img width="20%" src="docs/scenes/get-github.svg" alt="从 GitHub 下载 HaloTV 5.3 标准版 APK"></picture></a>
 </p>
 
 <p align="center">
   <a href="https://halo-tv.pages.dev/#tv-guard"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-guard-sm.svg"><img width="76%" src="docs/scenes/get-guard.svg" alt="守护版 · Android 5.0+ · 电视限制第三方桌面时可尝试 · 网盘下载 APK"></picture></a>
-  <a href="https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-guard.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-github-sm.svg"><img width="20%" src="docs/scenes/get-github.svg" alt="从 GitHub 下载 HaloTV 5.2 守护版 APK"></picture></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-guard.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-github-sm.svg"><img width="20%" src="docs/scenes/get-github.svg" alt="从 GitHub 下载 HaloTV 5.3 守护版 APK"></picture></a>
 </p>
 
 <p align="center">
   <a href="https://halo-tv.pages.dev/#tv-lite"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-lite-sm.svg"><img width="76%" src="docs/scenes/get-lite.svg" alt="轻量版 · Android 4.0+ · 适合老电视或配置较低的设备 · 网盘下载 APK"></picture></a>
-  <a href="https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-lite.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-github-sm.svg"><img width="20%" src="docs/scenes/get-github.svg" alt="从 GitHub 下载 HaloTV 5.2 轻量版 APK"></picture></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-lite.apk"><picture><source media="(max-width: 660px)" srcset="docs/scenes/get-github-sm.svg"><img width="20%" src="docs/scenes/get-github.svg" alt="从 GitHub 下载 HaloTV 5.3 轻量版 APK"></picture></a>
 </p>
 
-[安装步骤](INSTALL.md) · [5.2 正式版](https://github.com/Null9797/halo-tv/releases/tag/v5.2-halo) · [校验值](docs/releases/SHA256SUMS-5.2.txt) · [电视源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-source.zip)
+[安装步骤](INSTALL.md) · [5.3 正式版](https://github.com/Null9797/halo-tv/releases/tag/v5.3-halo) · [校验值](docs/releases/SHA256SUMS-5.3.txt) · [电视源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-source.zip)
 
-> **升级前请留意**　请按原版别覆盖升级。从 4.x 首次升级时可能切换为神奇 App。视频默认最高 1080p，需在电视「壁纸与屏保」中阅读 15 秒提示后手动开启 4K。轻量版仅支持本地视频屏保。
+> **升级前请留意**　请按原版别覆盖升级。从 4.x 首次升级时可能切换为神奇 App。动态壁纸新装默认关闭，在电视「壁纸与屏保」中阅读 15 秒提示后可开启。视频沿用 5.0 的画质选择，取消独立 4K 开关。轻量版仅支持本地视频屏保。
 
 ## 底栏与控制中心
 
@@ -101,7 +101,7 @@ Android 3.0 和 iOS 2.0 改进了设备发现、配对后的端口识别与重�
 
 ## 版本更新
 
-新增 4K 视频开关和神奇 App 图标形状跟随选项，修复山海一日小屋悬空。 [5.2 完整更新说明](docs/releases/RELEASE-5.2.md) · [历史版本](RELEASE_NOTES.md)
+恢复 5.0 的视频播放逻辑，优化电源菜单、U 盘入口和部分机型的视频壁纸。 [5.3 完整更新说明](docs/releases/RELEASE-5.3.md) · [历史版本](RELEASE_NOTES.md)
 
 ## 帮助与反馈
 
@@ -109,7 +109,7 @@ Android 3.0 和 iOS 2.0 改进了设备发现、配对后的端口识别与重�
 
 ## 源码与许可
 
-[电视源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-source.zip) · [Android 助手源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip) · [iOS 助手源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip) · [历史版本与源码](https://github.com/Null9797/halo-tv/releases) · [贡献说明](.github/CONTRIBUTING.md)
+[电视源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-source.zip) · [Android 助手源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip) · [iOS 助手源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip) · [历史版本与源码](https://github.com/Null9797/halo-tv/releases) · [贡献说明](.github/CONTRIBUTING.md)
 
 HaloTV 基于 [Aerial](https://github.com/pengchujin/aerial-tv) 二次开发，由 Null_ 整理发布。保留原版权和 [MIT 许可](LICENSE-MIT.txt)。[开源致谢](docs/NOTICE.md)
 
