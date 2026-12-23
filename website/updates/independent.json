@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "version": "5.2",
+  "version": "5.3",
   "distribution": "independent",
-  "notes": "# HaloTV 电视桌面 5.2 正式版\n\n## 新增功能\n\n- 新增「4K 视频」开关。标准版和守护版在「壁纸与屏保 → 动态壁纸」或视频屏保设置中均可开启，两处开关同步。轻量版仅支持本地视频屏保。\n- 视频默认最高 1080p。在电视上阅读提示满 15 秒并确认后，可上传和播放最高 3840 × 2160 的视频，也支持竖屏。动态壁纸仍需单独开启。\n- 「神奇 App 效果」新增「跟随应用图标形状」，默认开启。关闭后，壁纸中的图标固定为圆角正方形，桌面应用图标保持不变。\n\n## 优化与修复\n\n- 手机上传页面同步电视的分辨率上限。关闭 4K 后保留已上传的文件，跳过超限视频。当前单独使用的超限视频壁纸会切回神奇 App 效果。\n- 在线 4K 视频播放报错时尝试回退到 1080p。实际清晰度和流畅度取决于片源、网络和电视解码能力，开启 4K 不会改变桌面画布分辨率。\n- 修复「山海一日」灯塔旁小屋悬空的问题。\n\n## 升级提示\n\n- 标准版、守护版构建号 439，轻量版 275。请按原版别覆盖安装，无需卸载或清除数据。同构建号测试版可手动覆盖安装正式包。\n- 如出现卡顿、花屏或黑屏，请关闭「4K 视频」，改用 1080p 视频或静态壁纸。",
+  "notes": "# HaloTV 电视桌面 5.3 正式版\n\n## 功能调整\n\n- 动态壁纸和视频屏保恢复 5.0 的播放与选源方式，取消额外的 1080p 限制和 4K 开关。标准版、守护版新装默认关闭动态壁纸，开启前需阅读 15 秒提示并确认。\n- 神奇 App 的「跟随应用图标形状」新装默认关闭，已保存的选择继续生效。\n\n## 优化与修复\n\n- 精简电源菜单，隐藏紧急呼叫等无关选项。优化 U 盘插拔刷新和文件管理入口（#193）。\n- 保留部分 Android 14 TCL 电视的 HDMI 端口匹配修复（#194）和文件夹内边框玻璃焦点修复（#195）。\n- 针对创维 8R701_A5DP 的 Android 13 固件，优化部分本地 SDR 视频壁纸返回桌面时的短暂黑屏（#200）。\n\n请按原版别覆盖安装。标准版、守护版为 442，轻量版为 278。实际播放效果取决于片源和电视解码能力。\n",
   "packages": {
     "standard": {
-      "versionCode": 439,
+      "versionCode": 442,
       "minSdk": 21,
-      "sha256": "1ddcf5eee689154291cd291a099892e91e256751df006bb3d776e7ea7da08341",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-standard.apk"
+      "sha256": "aeb0fa52813821667599ec87fcccd8a92802dc81147a7ef94d0ec716f36cd5c5",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-standard.apk"
     },
     "guard": {
-      "versionCode": 439,
+      "versionCode": 442,
       "minSdk": 21,
-      "sha256": "79cce10026c77fd4b6fb789ef1ae9e3fe18eb05f43685e95bcf62505a0877a99",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-guard.apk"
+      "sha256": "1319940f897e4264389a246afb602fcf685ea563121d5bdb0a17772b9ecc4691",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-guard.apk"
     },
     "lite": {
-      "versionCode": 275,
+      "versionCode": 278,
       "minSdk": 14,
-      "sha256": "8bb35a43827736adda1faa0fec131b5dbbc983e64bd2c382b6c03c096ac3b394",
-      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.2-halo/HaloTV-5.2-lite.apk"
+      "sha256": "6fb3145569064f00911c7aaa31b90155a183755073194af0bedfa6ea22ba7199",
+      "github": "https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-lite.apk"
     }
   }
 }
