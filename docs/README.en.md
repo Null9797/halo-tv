@@ -2,8 +2,8 @@
   <img src="../website/images/brand/halotv.png" width="112" height="112" alt="HaloTV logo">
   <h1>HaloTV</h1>
   <p><strong>Your TV, your home screen.</strong></p>
-  <p>Free for personal use · Launcher for Android TV · Release 5.3</p>
-  <p><a href="https://halo-tv.pages.dev/">Official website</a> · <a href="#quark-drive-downloads">Quark Drive</a> · <a href="#download-and-install">Download and install</a> · <a href="https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-source.zip">Full source ZIP</a> · <a href="README.md">Documentation (Chinese)</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="../README.md">简体中文</a></p>
+  <p>Free for personal use · Launcher for Android TV · 5.4 New Year Edition</p>
+  <p><a href="https://halo-tv.pages.dev/">Official website</a> · <a href="#quark-drive-downloads">Quark Drive</a> · <a href="#download-and-install">Download and install</a> · <a href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-source.zip">Full source ZIP</a> · <a href="README.md">Documentation (Chinese)</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="../README.md">简体中文</a></p>
 </div>
 
 [![HaloTV 5.0 on a TV showing Magic App wallpaper, clock, compact weather and app row](../website/images/5.0/home.webp)](../website/images/5.0/home.webp)
@@ -34,11 +34,11 @@ If this is your first installation, choose the edition that fits your TV. If you
 
 | Edition | Use case | Cloud storage | GitHub |
 | --- | --- | --- | --- |
-| **Standard** | Android 5.0+; try this first | [Choose a drive](https://halo-tv.pages.dev/#tv-standard) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-standard.apk) |
-| **Guard** | Android 5.0+; try it on firmware that restricts third-party launchers | [Choose a drive](https://halo-tv.pages.dev/#tv-guard) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-guard.apk) |
-| **Lite** | Android 4.0+; designed for older or lower-powered TVs | [Choose a drive](https://halo-tv.pages.dev/#tv-lite) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-lite.apk) |
+| **Standard** | Android 5.0+; try this first | [Choose a drive](https://halo-tv.pages.dev/#tv-standard) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk) |
+| **Guard** | Android 5.0+; try it on firmware that restricts third-party launchers | [Choose a drive](https://halo-tv.pages.dev/#tv-guard) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-guard.apk) |
+| **Lite** | Android 4.0+; designed for older or lower-powered TVs | [Choose a drive](https://halo-tv.pages.dev/#tv-lite) | [APK](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-lite.apk) |
 
-[Installation guide (Chinese)](../INSTALL.md) · [5.3 release](https://github.com/Null9797/halo-tv/releases/tag/v5.3-halo) · [SHA-256 checksums](releases/SHA256SUMS-5.3.txt)
+[Installation guide (Chinese)](../INSTALL.md) · [5.4 release](https://github.com/Null9797/halo-tv/releases/tag/v5.4-halo) · [SHA-256 checksums](releases/SHA256SUMS-5.4.txt)
 
 Download the APK for your edition and follow the TV's installation prompts. The installation guide covers transferring the APK and installing it with ADB. Existing independent installations can check for an update under **Control Center → Software Update**. HaloTV tries the official website first and uses GitHub as a fallback.
 
@@ -72,11 +72,11 @@ Connect your phone and TV to the same home network to install an official HaloTV
 
 The full-size screenshots are 1920 × 1080 and show HaloTV 5.0 on a real TV. What you see on your TV may vary with the device and your settings.
 
-## What's new in 5.3
+## What's new in 5.4
 
-Video playback follows 5.0 again. No separate 4K switch. Video wallpaper is off on fresh installs and requires a 15-second confirmation. Lite supports local video screensavers only.
+The first train of 2027 pulls out of the tunnel when you return Home. Pause on a different app in the Dock to see fireworks. New installs start with this wallpaper. Upgrades from 5.3 keep the current wallpaper. To try the new scene, open Control Center → Wallpapers and screensaver → Built-in wallpapers and select the train. Lite and lower-powered devices use a shorter animation.
 
-[5.3 release notes (Chinese)](releases/RELEASE-5.3.md) · [4.3 release notes (Chinese)](releases/RELEASE-4.3.md) · [Release history](../RELEASE_NOTES.md)
+[5.4 release notes (Chinese)](releases/RELEASE-5.4.md) · [4.3 release notes (Chinese)](releases/RELEASE-4.3.md) · [Release history](../RELEASE_NOTES.md)
 
 ## Installation help and feedback
 
@@ -86,11 +86,11 @@ Video playback follows 5.0 again. No separate 4K switch. Video wallpaper is off 
 
 **Can I keep Aerial installed?** Yes. The independent edition of HaloTV can run alongside Aerial with separate permissions and app data. Enable only one launcher guard at a time.
 
-**Can I update my existing installation to 5.3?** You can update an independent installation by installing the same edition over it. The independent APK cannot replace a legacy installation with a different package ID. Version 3.2.4 removed settings import across package IDs.
+**Can I update my existing installation to 5.4?** You can update an independent installation by installing the same edition over it. The independent APK cannot replace a legacy installation with a different package ID. Version 3.2.4 removed settings import across package IDs.
 
 **Will the default launcher, start at boot, and launcher guard work on my TV?** Availability depends on your TV firmware and the permissions granted by the system. Use the diagnostic guide to check whether the guard is actually active.
 
-**What if the online update fails?** Manually download the matching 5.3 APK from the table and use an installation method your TV supports. The full FAQ covers download failures and system installation restrictions.
+**What if the online update fails?** Manually download the matching 5.4 APK from the table and use an installation method your TV supports. The full FAQ covers download failures and system installation restrictions.
 
 ### Report a problem or suggest a feature
 
@@ -102,6 +102,6 @@ Search [existing GitHub Issues](https://github.com/Null9797/halo-tv/issues) firs
 - The Bing wallpaper archive is provided by [YanGN](https://github.com/ygnstudio/bing_wallpaper_archive). The online video catalogue references [Aerial Views](https://github.com/theothernt/AerialViews), and the videos are from Apple. Media rights belong to their respective owners.
 - HaloTV is neither affiliated with nor endorsed by the original Aerial author, Apple, or TV manufacturers.
 
-[Full app source ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.3-halo/HaloTV-5.3-source.zip) · [Contributing](../.github/CONTRIBUTING.md) · [Past releases](https://github.com/Null9797/halo-tv/releases)
+[Full app source ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-source.zip) · [Contributing](../.github/CONTRIBUTING.md) · [Past releases](https://github.com/Null9797/halo-tv/releases)
 
 Existing MIT rights and third-party terms are preserved. The [HaloTV terms](../LICENSE-HaloTV.md) cover only the [listed new material](../LICENSE-SCOPE.md). Official TV packages may be shared unchanged for free.

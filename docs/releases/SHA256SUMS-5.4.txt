@@ -1,0 +1,5 @@
+04c32b804ca81678f780620e6c846dfc0cf7a8e4850081c740730e46c3c9323e  HaloTV-5.4-guard.apk
+cf359d8540ac67fb9fbca6580ebd436d5f6fa9a4cbe6b41ba71f8bc517ff2017  HaloTV-5.4-installers.zip
+0becb518ad5d7032c4f286bb771ec6a4549c04c506cf78b2742de5f2a06a51c5  HaloTV-5.4-lite.apk
+e7fbc5a590cd3a5e8a97bcfe36aaf5d2d491d89fe2fa0428fd55ade7008faffa  HaloTV-5.4-source.zip
+e1baa73fef30c70a7551a0313d7edc3a6d59dc36efb864e8bfeaeb544aa2c4a8  HaloTV-5.4-standard.apk
