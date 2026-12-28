@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">English</a> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <strong>繁體中文</strong> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="README.pt-BR.md">Português (BR)</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp; | &nbsp; <a href="https://halo-tv.pages.dev/#quark-download">国内网盘下载</a></p>
+<p align="center"><a href="../README.md">简体中文</a> &nbsp;·&nbsp; <a href="../README.en.md">English</a> &nbsp;·&nbsp; <strong>繁體中文</strong> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="README.pt-BR.md">Português (BR)</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp; | &nbsp; <a href="https://halo-tv.pages.dev/#quark-download">国内网盘下载</a></p>
 
 <p align="center"><a href="https://halo-tv.pages.dev/zh-tw/"><img src="../website/images/global/social.jpg" width="100%" alt="HaloTV · 你的電視， 你的桌面。"></a></p>
 

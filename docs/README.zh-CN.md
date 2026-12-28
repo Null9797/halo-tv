@@ -1,6 +1,6 @@
-<p align="center"><a href="../README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong> &nbsp;·&nbsp; <a href="README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="README.pt-BR.md">Português (BR)</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a></p>
+<p align="center"><strong>简体中文</strong> &nbsp;·&nbsp; <a href="../README.en.md">English</a> &nbsp;·&nbsp; <a href="README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="README.pt-BR.md">Português (BR)</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp; | &nbsp; <a href="https://halo-tv.pages.dev/#quark-download">国内网盘下载</a></p>
 
-<p align="center"><a href="https://halo-tv.pages.dev/"><img src="../website/images/global/social.jpg" width="100%" alt="HaloTV · 你的电视， 你的桌面。"></a></p>
+<p align="center"><a href="https://halo-tv.pages.dev/"><img src="../docs/motion/focus.webp" width="100%" alt="HaloTV 安卓电视桌面，神奇 App 壁纸随选中的应用变换"></a></p>
 
 <p align="center">
   <a href="https://github.com/Null9797/halo-tv/releases/tag/v5.4-halo"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-5.4-0969da?style=flat" alt="电视正式版 5.4"></a>
@@ -10,7 +10,7 @@
   <a href="#download"><img src="https://img.shields.io/badge/Android-5.0%2B-087e9f?style=flat" alt="标准版和守护版支持 Android 5.0 及以上"></a>
 </p>
 
-<p align="center"><strong>为安卓电视和盒子打造的轻量桌面。</strong> 个人与家庭免费使用。</p>
+<p align="center"><strong>HaloTV · 为安卓电视和盒子打造的轻量桌面。</strong> 个人与家庭免费使用。</p>
 
 <p align="center"><strong><a href="#download">下载电视版</a></strong> &nbsp;·&nbsp; <a href="#gallery">实机演示</a> &nbsp;·&nbsp; <a href="#setup">安装指南</a> &nbsp;·&nbsp; <a href="#preview">6.0 前瞻</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/">官网</a></p>
 
@@ -44,7 +44,7 @@
 
 ## 元旦特别版 · 更新说明
 
-新增「开往 2027 的第一班车」。在底栏左右切换应用，停一停就能看到烟花。新装默认使用，从 5.3 升级保留原壁纸。 无需打开视频壁纸。轻量版和资源受限设备使用短动画，轻量版在 Android 4.3 以下显示静态画面。
+新增「开往 2027 的第一班车」。在底栏左右切换应用，停一停就能看到烟花。新装默认使用，从 5.3 升级保留原壁纸。无需打开视频壁纸。轻量版和资源受限设备使用短动画，轻量版在 Android 4.3 以下显示静态画面。
 
 <p align="center"><a href="https://halo-tv.pages.dev/#showcase"><img src="../website/images/global/train.webp" width="76%" alt="开往 2027 的第一班车"></a></p>
 
@@ -54,9 +54,10 @@
 
 ## 实机演示
 
-选中应用，壁纸随之变化
-
-<p align="center"><a href="https://halo-tv.pages.dev/#features"><img src="../docs/motion/focus.webp" width="100%" alt="选中应用，壁纸随之变化"></a></p>
+<p align="center">
+  <a href="../docs/motion/dock.webp"><img src="../docs/motion/dock.webp" width="49%" alt="自定义底栏的图标数量和形状"></a>
+  <a href="../docs/motion/control.webp"><img src="../docs/motion/control.webp" width="49%" alt="编辑控制中心快捷入口"></a>
+</p>
 
 <p align="center"><a href="../website/images/5.0/control.webp"><img width="32%" src="../website/images/5.0/control.webp" alt="控制中心"></a>
 <a href="../website/images/5.0/double.webp"><img width="32%" src="../website/images/5.0/double.webp" alt="双排桌面"></a>
@@ -71,7 +72,7 @@
 
 ## HaloTV 手机助手
 
-手机和电视连上同一个家庭网络，用助手搜索并连接电视。扫码后可以换壁纸、整理应用和管理儿童模式。 安装助手后，将手机和电视接入同一网络。电视支持网络调试时，搜索电视，核对设备并在电视端确认连接，再选择对应的正式版。完成后关闭调试。
+手机和电视连上同一个家庭网络，用手机助手扫描电视上的二维码，就能换壁纸、整理应用和管理儿童模式。
 
 - [Android 3.0](https://halo-tv.pages.dev/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v3.0) · [完整源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip)
 - [iOS 2.0](https://halo-tv.pages.dev/#assistant-ios) · iOS 16.0+ · **IPA 需自行签名安装** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v2.0) · [完整源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip)
@@ -99,7 +100,7 @@
 <details>
 <summary>使用电脑端 AI 助手</summary>
 
-仅在自己的电视和可信电脑上操作。复制下方提示词给能执行 ADB 的电脑端助手。配对信息只在本机输入。 [复制 AI 指令](https://halo-tv.pages.dev/#install-ai)
+仅在自己的电视和可信电脑上操作。复制下方提示词给能执行 ADB 的电脑端助手。配对信息只在本机输入。[复制 AI 指令](https://halo-tv.pages.dev/#install-ai)
 
 </details>
 
@@ -120,7 +121,7 @@
 <details>
 <summary>如何使用视频壁纸？</summary>
 
-标准版和守护版新装默认关闭。进入「壁纸与屏保」阅读 15 秒提示后开启。如果出现卡顿，请换用较低分辨率视频或静态壁纸。 从 4.x 首次升级时可能切换为神奇 App 效果。视频壁纸沿用 5.0 的画质选择，没有独立的 4K 开关。
+标准版和守护版新装默认关闭。进入「壁纸与屏保」阅读 15 秒提示后开启。如果出现卡顿，请换用较低分辨率视频或静态壁纸。从 4.x 首次升级时可能切换为神奇 App 效果。视频壁纸沿用 5.0 的画质选择，没有独立的 4K 开关。
 
 </details>
 
@@ -138,9 +139,9 @@
 
 </details>
 
-先确认电视允许安装 Android APK。以下是系统要求，具体能否设为默认桌面还取决于电视固件。 反馈时请附型号、固件、Android 版本、HaloTV 版别和复现步骤。请遮盖账号、IP 和配对码。
+反馈问题时请附型号、固件、Android 版本、HaloTV 版别和复现步骤。请遮盖账号、IP 和配对码。
 
-[完整安装指南](https://halo-tv.pages.dev/#install) · [INSTALL · 中文](../INSTALL.md) · [FAQ · 中文](../FAQ.md) · [Docs · 中文](../docs/README.md) · [English guide](../docs/README.en.md) · [问题反馈](https://halo-tv.pages.dev/feedback/) · [Issues](https://github.com/Null9797/halo-tv/issues)
+[完整安装指南](https://halo-tv.pages.dev/#install) · [安装文档](../INSTALL.md) · [常见问题](../FAQ.md) · [文档目录](../docs/README.md) · [英文指南](../docs/README.en.md) · [问题反馈](https://halo-tv.pages.dev/feedback/) · [Issues](https://github.com/Null9797/halo-tv/issues)
 
 <a name="preview"></a><a name="vision"></a>
 
@@ -156,6 +157,6 @@
 
 ## 源码与许可
 
-个人与家庭免费使用。 基于 Aerial 二次开发，沿用部分的 MIT 与第三方许可保留。HaloTV 新增内容适用单独许可，商业使用与再分发请查阅许可范围。
+个人与家庭免费使用。基于 Aerial 二次开发，沿用部分的 MIT 与第三方许可保留。HaloTV 新增内容适用单独许可，商业使用与再分发请查阅许可范围。
 
 [Aerial](https://github.com/pengchujin/aerial-tv) · [MIT](../LICENSE-MIT.txt) · [NOTICE](../docs/NOTICE.md) · [LICENSE-SCOPE](../LICENSE-SCOPE.md) · [HaloTV](../LICENSE-HaloTV.md) · [Contributing](../.github/CONTRIBUTING.md)
