@@ -1,0 +1,1663 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#05070e" />
+    <title>HaloTV 5.4 · 元旦特別版 · Android TV 桌面</title>
+    <meta
+      name="description"
+      content="為Android 電視和電視盒打造的輕量桌面。 個人與家庭免費使用。 自訂桌面、常用應用程式、桌布和螢幕保護。"
+    />
+    <link rel="canonical" href="https://halo-tv.pages.dev/zh-tw/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://halo-tv.pages.dev/" />
+    <link rel="alternate" hreflang="en" href="https://halo-tv.pages.dev/en/" />
+    <link rel="alternate" hreflang="ru" href="https://halo-tv.pages.dev/ru/" />
+    <link rel="alternate" hreflang="es" href="https://halo-tv.pages.dev/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://halo-tv.pages.dev/pt-br/" />
+    <link rel="alternate" hreflang="zh-TW" href="https://halo-tv.pages.dev/zh-tw/" />
+    <link rel="alternate" hreflang="x-default" href="https://halo-tv.pages.dev/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://halo-tv.pages.dev/zh-tw/" />
+    <meta property="og:title" content="HaloTV 5.4 · 元旦特別版 · Android TV 桌面" />
+    <meta
+      property="og:description"
+      content="為Android 電視和電視盒打造的輕量桌面。 個人與家庭免費使用。 自訂桌面、常用應用程式、桌布和螢幕保護。"
+    />
+    <meta property="og:image" content="https://halo-tv.pages.dev/images/global/social.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/images/brand/halotv.png" />
+    <link rel="stylesheet" href="/global.css?v=54i1" />
+    <script defer src="/global.js?v=54i1"></script>
+  </head>
+  <body id="site">
+    <svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" /></symbol>
+      <symbol id="icon-external" viewBox="0 0 24 24">
+        <path
+          d="M13 5h6v6m0-6-8 8M19 13.5v4A1.5 1.5 0 0 1 17.5 19h-11A1.5 1.5 0 0 1 5 17.5v-11A1.5 1.5 0 0 1 6.5 5h4"
+        />
+      </symbol>
+      <symbol id="icon-download" viewBox="0 0 24 24">
+        <path d="M12 3.5v11m-4-4 4 4 4-4m-10.5 5v3a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-3" />
+      </symbol>
+      <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5m-5.5 5.5L12 5l5.5 5.5" /></symbol>
+      <symbol id="icon-cloud" viewBox="0 0 24 24">
+        <path d="M7 19H6a5 5 0 0 1-.5-10A7 7 0 0 1 19 10a4.5 4.5 0 0 1 0 9h-2M12 12v9m-3-3 3 3 3-3" />
+      </symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24">
+        <rect x="5" y="2" width="14" height="20" rx="3" />
+        <path d="M11 19h2" />
+      </symbol>
+      <symbol id="icon-tv" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="14" rx="2" />
+        <path d="M8 21h8" />
+      </symbol>
+      <symbol id="icon-guard" viewBox="0 0 24 24">
+        <path d="M12 2q4 3 9 3 0 13-9 17Q3 18 3 5q5 0 9-3ZM8 12l3 3 5-6" />
+      </symbol>
+      <symbol id="icon-lite" viewBox="0 0 24 24">
+        <path d="M4 20 15 9M7 17A6 6 0 0 1 5 9q4-5 16-6-1 17-12 15m1-4h4" />
+      </symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24">
+        <path d="M7 4 20 12 7 20Z" fill="currentColor" stroke-width="1" />
+      </symbol>
+      <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M8 6v12m8-12v12" stroke-width="4" /></symbol>
+      <symbol id="icon-copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="12" height="13" rx="2" />
+        <path d="M15 5V4q0-1-2-1H5q-2 0-2 2v10q0 1 2 1" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" /></symbol>
+      <symbol id="icon-next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6" /></symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 0A12 12 0 0 0 8.2 23.38c.6.1.82-.26.82-.58v-2.22c-3.34.72-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.82 1.31 3.5 1 .1-.78.41-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.96 0-1.31.47-2.39 1.24-3.23-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0C17.3 4.62 18.3 4.94 18.3 4.94c.66 1.66.25 2.88.12 3.18.78.84 1.24 1.92 1.24 3.23 0 4.63-2.81 5.65-5.48 5.95.43.37.82 1.1.82 2.23v3.27c0 .32.21.69.82.58A12 12 0 0 0 12 0Z"
+        />
+      </symbol>
+      <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5" /></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" /></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" /></symbol>
+      <symbol id="icon-world" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <ellipse cx="12" cy="12" rx="4" ry="9.5" />
+        <path d="M3 12h18" />
+      </symbol>
+      <symbol id="icon-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="icon-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6" /></symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24">
+        <path d="M12 6v14C10 17 6 17 2 18V5q6-2 10 1 4-3 10-1v13q-6-2-10 2" />
+      </symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24">
+        <path d="m12 1 2.8 8 8 3-8 3-2.8 8-2.8-8-8-3 8-3Z" />
+      </symbol>
+    </svg>
+    <div id="top"></div>
+    <a class="skip" href="#content">跳至內容</a>
+    <div id="root">
+      <header id="bar">
+        <div class="wrap nav">
+          <a href="#top" class="brand"
+            ><img
+              class="logo"
+              width="36"
+              height="36"
+              src="/images/showcase/redesign-logo.webp"
+              alt=""
+            />HaloTV</a
+          >
+          <nav id="links">
+            <a href="#quark-download">雲端下載</a>
+            <a href="#download">電視版</a>
+            <a href="#phone">手機助手</a>
+            <a href="#showcase">實機演示</a>
+            <a href="#install">安裝指南</a>
+            <a href="#vision" class="upcoming">6.0 前瞻</a>
+          </nav>
+          <div class="tools">
+            <button
+              type="button"
+              data-act="languages"
+              class="language"
+              aria-label="頁面語言"
+              title="頁面語言"
+            >
+              <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg><span>繁體中文</span
+              ><svg class="ic" aria-hidden="true"><use href="#icon-down" /></svg>
+            </button>
+            <a
+              href="https://github.com/Null9797/halo-tv/blob/main/docs/README.zh-TW.md"
+              class="repoLink"
+              aria-label="GitHub"
+              ><svg class="ic" aria-hidden="true"><use href="#icon-github" /></svg><span>GitHub</span></a
+            >
+            <button
+              class="navMore"
+              type="button"
+              data-act="menu"
+              aria-expanded="false"
+              aria-controls="links"
+              aria-label="菜單"
+            >
+              <svg class="ic" aria-hidden="true"><use href="#icon-menu" /></svg>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main id="content">
+        <section class="hero wrap" id="features">
+          <div class="pitch">
+            <button type="button" data-act="release" class="version">
+              <i class="pulse"></i>HaloTV 5.4 <span>·</span> 元旦特別版<svg class="ic" aria-hidden="true">
+                <use href="#icon-chevron-right" />
+              </svg>
+            </button>
+            <h1>你的電視，<br /><span>你的桌面。</span></h1>
+            <div class="intro">為Android 電視和電視盒打造的輕量桌面。<br />個人與家庭免費使用。</div>
+            <div class="actions">
+              <a href="#download" class="btn primary"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載電視版</a
+              ><button type="button" data-act="chooser" class="btn soft">
+                幫我選版本<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+              </button>
+            </div>
+          </div>
+          <div class="cinema">
+            <div class="sky"></div>
+            <div class="rim"></div>
+            <div class="display">
+              <video
+                id="focus"
+                poster="/images/orbit/start.webp"
+                src="/images/orbit/focus.mp4"
+                width="1280"
+                height="720"
+                preload="none"
+                muted
+                playsinline
+                loop
+                aria-label="選中應用，桌布隨之變化"
+              ></video>
+              <a
+                href="/images/orbit/focus.mp4"
+                class="expand"
+                data-film="focus"
+                data-label="選中應用，桌布隨之變化"
+                aria-label="放大查看"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-expand" /></svg
+              ></a>
+            </div>
+            <div class="player">
+              <button
+                class="round tiny"
+                type="button"
+                data-act="toggle"
+                data-play="播放"
+                data-pause="暫停"
+                aria-label="播放"
+              >
+                <svg class="ic" aria-hidden="true"><use href="#icon-play" /></svg>
+              </button>
+              <div class="dots">
+                <button type="button" data-act="seek:0" class="on" aria-label="主桌面 1" title="主桌面 1">
+                  <span></span></button
+                ><button type="button" data-act="seek:1" aria-label="主桌面 2" title="主桌面 2">
+                  <span></span></button
+                ><button type="button" data-act="seek:2" aria-label="主桌面 3" title="主桌面 3">
+                  <span></span></button
+                ><button type="button" data-act="seek:3" aria-label="主桌面 4" title="主桌面 4">
+                  <span></span></button
+                ><button type="button" data-act="seek:4" aria-label="主桌面 5" title="主桌面 5">
+                  <span></span></button
+                ><button type="button" data-act="seek:5" aria-label="主桌面 6" title="主桌面 6">
+                  <span></span>
+                </button>
+              </div>
+              <a href="/images/5.0/tour.mp4" class="weather" data-film="tour" data-label="天氣聯動演示"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-play" /></svg>天氣聯動演示</a
+              >
+            </div>
+          </div>
+        </section>
+        <section class="wrap cloud" id="quark-download">
+          <div class="label">
+            <svg class="ic" aria-hidden="true"><use href="#icon-cloud" /></svg>雲端下載
+          </div>
+          <div class="mirror">
+            <a
+              href="https://pan.quark.cn/s/96c264d59e08"
+              class="disk"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+                <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+                <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+              >夸克雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+            ><button
+              type="button"
+              data-act="copy:disk0"
+              class="copy"
+              aria-label="複製分享內容 · 夸克雲端"
+              title="複製分享內容 · 夸克雲端"
+            >
+              <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+            </button>
+          </div>
+          <div class="mirror">
+            <a
+              href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+              class="disk"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+                <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+                <path
+                  d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                  fill="none"
+                  stroke="#3798ff"
+                  stroke-width="5"
+                /></svg
+              >百度雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+            ><button
+              type="button"
+              data-act="copy:disk1"
+              class="copy"
+              aria-label="複製連結 · 百度雲端"
+              title="複製連結 · 百度雲端"
+            >
+              <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+            </button>
+          </div>
+          <div class="mirror">
+            <a
+              href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+              class="disk"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+                <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+                <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+              >迅雷雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+            ><button
+              type="button"
+              data-act="copy:disk2"
+              class="copy"
+              aria-label="複製連結 · 迅雷雲端"
+              title="複製連結 · 迅雷雲端"
+            >
+              <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+            </button>
+          </div>
+          <div class="mirror">
+            <a
+              href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+              class="disk"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+                <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+                <text
+                  x="16"
+                  y="21.5"
+                  text-anchor="middle"
+                  font-weight="850"
+                  font-family="Arial"
+                  font-size="15"
+                  fill="white"
+                >
+                  UC
+                </text></svg
+              >UC 雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+            ><button
+              type="button"
+              data-act="copy:disk3"
+              class="copy"
+              aria-label="複製連結 · UC 雲端"
+              title="複製連結 · UC 雲端"
+            >
+              <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+            </button>
+          </div>
+          <a href="#download" class="disk"
+            ><svg class="ic" aria-hidden="true"><use href="#icon-github" /></svg>GitHub<svg
+              class="ic"
+              aria-hidden="true"
+            >
+              <use href="#icon-down" /></svg
+          ></a>
+        </section>
+        <section id="download" class="block wrap">
+          <div class="sectionTitle">
+            <div>
+              <div class="eyebrow">HaloTV 5.4</div>
+              <h2>選一個適合你的版本。</h2>
+            </div>
+            <button type="button" data-act="chooser" class="textlink">
+              幫我選版本<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+            </button>
+          </div>
+          <div class="editions">
+            <article class="edition e0">
+              <div class="eIcon">
+                <svg class="ic" aria-hidden="true"><use href="#icon-tv" /></svg><small>首次安裝推薦</small>
+              </div>
+              <h3>標準版<em>Standard</em></h3>
+              <span class="bits">Android 5.0+ &nbsp; · &nbsp; 6.39 MiB</span>
+              <p>適合大多數電視和電視盒。系統允許時，可將 HaloTV 設為預設桌面。</p>
+              <div class="edge">
+                <a
+                  href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E6%A0%87%E5%87%86%E7%89%88.apk"
+                  class="btn primary"
+                  download="HaloTV电视桌面-5.4-标准版.apk"
+                  ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+                ><a
+                  href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk"
+                  class="quiet"
+                  >GitHub<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg
+                ></a>
+              </div>
+            </article>
+            <article class="edition e1">
+              <div class="eIcon">
+                <svg class="ic" aria-hidden="true"><use href="#icon-guard" /></svg>
+              </div>
+              <h3>守護版<em>Guard</em></h3>
+              <span class="bits">Android 5.0+ &nbsp; · &nbsp; 6.39 MiB</span>
+              <p>系統限制更換預設桌面時可嘗試。通過桌面守護運行，不註冊為系統 HOME。</p>
+              <div class="edge">
+                <a
+                  href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E5%AE%88%E6%8A%A4%E7%89%88.apk"
+                  class="btn soft"
+                  download="HaloTV电视桌面-5.4-守护版.apk"
+                  ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+                ><a
+                  href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-guard.apk"
+                  class="quiet"
+                  >GitHub<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg
+                ></a>
+              </div>
+            </article>
+            <article class="edition e2">
+              <div class="eIcon">
+                <svg class="ic" aria-hidden="true"><use href="#icon-lite" /></svg>
+              </div>
+              <h3>輕量版<em>Lite</em></h3>
+              <span class="bits">Android 4.0+ &nbsp; · &nbsp; 3.06 MiB</span>
+              <p>適合舊電視或低配置電視盒。不支援影片桌布，影片螢幕保護僅支援本地檔案。</p>
+              <div class="edge">
+                <a
+                  href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E8%BD%BB%E9%87%8F%E7%89%88.apk"
+                  class="btn soft"
+                  download="HaloTV电视桌面-5.4-轻量版.apk"
+                  ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+                ><a
+                  href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-lite.apk"
+                  class="quiet"
+                  >GitHub<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg
+                ></a>
+              </div>
+            </article>
+          </div>
+          <div class="under">
+            <span>升級請選已安裝的版別。</span>
+            <div>
+              <button type="button" data-act="release">更新說明</button
+              ><a href="https://halo-tv.pages.dev/updates/HaloTV-5.4-source.zip">完整原始碼 ZIP</a
+              ><button type="button" data-act="checks">SHA-256</button
+              ><button type="button" data-act="devices">裝置相容性</button>
+            </div>
+          </div>
+        </section>
+        <section class="block wrap" id="showcase">
+          <div class="sectionTitle">
+            <div>
+              <div class="eyebrow">實機演示</div>
+              <h2>從桌面，到每個細節。</h2>
+            </div>
+            <a href="/images/5.0/tour.mp4" class="textlink" data-film="tour" data-label="天氣聯動演示"
+              ><svg class="ic" aria-hidden="true"><use href="#icon-play" /></svg>天氣聯動演示</a
+            >
+          </div>
+          <div id="show" class="show">
+            <div class="stage">
+              <button type="button" data-act="scene" class="imageBtn" aria-label="放大查看" title="放大查看">
+                <img
+                  src="/images/global/train.webp"
+                  alt="開往 2027 的第一班車"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /><svg class="ic" aria-hidden="true"><use href="#icon-expand" /></svg></button
+              ><button type="button" data-act="prev" class="arrow prev" aria-label="上一張" title="上一張">
+                <svg class="ic" aria-hidden="true"><use href="#icon-left" /></svg></button
+              ><button type="button" data-act="next" class="arrow next" aria-label="下一張" title="下一張">
+                <svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+              </button>
+            </div>
+            <div class="strip" aria-live="polite">
+              <h3>開往 2027 的第一班車</h3>
+              <span>01 &nbsp;/&nbsp; 14</span>
+            </div>
+            <div class="rail">
+              <button
+                type="button"
+                data-act="slide:0"
+                class="selected"
+                aria-label="開往 2027 的第一班車"
+                title="開往 2027 的第一班車"
+              >
+                <img
+                  src="/images/global/train.webp"
+                  alt="開往 2027 的第一班車"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:1" aria-label="主桌面" title="主桌面">
+                <img
+                  src="/images/5.0/home.webp"
+                  alt="主桌面"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:2" aria-label="控制中心" title="控制中心">
+                <img
+                  src="/images/5.0/control.webp"
+                  alt="控制中心"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:3" aria-label="雙排桌面" title="雙排桌面">
+                <img
+                  src="/images/5.0/double.webp"
+                  alt="雙排桌面"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:4" aria-label="桌布與螢幕保護" title="桌布與螢幕保護">
+                <img
+                  src="/images/5.0/wallpaper.webp"
+                  alt="桌布與螢幕保護"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:5" aria-label="兒童模式" title="兒童模式">
+                <img
+                  src="/images/5.0/family.webp"
+                  alt="兒童模式"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:6" aria-label="翻頁時鐘" title="翻頁時鐘">
+                <img
+                  src="/images/5.0/clock.webp"
+                  alt="翻頁時鐘"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:7" aria-label="天氣聯動" title="天氣聯動">
+                <img
+                  src="/images/5.0/snow.webp"
+                  alt="天氣聯動"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:8" aria-label="編輯控制中心" title="編輯控制中心">
+                <img
+                  src="/images/5.0/editor.webp"
+                  alt="編輯控制中心"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:9" aria-label="按鍵映射" title="按鍵映射">
+                <img
+                  src="/images/5.0/mapping.webp"
+                  alt="按鍵映射"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:10" aria-label="桌面設定" title="桌面設定">
+                <img
+                  src="/images/5.0/settings.webp"
+                  alt="桌面設定"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:11" aria-label="方形圖標" title="方形圖標">
+                <img
+                  src="/images/5.0/square.webp"
+                  alt="方形圖標"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:12" aria-label="圓形圖標" title="圓形圖標">
+                <img
+                  src="/images/5.0/circle.webp"
+                  alt="圓形圖標"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:13" aria-label="晴天效果" title="晴天效果">
+                <img src="/images/5.0/sun.webp" alt="晴天效果" loading="lazy" width="1280" height="720" />
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="wrap block" id="phone">
+          <div class="companion">
+            <div class="phones">
+              <div><img loading="lazy" src="/images/5.0/dock.webp" alt="" /></div>
+              <div><img loading="lazy" src="/images/5.0/phone.webp" alt="" /></div>
+            </div>
+            <div class="phText">
+              <div class="eyebrow">HaloTV · 手機助手</div>
+              <h2>用手機，裝好電視桌面。</h2>
+              <p>
+                手機和電視連上同一個家庭網路，用助手搜尋並連接電視。掃碼後可以換桌布、整理應用和管理兒童模式。
+              </p>
+              <div class="actions">
+                <a
+                  href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8B%E5%AE%89%E5%8D%93%E7%89%88-3.0.apk"
+                  class="btn soft"
+                  download="HaloTV手机助手安卓版-3.0.apk"
+                  ><svg class="ic" aria-hidden="true"><use href="#icon-phone" /></svg>Android 3.0</a
+                ><a
+                  href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8BiOS%E7%89%88-2.0%EF%BC%88%E9%9C%80%E8%87%AA%E7%AD%BE%E5%AE%89%E8%A3%85%EF%BC%89.ipa"
+                  class="btn soft"
+                  download="HaloTV手机助手iOS版-2.0（需自签安装）.ipa"
+                  ><svg class="ic" aria-hidden="true"><use href="#icon-phone" /></svg>iOS 2.0</a
+                >
+              </div>
+              <small>Android 8.0+ · iOS 16.0+ &nbsp; IPA 需自行簽名安裝</small
+              ><a href="/assistant/" class="textlink"
+                >連線指南、原始碼與驗證碼<svg class="ic" aria-hidden="true">
+                  <use href="#icon-chevron-right" /></svg
+              ></a>
+            </div>
+          </div>
+        </section>
+        <section class="wrap block help" id="install">
+          <div>
+            <div class="eyebrow">安裝與使用</div>
+            <h2>第一次怎麼裝？</h2>
+            <div class="guides">
+              <button type="button" data-act="devices" class="textlink">
+                裝置相容性<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg></button
+              ><a
+                href="https://github.com/Null9797/halo-tv/blob/main/INSTALL.md"
+                class="ext"
+                target="_blank"
+                rel="noopener noreferrer"
+                >完整安裝指南 · 中文 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+              ><button type="button" data-act="feedback" class="textlink">
+                問題回饋<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+              </button>
+            </div>
+            <p class="installed">已安裝 HaloTV？在控制中心開啟「軟體更新 → 檢查更新」。</p>
+          </div>
+          <div>
+            <details id="q-physical">
+              <summary>使用 U 盤<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  把對應版別的電視 APK 複製到 U 盤。插入電視，在檔案管理員里打開
+                  APK。按系統提示允許本次安裝，完成後從應用程式清單打開 HaloTV。
+                </p>
+              </div>
+            </details>
+            <details id="q-mobile">
+              <summary>使用手機助手<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  安裝助手後，將手機和電視接入同一網路。電視支援網路偵錯時，搜尋電視，核對裝置並在電視端確認連接，再選擇對應的正式版。完成後關閉偵錯。
+                </p>
+                <a href="#phone" class="textlink"
+                  >手機助手<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="q-ai">
+              <summary>使用電腦端 AI 助手<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  僅在自己的電視和可信電腦上操作。複製下方提示詞給能執行 ADB
+                  的電腦端助手。配對資訊只在本機輸入。
+                </p>
+                <blockquote id="prompt">
+                  請先和我核對目標電視、系統版本和現有版別，僅安裝 HaloTV
+                  官方相應正式版。顯示來源和校驗結果，等我確認後再安裝。保留原有設定，不卸載應用，不修改預設桌面或系統權限。結束後斷開連接，提醒我關閉偵錯。
+                </blockquote>
+                <button type="button" data-act="copy:prompt" class="textlink">
+                  <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>複製 AI 指令</button
+                ><a href="/help/update-and-setup.html" class="ext" target="_blank" rel="noopener noreferrer"
+                  >完整安裝指南 · 中文 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="q-defaultHome">
+              <summary>如何設定預設桌面？<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  標準版和輕量版可在系統允許時，從「預設應用 → 主螢幕」選擇 HaloTV。守護版請按「控制中心 →
+                  桌面守護設定」操作。部分韌體會限制首頁鍵行為。
+                </p>
+              </div>
+            </details>
+            <details id="q-restore">
+              <summary>如何恢復原桌面？<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  先在系統設定中選擇原桌面，關閉 HaloTV
+                  的桌面守護。按首頁鍵確認能回到原桌面後，再按需從應用程式管理中卸載。
+                </p>
+              </div>
+            </details>
+            <details id="q-videoHelp">
+              <summary>如何使用影片桌布？<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  標準版和守護版新裝預設關閉。進入「桌布與螢幕保護」閱讀 15
+                  秒提示後開啟。如果出現卡頓，請換用較低分辨率影片或靜態桌布。
+                </p>
+                <p>從 4.x 升級時可能切換為神奇 App 效果。影片桌布沿用 5.0 的畫質選擇，沒有獨立的 4K 開關。</p>
+              </div>
+            </details>
+            <details id="q-trust">
+              <summary>權限與隱私<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  按需開啟權限。桌面守護可能需要無障礙服務，手機連接可能需要網路偵錯。只在可信網路授權，用完關閉偵錯。線上桌布和天氣會訪問網路。
+                </p>
+              </div>
+            </details>
+            <details id="q-langs">
+              <summary>介面語言<span aria-hidden="true">+</span></summary>
+              <div><p>切換僅影響本頁面。電視端語言以安裝版本和系統設定為準。</p></div>
+            </details>
+          </div>
+        </section>
+        <section id="vision" class="block wrap">
+          <div class="tease">
+            <div>
+              <div class="eyebrow">HaloTV · 6.0 前瞻</div>
+              <h2>一按入畫。</h2>
+              <p>互動桌布、家庭相冊與全新控制中心。6.0 正在打磨中，畫面僅作前瞻。</p>
+              <a
+                href="/images/global/one-touch.mp4"
+                class="btn light"
+                data-film="vision"
+                data-label="6.0 前瞻"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-play" /></svg>觀看前瞻 · 1:00</a
+              >
+            </div>
+            <a
+              href="/images/global/one-touch.mp4"
+              class="poster"
+              data-film="vision"
+              data-label="6.0 前瞻"
+              aria-label="觀看前瞻"
+              ><img src="/images/global/preview.jpg" alt="6.0 前瞻" loading="lazy" width="960" height="720"
+            /></a>
+          </div>
+        </section>
+      </main>
+      <footer class="wrap">
+        <a href="#top" class="brand"
+          ><img
+            class="logo"
+            width="36"
+            height="36"
+            src="/images/showcase/redesign-logo.webp"
+            alt=""
+          />HaloTV</a
+        >
+        <div class="foottools">
+          <button type="button" data-act="license">源碼與許可</button
+          ><a
+            href="https://github.com/Null9797/halo-tv/blob/main/FAQ.md"
+            class="ext"
+            target="_blank"
+            rel="noopener noreferrer"
+            >常見問題 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><a href="/feedback/" class="ext" target="_blank" rel="noopener noreferrer"
+            >問題回饋 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><a
+            href="https://github.com/Null9797/halo-tv/releases"
+            class="ext"
+            target="_blank"
+            rel="noopener noreferrer"
+            >歷史版本 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><a href="#top"
+            >返回頂部<svg class="ic" aria-hidden="true"><use href="#icon-arrow-up" /></svg
+          ></a>
+        </div>
+        <small
+          >個人與家庭免費使用。 &nbsp; · &nbsp;
+          <a href="https://github.com/pengchujin/aerial-tv">Aerial</a> &nbsp; · &nbsp;
+          <a href="https://github.com/Null9797/halo-tv/blob/main/docs/README.zh-TW.md">GitHub</a></small
+        >
+        <details class="footLang">
+          <summary>頁面語言<span>+</span></summary>
+          <div class="languageList">
+            <a href="/en/" data-lang="en" lang="en" hreflang="en"><span>English</span></a
+            ><a href="/" data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN"><span>简体中文</span></a
+            ><a
+              href="/zh-tw/"
+              class="chosen"
+              data-lang="zh-TW"
+              lang="zh-TW"
+              hreflang="zh-TW"
+              aria-current="page"
+              ><span>繁體中文</span><svg class="ic" aria-hidden="true"><use href="#icon-check" /></svg></a
+            ><a href="/es/" data-lang="es" lang="es" hreflang="es"><span>Español</span></a
+            ><a href="/pt-br/" data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR"><span>Português (BR)</span></a
+            ><a href="/ru/" data-lang="ru" lang="ru" hreflang="ru"><span>Русский</span></a>
+          </div>
+          <p>切換僅影響本頁面。電視端語言以安裝版本和系統設定為準。</p>
+        </details>
+      </footer>
+    </div>
+    <dialog aria-labelledby="boxlabel">
+      <div class="box">
+        <div class="boxHead">
+          <button type="button" data-act="back" class="round" aria-label="上一張" title="上一張">
+            <svg class="ic" aria-hidden="true"><use href="#icon-left" /></svg>
+          </button>
+          <h3 id="boxlabel"></h3>
+          <button type="button" data-act="close" class="round" aria-label="關閉" title="關閉">
+            <svg class="ic" aria-hidden="true"><use href="#icon-close" /></svg>
+          </button>
+        </div>
+        <div class="boxBody"></div>
+      </div>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite" data-text="已複製" data-fallback="請手動複製"></div>
+    <textarea hidden id="disk0">
+我用夸克网盘给你分享了「HaloTV 电视桌面软件」，点击链接或复制整段内容，打开「夸克APP」即可获取。
+/~6e093cYlwa~:/
+链接：https://pan.quark.cn/s/96c264d59e08</textarea
+    >
+    <textarea hidden id="disk1">https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm</textarea>
+    <textarea hidden id="disk2">https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#</textarea>
+    <textarea hidden id="disk3">https://drive.uc.cn/s/169c8d6fe9a84?public=1</textarea>
+    <template id="panel-languages" data-title="頁面語言">
+      <div class="languageList">
+        <a href="/en/" data-lang="en" lang="en" hreflang="en"><span>English</span></a
+        ><a href="/" data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN"><span>简体中文</span></a
+        ><a href="/zh-tw/" class="chosen" data-lang="zh-TW" lang="zh-TW" hreflang="zh-TW" aria-current="page"
+          ><span>繁體中文</span><svg class="ic" aria-hidden="true"><use href="#icon-check" /></svg></a
+        ><a href="/es/" data-lang="es" lang="es" hreflang="es"><span>Español</span></a
+        ><a href="/pt-br/" data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR"><span>Português (BR)</span></a
+        ><a href="/ru/" data-lang="ru" lang="ru" hreflang="ru"><span>Русский</span></a>
+      </div>
+      <p>切換僅影響本頁面。電視端語言以安裝版本和系統設定為準。</p>
+    </template>
+    <template id="panel-chooser" data-title="幫我選版本">
+      <form id="finder">
+        <fieldset class="field" data-group="kind">
+          <legend>安裝方式</legend>
+          <div class="group">
+            <label><input type="radio" name="kind" value="new" checked /><span>首次安裝</span></label
+            ><label><input type="radio" name="kind" value="existing" /><span>覆蓋升級</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="field" data-group="os">
+          <legend>電視的 Android 版本</legend>
+          <div class="group">
+            <label><input type="radio" name="os" value="5" checked /><span>5.0+</span></label
+            ><label><input type="radio" name="os" value="4" /><span>4.x</span></label
+            ><label><input type="radio" name="os" value="old" /><span>低於 4.0</span></label
+            ><label><input type="radio" name="os" value="?" /><span>不清楚</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="field" data-group="use">
+          <legend>使用情況</legend>
+          <div class="group">
+            <label><input type="radio" name="use" value="normal" checked /><span>日常使用</span></label
+            ><label><input type="radio" name="use" value="limited" /><span>不能更換預設桌面</span></label
+            ><label><input type="radio" name="use" value="low" /><span>記憶體較小</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="field" data-group="same">
+          <legend>當前使用的版別</legend>
+          <div class="group">
+            <label><input type="radio" name="same" value="0" checked /><span>標準版</span></label
+            ><label><input type="radio" name="same" value="1" /><span>守護版</span></label
+            ><label><input type="radio" name="same" value="2" /><span>輕量版</span></label
+            ><label><input type="radio" name="same" value="?" /><span>不清楚</span></label>
+          </div>
+        </fieldset>
+        <div class="result" aria-live="polite">
+          <div data-pick="0">
+            <h3>
+              <svg class="ic" aria-hidden="true"><use href="#icon-tv" /></svg>建議選擇 · 標準版
+            </h3>
+            <p>
+              Android 5.0+ ·
+              <span class="new">適合大多數電視和電視盒。系統允許時，可將 HaloTV 設為預設桌面。</span
+              ><span class="up">升級請選已安裝的版別。</span>
+            </p>
+            <button type="button" data-act="tv-standard" class="btn primary">
+              <svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>選擇下載
+            </button>
+          </div>
+          <div data-pick="1">
+            <h3>
+              <svg class="ic" aria-hidden="true"><use href="#icon-guard" /></svg>建議選擇 · 守護版
+            </h3>
+            <p>
+              Android 5.0+ ·
+              <span class="new">系統限制更換預設桌面時可嘗試。通過桌面守護運行，不註冊為系統 HOME。</span
+              ><span class="up">升級請選已安裝的版別。</span>
+            </p>
+            <button type="button" data-act="tv-guard" class="btn primary">
+              <svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>選擇下載
+            </button>
+          </div>
+          <div data-pick="2">
+            <h3>
+              <svg class="ic" aria-hidden="true"><use href="#icon-lite" /></svg>建議選擇 · 輕量版
+            </h3>
+            <p>
+              Android 4.0+ ·
+              <span class="new">適合舊電視或低配置電視盒。不支援影片桌布，影片螢幕保護僅支援本地檔案。</span
+              ><span class="up">升級請選已安裝的版別。</span>
+            </p>
+            <button type="button" data-act="tv-lite" class="btn primary">
+              <svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>選擇下載
+            </button>
+          </div>
+          <p data-pick="where">在 HaloTV 控制中心查看版別，也可從「軟體更新」里檢查更新。請勿跨版別覆蓋。</p>
+          <p data-pick="unsup">這款系統低於最低要求。HaloTV 電視版需要 Android 4.0 或更高版本。</p>
+          <p data-pick="verify">請先在電視「設定 → 關於本機」里查看 Android 版本，再回來選擇。</p>
+        </div>
+        <button type="button" data-act="devices" class="textlink">
+          裝置相容性<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+        </button>
+      </form>
+    </template>
+    <template id="panel-devices" data-title="裝置相容性">
+      <p>請先確認電視允許安裝 Android APK。能否設為預設桌面取決於電視韌體。</p>
+      <div class="device"><strong>標準版</strong><span>Android 5.0+</span></div>
+      <div class="device"><strong>守護版</strong><span>Android 5.0+</span></div>
+      <div class="device"><strong>輕量版</strong><span>Android 4.0+</span></div>
+      <p class="device-note">若不想開啟偵錯，可先試試 USB 安裝。</p>
+      <button type="button" data-act="chooser" class="btn primary">幫我選版本</button>
+      <button type="button" data-act="feedback" class="textlink">
+        回報相容性問題<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+      </button>
+    </template>
+    <template id="panel-mirrors" data-title="雲端下載">
+      <p>請確認雲端硬碟中的版本與版別。</p>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >夸克雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="複製分享內容 · 夸克雲端"
+            title="複製分享內容 · 夸克雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >百度雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="複製連結 · 百度雲端"
+            title="複製連結 · 百度雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >迅雷雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="複製連結 · 迅雷雲端"
+            title="複製連結 · 迅雷雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC 雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="複製連結 · UC 雲端"
+            title="複製連結 · UC 雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+    </template>
+    <template id="panel-checks" data-title="SHA-256">
+      <h4>HaloTV-5.4-standard.apk</h4>
+      <code>e1baa73fef30c70a7551a0313d7edc3a6d59dc36efb864e8bfeaeb544aa2c4a8</code>
+      <h4>HaloTV-5.4-guard.apk</h4>
+      <code>04c32b804ca81678f780620e6c846dfc0cf7a8e4850081c740730e46c3c9323e</code>
+      <h4>HaloTV-5.4-lite.apk</h4>
+      <code>0becb518ad5d7032c4f286bb771ec6a4549c04c506cf78b2742de5f2a06a51c5</code
+      ><a href="/updates/SHA256SUMS-5.4.txt" class="ext" target="_blank" rel="noopener noreferrer"
+        >SHA256SUMS-5.4.txt <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg
+      ></a>
+    </template>
+    <template id="panel-feedback" data-title="問題回饋">
+      <p>回饋時請附型號、韌體、Android 版本、HaloTV 版別和復現步驟。請遮蓋賬號、IP 和配對碼。</p>
+      <div class="lineLinks">
+        <a href="/feedback/" class="ext" target="_blank" rel="noopener noreferrer"
+          >問題回饋 · 中文 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+        ><a
+          href="https://github.com/Null9797/halo-tv/issues"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub Issues <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg
+        ></a>
+      </div>
+    </template>
+    <template id="panel-license" data-title="源碼與許可">
+      <p>
+        個人與家庭免費使用。 基於 Aerial 二次開發，沿用部分的 MIT 與第三方許可保留。HaloTV
+        新增內容適用單獨許可，商業使用與再分發請查閱許可範圍。
+      </p>
+      <div class="lineLinks">
+        <a
+          href="https://github.com/Null9797/halo-tv/blob/main/LICENSE-SCOPE.md"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >LICENSE-SCOPE.md <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+        ><a
+          href="https://github.com/Null9797/halo-tv/blob/main/LICENSE-HaloTV.md"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >LICENSE-HaloTV.md <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+        ><a
+          href="https://github.com/pengchujin/aerial-tv"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Aerial <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+        ><a
+          href="https://halo-tv.pages.dev/updates/HaloTV-5.4-source.zip"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >完整原始碼 · 5.4 ZIP <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg
+        ></a>
+      </div>
+    </template>
+    <template id="panel-release" data-title="HaloTV 5.4 · 元旦特別版">
+      <img
+        src="/images/global/train.webp"
+        alt="開往 2027 的第一班車"
+        loading="lazy"
+        width="1280"
+        height="720"
+      />
+      <p>
+        新增「開往 2027 的第一班車」。在底欄左右切換應用，停一停就能看到煙花。新裝預設使用，從 5.3
+        升級保留原桌布。
+      </p>
+      <p>無需打開影片桌布。輕量版和資源受限裝置使用短動畫，輕量版在 Android 4.3 以下顯示靜態畫面。</p>
+      <p>
+        升級請選已安裝的版別。 從 4.x 升級時可能切換為神奇 App 效果。影片桌布沿用 5.0 的畫質選擇，沒有獨立的
+        4K 開關。
+      </p>
+      <div class="lineLinks">
+        <a href="/help/release-5.4.html" class="ext" target="_blank" rel="noopener noreferrer"
+          >更新說明 · 中文 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+        ><a
+          href="https://github.com/Null9797/halo-tv/releases/tag/v5.4-halo"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub Releases <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg
+        ></a>
+      </div>
+    </template>
+    <template id="panel-tv-standard" data-title="標準版 5.4">
+      <p>Android 5.0+ · 升級請選已安裝的版別。</p>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >夸克雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="複製分享內容 · 夸克雲端"
+            title="複製分享內容 · 夸克雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >百度雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="複製連結 · 百度雲端"
+            title="複製連結 · 百度雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >迅雷雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="複製連結 · 迅雷雲端"
+            title="複製連結 · 迅雷雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC 雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="複製連結 · UC 雲端"
+            title="複製連結 · UC 雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg>
+        <div><b>官網直鏈</b><small>HaloTV电视桌面-5.4-标准版.apk</small></div>
+        <a
+          href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E6%A0%87%E5%87%86%E7%89%88.apk"
+          class="btn primary"
+          download="HaloTV电视桌面-5.4-标准版.apk"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+        >
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-github" /></svg>
+        <div><b>GitHub</b><small>HaloTV-5.4-standard.apk</small></div>
+        <a
+          href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk"
+          class="btn primary"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+        >
+      </div>
+      <details>
+        <summary>SHA-256<span>+</span></summary>
+        <code>e1baa73fef30c70a7551a0313d7edc3a6d59dc36efb864e8bfeaeb544aa2c4a8</code>
+      </details>
+      <small>請確認雲端硬碟中的版本與版別。</small>
+    </template>
+    <template id="panel-tv-guard" data-title="守護版 5.4">
+      <p>Android 5.0+ · 升級請選已安裝的版別。</p>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >夸克雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="複製分享內容 · 夸克雲端"
+            title="複製分享內容 · 夸克雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >百度雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="複製連結 · 百度雲端"
+            title="複製連結 · 百度雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >迅雷雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="複製連結 · 迅雷雲端"
+            title="複製連結 · 迅雷雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC 雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="複製連結 · UC 雲端"
+            title="複製連結 · UC 雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg>
+        <div><b>官網直鏈</b><small>HaloTV电视桌面-5.4-守护版.apk</small></div>
+        <a
+          href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E5%AE%88%E6%8A%A4%E7%89%88.apk"
+          class="btn primary"
+          download="HaloTV电视桌面-5.4-守护版.apk"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+        >
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-github" /></svg>
+        <div><b>GitHub</b><small>HaloTV-5.4-guard.apk</small></div>
+        <a
+          href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-guard.apk"
+          class="btn primary"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+        >
+      </div>
+      <details>
+        <summary>SHA-256<span>+</span></summary>
+        <code>04c32b804ca81678f780620e6c846dfc0cf7a8e4850081c740730e46c3c9323e</code>
+      </details>
+      <small>請確認雲端硬碟中的版本與版別。</small>
+    </template>
+    <template id="panel-tv-lite" data-title="輕量版 5.4">
+      <p>Android 4.0+ · 升級請選已安裝的版別。</p>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >夸克雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="複製分享內容 · 夸克雲端"
+            title="複製分享內容 · 夸克雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >百度雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="複製連結 · 百度雲端"
+            title="複製連結 · 百度雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >迅雷雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="複製連結 · 迅雷雲端"
+            title="複製連結 · 迅雷雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC 雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="複製連結 · UC 雲端"
+            title="複製連結 · UC 雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg>
+        <div><b>官網直鏈</b><small>HaloTV电视桌面-5.4-轻量版.apk</small></div>
+        <a
+          href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E8%BD%BB%E9%87%8F%E7%89%88.apk"
+          class="btn primary"
+          download="HaloTV电视桌面-5.4-轻量版.apk"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+        >
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-github" /></svg>
+        <div><b>GitHub</b><small>HaloTV-5.4-lite.apk</small></div>
+        <a
+          href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-lite.apk"
+          class="btn primary"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+        >
+      </div>
+      <details>
+        <summary>SHA-256<span>+</span></summary>
+        <code>0becb518ad5d7032c4f286bb771ec6a4549c04c506cf78b2742de5f2a06a51c5</code>
+      </details>
+      <small>請確認雲端硬碟中的版本與版別。</small>
+    </template>
+    <template id="panel-assistant-android" data-title="Android 3.0">
+      <p>Android 8.0+</p>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >夸克雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="複製分享內容 · 夸克雲端"
+            title="複製分享內容 · 夸克雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >百度雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="複製連結 · 百度雲端"
+            title="複製連結 · 百度雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >迅雷雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="複製連結 · 迅雷雲端"
+            title="複製連結 · 迅雷雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC 雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="複製連結 · UC 雲端"
+            title="複製連結 · UC 雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg>
+        <div><b>官網直鏈</b><small>HaloTV手机助手安卓版-3.0.apk</small></div>
+        <a
+          href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8B%E5%AE%89%E5%8D%93%E7%89%88-3.0.apk"
+          class="btn primary"
+          download="HaloTV手机助手安卓版-3.0.apk"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+        >
+      </div>
+      <small>請確認雲端硬碟中的版本與版別。</small>
+    </template>
+    <template id="panel-assistant-ios" data-title="iOS 2.0">
+      <p>iOS 16.0+ · IPA 需自行簽名安裝</p>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >夸克雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="複製分享內容 · 夸克雲端"
+            title="複製分享內容 · 夸克雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >百度雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="複製連結 · 百度雲端"
+            title="複製連結 · 百度雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >迅雷雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="複製連結 · 迅雷雲端"
+            title="複製連結 · 迅雷雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC 雲端 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="複製連結 · UC 雲端"
+            title="複製連結 · UC 雲端"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg>
+        <div><b>官網直鏈</b><small>HaloTV手机助手iOS版-2.0（需自签安装）.ipa</small></div>
+        <a
+          href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8BiOS%E7%89%88-2.0%EF%BC%88%E9%9C%80%E8%87%AA%E7%AD%BE%E5%AE%89%E8%A3%85%EF%BC%89.ipa"
+          class="btn primary"
+          download="HaloTV手机助手iOS版-2.0（需自签安装）.ipa"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>下載</a
+        >
+      </div>
+      <small>請確認雲端硬碟中的版本與版別。</small>
+    </template>
+  </body>
+</html>
