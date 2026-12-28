@@ -1,9 +1,9 @@
 <div align="center">
   <img src="../website/images/brand/halotv.png" width="112" height="112" alt="HaloTV logo">
   <h1>HaloTV</h1>
-  <p><strong>Your TV, your home screen.</strong></p>
+  <p><strong>Your TV, Reimagined.</strong></p>
   <p>Free for personal use · Launcher for Android TV · 5.4 New Year Edition</p>
-  <p><a href="https://halo-tv.pages.dev/">Official website</a> · <a href="#quark-drive-downloads">Quark Drive</a> · <a href="#download-and-install">Download and install</a> · <a href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-source.zip">Full source ZIP</a> · <a href="README.md">Documentation (Chinese)</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="../README.md">简体中文</a></p>
+  <p><a href="https://halo-tv.pages.dev/en/">Official website</a> · <a href="#quark-drive-downloads">Quark Drive</a> · <a href="#download-and-install">Download and install</a> · <a href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-source.zip">Full source ZIP</a> · <a href="README.md">Documentation (Chinese)</a> · <a href="https://github.com/Null9797/halo-tv/issues">Issues</a> · <a href="README.zh-CN.md">简体中文</a></p>
 </div>
 
 [![HaloTV 5.0 on a TV showing Magic App wallpaper, clock, compact weather and app row](../website/images/5.0/home.webp)](../website/images/5.0/home.webp)
@@ -95,6 +95,10 @@ The first train of 2027 pulls out of the tunnel when you return Home. Pause on a
 ### Report a problem or suggest a feature
 
 Search [existing GitHub Issues](https://github.com/Null9797/halo-tv/issues) first. Then use the [bug report](https://github.com/Null9797/halo-tv/issues/new?template=bug_report.yml) or [feature request](https://github.com/Null9797/halo-tv/issues/new?template=feature_request.yml) form. For a bug, include your TV model, Android version, HaloTV version, edition (Standard, Guard, or Lite), and the steps to reproduce it. Issues are public, so redact QR codes, IP addresses, account details, and personal information from screenshots and logs.
+
+## HaloTV 6.0 preview
+
+[Watch the 60-second preview](https://halo-tv.pages.dev/en/#watch-preview). HaloTV 6.0 is still in development. The stable release is 5.4.
 
 ## Licensing and credits
 

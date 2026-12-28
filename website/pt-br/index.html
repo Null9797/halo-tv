@@ -1,0 +1,1652 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#05070e" />
+    <title>HaloTV 5.4 · Sua TV, do seu jeito.</title>
+    <meta
+      name="description"
+      content="Uma tela inicial leve e personalizável para TVs e aparelhos TV Box com Android. Grátis para uso pessoal e familiar. Personalize a tela inicial, o Dock, os papéis de parede e o protetor de tela."
+    />
+    <link rel="canonical" href="https://halo-tv.pages.dev/pt-br/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://halo-tv.pages.dev/" />
+    <link rel="alternate" hreflang="en" href="https://halo-tv.pages.dev/en/" />
+    <link rel="alternate" hreflang="ru" href="https://halo-tv.pages.dev/ru/" />
+    <link rel="alternate" hreflang="es" href="https://halo-tv.pages.dev/es/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://halo-tv.pages.dev/pt-br/" />
+    <link rel="alternate" hreflang="zh-TW" href="https://halo-tv.pages.dev/zh-tw/" />
+    <link rel="alternate" hreflang="x-default" href="https://halo-tv.pages.dev/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://halo-tv.pages.dev/pt-br/" />
+    <meta property="og:title" content="HaloTV 5.4 · Sua TV, do seu jeito." />
+    <meta
+      property="og:description"
+      content="Uma tela inicial leve e personalizável para TVs e aparelhos TV Box com Android. Grátis para uso pessoal e familiar. Personalize a tela inicial, o Dock, os papéis de parede e o protetor de tela."
+    />
+    <meta property="og:image" content="https://halo-tv.pages.dev/images/global/social.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/images/brand/halotv.png" />
+    <link rel="stylesheet" href="/global.css?v=54i1" />
+    <script defer src="/global.js?v=54i1"></script>
+  </head>
+  <body id="site">
+    <svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" /></symbol>
+      <symbol id="icon-external" viewBox="0 0 24 24">
+        <path
+          d="M13 5h6v6m0-6-8 8M19 13.5v4A1.5 1.5 0 0 1 17.5 19h-11A1.5 1.5 0 0 1 5 17.5v-11A1.5 1.5 0 0 1 6.5 5h4"
+        />
+      </symbol>
+      <symbol id="icon-download" viewBox="0 0 24 24">
+        <path d="M12 3.5v11m-4-4 4 4 4-4m-10.5 5v3a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-3" />
+      </symbol>
+      <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5m-5.5 5.5L12 5l5.5 5.5" /></symbol>
+      <symbol id="icon-cloud" viewBox="0 0 24 24">
+        <path d="M7 19H6a5 5 0 0 1-.5-10A7 7 0 0 1 19 10a4.5 4.5 0 0 1 0 9h-2M12 12v9m-3-3 3 3 3-3" />
+      </symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24">
+        <rect x="5" y="2" width="14" height="20" rx="3" />
+        <path d="M11 19h2" />
+      </symbol>
+      <symbol id="icon-tv" viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="14" rx="2" />
+        <path d="M8 21h8" />
+      </symbol>
+      <symbol id="icon-guard" viewBox="0 0 24 24">
+        <path d="M12 2q4 3 9 3 0 13-9 17Q3 18 3 5q5 0 9-3ZM8 12l3 3 5-6" />
+      </symbol>
+      <symbol id="icon-lite" viewBox="0 0 24 24">
+        <path d="M4 20 15 9M7 17A6 6 0 0 1 5 9q4-5 16-6-1 17-12 15m1-4h4" />
+      </symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24">
+        <path d="M7 4 20 12 7 20Z" fill="currentColor" stroke-width="1" />
+      </symbol>
+      <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M8 6v12m8-12v12" stroke-width="4" /></symbol>
+      <symbol id="icon-copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="12" height="13" rx="2" />
+        <path d="M15 5V4q0-1-2-1H5q-2 0-2 2v10q0 1 2 1" />
+      </symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" /></symbol>
+      <symbol id="icon-next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6" /></symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 0A12 12 0 0 0 8.2 23.38c.6.1.82-.26.82-.58v-2.22c-3.34.72-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.82 1.31 3.5 1 .1-.78.41-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.96 0-1.31.47-2.39 1.24-3.23-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0C17.3 4.62 18.3 4.94 18.3 4.94c.66 1.66.25 2.88.12 3.18.78.84 1.24 1.92 1.24 3.23 0 4.63-2.81 5.65-5.48 5.95.43.37.82 1.1.82 2.23v3.27c0 .32.21.69.82.58A12 12 0 0 0 12 0Z"
+        />
+      </symbol>
+      <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5" /></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" /></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" /></symbol>
+      <symbol id="icon-world" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9.5" />
+        <ellipse cx="12" cy="12" rx="4" ry="9.5" />
+        <path d="M3 12h18" />
+      </symbol>
+      <symbol id="icon-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="icon-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6" /></symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24">
+        <path d="M12 6v14C10 17 6 17 2 18V5q6-2 10 1 4-3 10-1v13q-6-2-10 2" />
+      </symbol>
+      <symbol id="icon-star" viewBox="0 0 24 24">
+        <path d="m12 1 2.8 8 8 3-8 3-2.8 8-2.8-8-8-3 8-3Z" />
+      </symbol>
+    </svg>
+    <div id="top"></div>
+    <a class="skip" href="#content">Ir para o conteúdo</a>
+    <div id="root">
+      <header id="bar">
+        <div class="wrap nav">
+          <a href="#top" class="brand"
+            ><img
+              class="logo"
+              width="36"
+              height="36"
+              src="/images/showcase/redesign-logo.webp"
+              alt=""
+            />HaloTV</a
+          >
+          <nav id="links">
+            <a href="#download">Para TV</a>
+            <a href="#phone">App móvel</a>
+            <a href="#showcase">Galeria</a>
+            <a href="#install">Instalação</a>
+            <a href="#vision" class="upcoming">Prévia 6.0</a>
+          </nav>
+          <div class="tools">
+            <button
+              type="button"
+              data-act="languages"
+              class="language"
+              aria-label="Idioma da página"
+              title="Idioma da página"
+            >
+              <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg><span>Português (BR)</span
+              ><svg class="ic" aria-hidden="true"><use href="#icon-down" /></svg>
+            </button>
+            <a
+              href="https://github.com/Null9797/halo-tv/blob/main/docs/README.pt-BR.md"
+              class="repoLink"
+              aria-label="GitHub"
+              ><svg class="ic" aria-hidden="true"><use href="#icon-github" /></svg><span>GitHub</span></a
+            >
+            <button
+              class="navMore"
+              type="button"
+              data-act="menu"
+              aria-expanded="false"
+              aria-controls="links"
+              aria-label="Menu"
+            >
+              <svg class="ic" aria-hidden="true"><use href="#icon-menu" /></svg>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main id="content">
+        <section class="hero wrap" id="features">
+          <div class="pitch">
+            <button type="button" data-act="release" class="version">
+              <i class="pulse"></i>HaloTV 5.4 <span>·</span> Edição de Ano Novo<svg
+                class="ic"
+                aria-hidden="true"
+              >
+                <use href="#icon-chevron-right" />
+              </svg>
+            </button>
+            <h1>Sua TV,<br /><span>do seu jeito.</span></h1>
+            <div class="intro">
+              Uma tela inicial leve e personalizável para TVs e aparelhos TV Box com Android.<br />Grátis para
+              uso pessoal e familiar.
+            </div>
+            <div class="actions">
+              <a href="#download" class="btn primary"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Baixar APK</a
+              ><button type="button" data-act="chooser" class="btn soft">
+                Qual devo usar?<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+              </button>
+            </div>
+          </div>
+          <div class="cinema">
+            <div class="sky"></div>
+            <div class="rim"></div>
+            <div class="display">
+              <video
+                id="focus"
+                poster="/images/orbit/start.webp"
+                src="/images/orbit/focus.mp4"
+                width="1280"
+                height="720"
+                preload="none"
+                muted
+                playsinline
+                loop
+                aria-label="O fundo acompanha a seleção"
+              ></video>
+              <a
+                href="/images/orbit/focus.mp4"
+                class="expand"
+                data-film="focus"
+                data-label="O fundo acompanha a seleção"
+                aria-label="Ampliar"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-expand" /></svg
+              ></a>
+            </div>
+            <div class="player">
+              <button
+                class="round tiny"
+                type="button"
+                data-act="toggle"
+                data-play="Reproduzir"
+                data-pause="Pausar"
+                aria-label="Reproduzir"
+              >
+                <svg class="ic" aria-hidden="true"><use href="#icon-play" /></svg>
+              </button>
+              <div class="dots">
+                <button
+                  type="button"
+                  data-act="seek:0"
+                  class="on"
+                  aria-label="Tela inicial 1"
+                  title="Tela inicial 1"
+                >
+                  <span></span></button
+                ><button type="button" data-act="seek:1" aria-label="Tela inicial 2" title="Tela inicial 2">
+                  <span></span></button
+                ><button type="button" data-act="seek:2" aria-label="Tela inicial 3" title="Tela inicial 3">
+                  <span></span></button
+                ><button type="button" data-act="seek:3" aria-label="Tela inicial 4" title="Tela inicial 4">
+                  <span></span></button
+                ><button type="button" data-act="seek:4" aria-label="Tela inicial 5" title="Tela inicial 5">
+                  <span></span></button
+                ><button type="button" data-act="seek:5" aria-label="Tela inicial 6" title="Tela inicial 6">
+                  <span></span>
+                </button>
+              </div>
+              <a href="/images/5.0/tour.mp4" class="weather" data-film="tour" data-label="Efeitos do clima"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-play" /></svg>Efeitos do clima</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <section id="download" class="block wrap">
+          <div class="sectionTitle">
+            <div>
+              <div class="eyebrow">HaloTV 5.4</div>
+              <h2>Escolha sua edição.</h2>
+            </div>
+            <button type="button" data-act="chooser" class="textlink">
+              Qual devo usar?<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+            </button>
+          </div>
+          <div class="editions">
+            <article class="edition e0">
+              <div class="eIcon">
+                <svg class="ic" aria-hidden="true"><use href="#icon-tv" /></svg><small>Recomendada</small>
+              </div>
+              <h3>Padrão</h3>
+              <span class="bits">Android 5.0+ &nbsp; · &nbsp; 6.39 MiB</span>
+              <p>Para a maioria dos aparelhos. Defina o HaloTV como tela inicial se o sistema permitir.</p>
+              <div class="edge">
+                <a
+                  href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk"
+                  class="btn primary"
+                  ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>GitHub APK</a
+                ><a
+                  href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E6%A0%87%E5%87%86%E7%89%88.apk"
+                  class="quiet"
+                  download="HaloTV电视桌面-5.4-标准版.apk"
+                  >Site oficial<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg
+                ></a>
+              </div>
+            </article>
+            <article class="edition e1">
+              <div class="eIcon">
+                <svg class="ic" aria-hidden="true"><use href="#icon-guard" /></svg>
+              </div>
+              <h3>Guard</h3>
+              <span class="bits">Android 5.0+ &nbsp; · &nbsp; 6.39 MiB</span>
+              <p>Para TVs com restrições. Usa o serviço Guard e não se registra como app HOME.</p>
+              <div class="edge">
+                <a
+                  href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-guard.apk"
+                  class="btn soft"
+                  ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>GitHub APK</a
+                ><a
+                  href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E5%AE%88%E6%8A%A4%E7%89%88.apk"
+                  class="quiet"
+                  download="HaloTV电视桌面-5.4-守护版.apk"
+                  >Site oficial<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg
+                ></a>
+              </div>
+            </article>
+            <article class="edition e2">
+              <div class="eIcon">
+                <svg class="ic" aria-hidden="true"><use href="#icon-lite" /></svg>
+              </div>
+              <h3>Lite</h3>
+              <span class="bits">Android 4.0+ &nbsp; · &nbsp; 3.06 MiB</span>
+              <p>
+                Para aparelhos antigos ou com pouca memória. Sem papel de parede em vídeo. Protetor de tela só
+                com vídeos locais.
+              </p>
+              <div class="edge">
+                <a
+                  href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-lite.apk"
+                  class="btn soft"
+                  ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>GitHub APK</a
+                ><a
+                  href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E8%BD%BB%E9%87%8F%E7%89%88.apk"
+                  class="quiet"
+                  download="HaloTV电视桌面-5.4-轻量版.apk"
+                  >Site oficial<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg
+                ></a>
+              </div>
+            </article>
+          </div>
+          <div class="under">
+            <span>Ao atualizar, mantenha sua edição.</span>
+            <div>
+              <button type="button" data-act="release">Novidades</button
+              ><a href="https://halo-tv.pages.dev/updates/HaloTV-5.4-source.zip">Código-fonte ZIP</a
+              ><button type="button" data-act="checks">SHA-256</button
+              ><button type="button" data-act="devices">Compatibilidade</button
+              ><button type="button" data-act="mirrors">Outras opções</button>
+            </div>
+          </div>
+        </section>
+        <section class="block wrap" id="showcase">
+          <div class="sectionTitle">
+            <div>
+              <div class="eyebrow">Galeria</div>
+              <h2>Veja de perto.</h2>
+            </div>
+            <a href="/images/5.0/tour.mp4" class="textlink" data-film="tour" data-label="Efeitos do clima"
+              ><svg class="ic" aria-hidden="true"><use href="#icon-play" /></svg>Efeitos do clima</a
+            >
+          </div>
+          <div id="show" class="show">
+            <div class="stage">
+              <button type="button" data-act="scene" class="imageBtn" aria-label="Ampliar" title="Ampliar">
+                <img
+                  src="/images/global/train.webp"
+                  alt="Primeiro trem para 2027"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /><svg class="ic" aria-hidden="true"><use href="#icon-expand" /></svg></button
+              ><button
+                type="button"
+                data-act="prev"
+                class="arrow prev"
+                aria-label="Anterior"
+                title="Anterior"
+              >
+                <svg class="ic" aria-hidden="true"><use href="#icon-left" /></svg></button
+              ><button type="button" data-act="next" class="arrow next" aria-label="Próxima" title="Próxima">
+                <svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+              </button>
+            </div>
+            <div class="strip" aria-live="polite">
+              <h3>Primeiro trem para 2027</h3>
+              <span>01 &nbsp;/&nbsp; 14</span>
+            </div>
+            <div class="rail">
+              <button
+                type="button"
+                data-act="slide:0"
+                class="selected"
+                aria-label="Primeiro trem para 2027"
+                title="Primeiro trem para 2027"
+              >
+                <img
+                  src="/images/global/train.webp"
+                  alt="Primeiro trem para 2027"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:1" aria-label="Tela inicial" title="Tela inicial">
+                <img
+                  src="/images/5.0/home.webp"
+                  alt="Tela inicial"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button
+                type="button"
+                data-act="slide:2"
+                aria-label="Central de controle"
+                title="Central de controle"
+              >
+                <img
+                  src="/images/5.0/control.webp"
+                  alt="Central de controle"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button
+                type="button"
+                data-act="slide:3"
+                aria-label="Dock com duas fileiras"
+                title="Dock com duas fileiras"
+              >
+                <img
+                  src="/images/5.0/double.webp"
+                  alt="Dock com duas fileiras"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button
+                type="button"
+                data-act="slide:4"
+                aria-label="Fundos e protetores"
+                title="Fundos e protetores"
+              >
+                <img
+                  src="/images/5.0/wallpaper.webp"
+                  alt="Fundos e protetores"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:5" aria-label="Modo infantil" title="Modo infantil">
+                <img
+                  src="/images/5.0/family.webp"
+                  alt="Modo infantil"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:6" aria-label="Relógio flip" title="Relógio flip">
+                <img
+                  src="/images/5.0/clock.webp"
+                  alt="Relógio flip"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button
+                type="button"
+                data-act="slide:7"
+                aria-label="Efeitos do clima"
+                title="Efeitos do clima"
+              >
+                <img
+                  src="/images/5.0/snow.webp"
+                  alt="Efeitos do clima"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:8" aria-label="Editar atalhos" title="Editar atalhos">
+                <img
+                  src="/images/5.0/editor.webp"
+                  alt="Editar atalhos"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:9" aria-label="Mapear botões" title="Mapear botões">
+                <img
+                  src="/images/5.0/mapping.webp"
+                  alt="Mapear botões"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button
+                type="button"
+                data-act="slide:10"
+                aria-label="Ajustes de início"
+                title="Ajustes de início"
+              >
+                <img
+                  src="/images/5.0/settings.webp"
+                  alt="Ajustes de início"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button
+                type="button"
+                data-act="slide:11"
+                aria-label="Ícones quadrados"
+                title="Ícones quadrados"
+              >
+                <img
+                  src="/images/5.0/square.webp"
+                  alt="Ícones quadrados"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:12" aria-label="Ícones redondos" title="Ícones redondos">
+                <img
+                  src="/images/5.0/circle.webp"
+                  alt="Ícones redondos"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                /></button
+              ><button type="button" data-act="slide:13" aria-label="Céu ensolarado" title="Céu ensolarado">
+                <img
+                  src="/images/5.0/sun.webp"
+                  alt="Céu ensolarado"
+                  loading="lazy"
+                  width="1280"
+                  height="720"
+                />
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="wrap block" id="phone">
+          <div class="companion">
+            <div class="phones">
+              <div><img loading="lazy" src="/images/5.0/dock.webp" alt="" /></div>
+              <div><img loading="lazy" src="/images/5.0/phone.webp" alt="" /></div>
+            </div>
+            <div class="phText">
+              <div class="eyebrow">HaloTV · Assistente móvel</div>
+              <h2>Configure a TV pelo celular.</h2>
+              <p>
+                Ligue os dois à mesma rede doméstica. Busque a TV ou leia o código para gerenciar apps, papéis
+                de parede e modo infantil.
+              </p>
+              <div class="actions">
+                <a
+                  href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8B%E5%AE%89%E5%8D%93%E7%89%88-3.0.apk"
+                  class="btn soft"
+                  download="HaloTV手机助手安卓版-3.0.apk"
+                  ><svg class="ic" aria-hidden="true"><use href="#icon-phone" /></svg>Android 3.0</a
+                ><a
+                  href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8BiOS%E7%89%88-2.0%EF%BC%88%E9%9C%80%E8%87%AA%E7%AD%BE%E5%AE%89%E8%A3%85%EF%BC%89.ipa"
+                  class="btn soft"
+                  download="HaloTV手机助手iOS版-2.0（需自签安装）.ipa"
+                  ><svg class="ic" aria-hidden="true"><use href="#icon-phone" /></svg>iOS 2.0</a
+                >
+              </div>
+              <small>Android 8.0+ · iOS 16.0+ &nbsp; Assine o IPA antes de instalar</small
+              ><a href="/assistant/" class="textlink"
+                >Guia, código e verificação<svg class="ic" aria-hidden="true">
+                  <use href="#icon-chevron-right" /></svg
+              ></a>
+            </div>
+          </div>
+        </section>
+        <section class="wrap block help" id="install">
+          <div>
+            <div class="eyebrow">Instalação e ajuda</div>
+            <h2>Como instalar?</h2>
+            <div class="guides">
+              <button type="button" data-act="devices" class="textlink">
+                Compatibilidade<svg class="ic" aria-hidden="true">
+                  <use href="#icon-chevron-right" />
+                </svg></button
+              ><a
+                href="https://github.com/Null9797/halo-tv/blob/main/INSTALL.md"
+                class="ext"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Guia completo · 中文
+                <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+              ><button type="button" data-act="feedback" class="textlink">
+                Relatar problema<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+              </button>
+            </div>
+            <p class="installed">Já instalou? Procure atualizações na central de controle.</p>
+          </div>
+          <div>
+            <details id="q-physical">
+              <summary>Instalar por USB<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  Copie o APK da TV para um pen drive. Conecte à TV, abra o APK no gerenciador de arquivos e
+                  confirme. Abra o HaloTV na lista de apps.
+                </p>
+              </div>
+            </details>
+            <details id="q-mobile">
+              <summary>Instalar pelo celular<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  Na mesma rede, se houver depuração de rede, encontre e confira a TV. Autorize na televisão,
+                  escolha a edição e desative a depuração ao terminar.
+                </p>
+                <a href="#phone" class="textlink"
+                  >App móvel<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="q-ai">
+              <summary>Com assistente de IA no PC<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  Use sua TV e computador confiável. Copie para o assistente com ADB. Insira dados de
+                  pareamento apenas localmente.
+                </p>
+                <blockquote id="prompt">
+                  Confira TV, Android e edição. Mostre a origem e o hash do APK estável oficial do HaloTV.
+                  Aguarde minha aprovação. Preserve os dados, apps, início e permissões. Desconecte e lembre
+                  de desativar a depuração.
+                </blockquote>
+                <button type="button" data-act="copy:prompt" class="textlink">
+                  <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>Copiar instrução</button
+                ><a href="/help/update-and-setup.html" class="ext" target="_blank" rel="noopener noreferrer"
+                  >Guia completo · 中文 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg
+                ></a>
+              </div>
+            </details>
+            <details id="q-defaultHome">
+              <summary>Como definir a tela inicial?<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  Em Standard ou Lite, confira Apps padrão → Início. Em Guard, use a central de controle. O
+                  firmware pode limitar o botão Início.
+                </p>
+              </div>
+            </details>
+            <details id="q-restore">
+              <summary>Como voltar à tela anterior?<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  Escolha o início anterior nos ajustes e desative o Guard. Teste o botão Início. Depois, se
+                  quiser, desinstale o HaloTV em Aplicativos.
+                </p>
+              </div>
+            </details>
+            <details id="q-videoHelp">
+              <summary>Como usar fundos em vídeo?<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  Desativados por padrão em Standard e Guard. Leia o aviso de 15 segundos em Fundos e
+                  protetores. Se travar, reduza a resolução ou use uma imagem.
+                </p>
+                <p>
+                  A atualização da 4.x pode ativar o Magic App. A qualidade segue a 5.0, sem opção 4K
+                  separada.
+                </p>
+              </div>
+            </details>
+            <details id="q-trust">
+              <summary>Permissões e privacidade<span aria-hidden="true">+</span></summary>
+              <div>
+                <p>
+                  Conceda só o necessário. Guard pode exigir acessibilidade e a instalação pelo celular,
+                  depuração de rede. Use rede confiável e desligue a depuração depois. Clima e fundos online
+                  usam internet.
+                </p>
+              </div>
+            </details>
+            <details id="q-langs">
+              <summary>Idioma da interface<span aria-hidden="true">+</span></summary>
+              <div><p>Muda apenas o idioma da página. O idioma do app depende da versão e da TV.</p></div>
+            </details>
+          </div>
+        </section>
+        <section id="vision" class="block wrap">
+          <div class="tease">
+            <div>
+              <div class="eyebrow">HaloTV · Prévia 6.0</div>
+              <h2>Um novo olhar para a Android TV.</h2>
+              <p>
+                Fundos interativos, álbum de família e nova central de controle. 6.0 em desenvolvimento.
+                Apenas uma prévia.
+              </p>
+              <a
+                href="/images/global/one-touch.mp4"
+                class="btn light"
+                data-film="vision"
+                data-label="Prévia 6.0"
+                ><svg class="ic" aria-hidden="true"><use href="#icon-play" /></svg>Assistir à prévia · 1:00</a
+              ><small>Texto em chinês</small>
+            </div>
+            <a
+              href="/images/global/one-touch.mp4"
+              class="poster"
+              data-film="vision"
+              data-label="Prévia 6.0"
+              aria-label="Assistir à prévia"
+              ><img src="/images/global/preview.jpg" alt="Prévia 6.0" loading="lazy" width="960" height="720"
+            /></a>
+          </div>
+        </section>
+      </main>
+      <footer class="wrap">
+        <a href="#top" class="brand"
+          ><img
+            class="logo"
+            width="36"
+            height="36"
+            src="/images/showcase/redesign-logo.webp"
+            alt=""
+          />HaloTV</a
+        >
+        <div class="foottools">
+          <button type="button" data-act="license">Código e licença</button
+          ><a
+            href="https://github.com/Null9797/halo-tv/blob/main/FAQ.md"
+            class="ext"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Dúvidas <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><a
+            href="https://github.com/Null9797/halo-tv/issues"
+            class="ext"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Relatar problema <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><a
+            href="https://github.com/Null9797/halo-tv/releases"
+            class="ext"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Versões anteriores <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><a href="#top"
+            >Voltar ao topo<svg class="ic" aria-hidden="true"><use href="#icon-arrow-up" /></svg
+          ></a>
+        </div>
+        <small
+          >Grátis para uso pessoal e familiar. &nbsp; · &nbsp;
+          <a href="https://github.com/pengchujin/aerial-tv">Aerial</a> &nbsp; · &nbsp;
+          <a href="https://github.com/Null9797/halo-tv/blob/main/docs/README.pt-BR.md">GitHub</a></small
+        >
+        <details class="footLang">
+          <summary>Idioma da página<span>+</span></summary>
+          <div class="languageList">
+            <a href="/en/" data-lang="en" lang="en" hreflang="en"><span>English</span></a
+            ><a href="/" data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN"><span>简体中文</span></a
+            ><a href="/zh-tw/" data-lang="zh-TW" lang="zh-TW" hreflang="zh-TW"><span>繁體中文</span></a
+            ><a href="/es/" data-lang="es" lang="es" hreflang="es"><span>Español</span></a
+            ><a
+              href="/pt-br/"
+              class="chosen"
+              data-lang="pt-BR"
+              lang="pt-BR"
+              hreflang="pt-BR"
+              aria-current="page"
+              ><span>Português (BR)</span
+              ><svg class="ic" aria-hidden="true"><use href="#icon-check" /></svg></a
+            ><a href="/ru/" data-lang="ru" lang="ru" hreflang="ru"><span>Русский</span></a>
+          </div>
+          <p>Muda apenas o idioma da página. O idioma do app depende da versão e da TV.</p>
+        </details>
+      </footer>
+    </div>
+    <dialog aria-labelledby="boxlabel">
+      <div class="box">
+        <div class="boxHead">
+          <button type="button" data-act="back" class="round" aria-label="Anterior" title="Anterior">
+            <svg class="ic" aria-hidden="true"><use href="#icon-left" /></svg>
+          </button>
+          <h3 id="boxlabel"></h3>
+          <button type="button" data-act="close" class="round" aria-label="Fechar" title="Fechar">
+            <svg class="ic" aria-hidden="true"><use href="#icon-close" /></svg>
+          </button>
+        </div>
+        <div class="boxBody"></div>
+      </div>
+    </dialog>
+    <div
+      id="toast"
+      role="status"
+      aria-live="polite"
+      data-text="Copiado"
+      data-fallback="Copie manualmente"
+    ></div>
+    <textarea hidden id="disk0">
+我用夸克网盘给你分享了「HaloTV 电视桌面软件」，点击链接或复制整段内容，打开「夸克APP」即可获取。
+/~6e093cYlwa~:/
+链接：https://pan.quark.cn/s/96c264d59e08</textarea
+    >
+    <textarea hidden id="disk1">https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm</textarea>
+    <textarea hidden id="disk2">https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#</textarea>
+    <textarea hidden id="disk3">https://drive.uc.cn/s/169c8d6fe9a84?public=1</textarea>
+    <template id="panel-languages" data-title="Idioma da página">
+      <div class="languageList">
+        <a href="/en/" data-lang="en" lang="en" hreflang="en"><span>English</span></a
+        ><a href="/" data-lang="zh-CN" lang="zh-CN" hreflang="zh-CN"><span>简体中文</span></a
+        ><a href="/zh-tw/" data-lang="zh-TW" lang="zh-TW" hreflang="zh-TW"><span>繁體中文</span></a
+        ><a href="/es/" data-lang="es" lang="es" hreflang="es"><span>Español</span></a
+        ><a href="/pt-br/" class="chosen" data-lang="pt-BR" lang="pt-BR" hreflang="pt-BR" aria-current="page"
+          ><span>Português (BR)</span><svg class="ic" aria-hidden="true"><use href="#icon-check" /></svg></a
+        ><a href="/ru/" data-lang="ru" lang="ru" hreflang="ru"><span>Русский</span></a>
+      </div>
+      <p>Muda apenas o idioma da página. O idioma do app depende da versão e da TV.</p>
+    </template>
+    <template id="panel-chooser" data-title="Qual devo usar?">
+      <form id="finder">
+        <fieldset class="field" data-group="kind">
+          <legend>Como instalar</legend>
+          <div class="group">
+            <label
+              ><input type="radio" name="kind" value="new" checked /><span>Primeira instalação</span></label
+            ><label><input type="radio" name="kind" value="existing" /><span>Atualizar</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="field" data-group="os">
+          <legend>Versão Android da TV</legend>
+          <div class="group">
+            <label><input type="radio" name="os" value="5" checked /><span>5.0+</span></label
+            ><label><input type="radio" name="os" value="4" /><span>4.x</span></label
+            ><label><input type="radio" name="os" value="old" /><span>Anterior à 4.0</span></label
+            ><label><input type="radio" name="os" value="?" /><span>Não sei</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="field" data-group="use">
+          <legend>Seu dispositivo</legend>
+          <div class="group">
+            <label><input type="radio" name="use" value="normal" checked /><span>Uso diário</span></label
+            ><label><input type="radio" name="use" value="limited" /><span>Início restrito</span></label
+            ><label><input type="radio" name="use" value="low" /><span>Pouca memória</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="field" data-group="same">
+          <legend>Edição atual</legend>
+          <div class="group">
+            <label><input type="radio" name="same" value="0" checked /><span>Padrão</span></label
+            ><label><input type="radio" name="same" value="1" /><span>Guard</span></label
+            ><label><input type="radio" name="same" value="2" /><span>Lite</span></label
+            ><label><input type="radio" name="same" value="?" /><span>Não sei</span></label>
+          </div>
+        </fieldset>
+        <div class="result" aria-live="polite">
+          <div data-pick="0">
+            <h3>
+              <svg class="ic" aria-hidden="true"><use href="#icon-tv" /></svg>Recomendação · Padrão
+            </h3>
+            <p>
+              Android 5.0+ ·
+              <span class="new"
+                >Para a maioria dos aparelhos. Defina o HaloTV como tela inicial se o sistema permitir.</span
+              ><span class="up">Ao atualizar, mantenha sua edição.</span>
+            </p>
+            <button type="button" data-act="tv-standard" class="btn primary">
+              <svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Escolher download
+            </button>
+          </div>
+          <div data-pick="1">
+            <h3>
+              <svg class="ic" aria-hidden="true"><use href="#icon-guard" /></svg>Recomendação · Guard
+            </h3>
+            <p>
+              Android 5.0+ ·
+              <span class="new"
+                >Para TVs com restrições. Usa o serviço Guard e não se registra como app HOME.</span
+              ><span class="up">Ao atualizar, mantenha sua edição.</span>
+            </p>
+            <button type="button" data-act="tv-guard" class="btn primary">
+              <svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Escolher download
+            </button>
+          </div>
+          <div data-pick="2">
+            <h3>
+              <svg class="ic" aria-hidden="true"><use href="#icon-lite" /></svg>Recomendação · Lite
+            </h3>
+            <p>
+              Android 4.0+ ·
+              <span class="new"
+                >Para aparelhos antigos ou com pouca memória. Sem papel de parede em vídeo. Protetor de tela
+                só com vídeos locais.</span
+              ><span class="up">Ao atualizar, mantenha sua edição.</span>
+            </p>
+            <button type="button" data-act="tv-lite" class="btn primary">
+              <svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Escolher download
+            </button>
+          </div>
+          <p data-pick="where">
+            Veja a edição na central de controle ou use a atualização de software. Não instale uma edição
+            diferente por cima.
+          </p>
+          <p data-pick="unsup">O HaloTV requer Android 4.0 ou superior.</p>
+          <p data-pick="verify">Confira a versão do Android em Configurações → Sobre e volte aqui.</p>
+        </div>
+        <button type="button" data-act="devices" class="textlink">
+          Compatibilidade<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+        </button>
+      </form>
+    </template>
+    <template id="panel-devices" data-title="Compatibilidade">
+      <p>
+        Confira se a TV aceita APKs Android. O firmware determina se é possível trocar a tela inicial padrão.
+      </p>
+      <div class="device"><strong>Padrão</strong><span>Android 5.0+</span></div>
+      <div class="device"><strong>Guard</strong><span>Android 5.0+</span></div>
+      <div class="device"><strong>Lite</strong><span>Android 4.0+</span></div>
+      <p class="device-note">Para evitar a depuração, tente via USB.</p>
+      <button type="button" data-act="chooser" class="btn primary">Qual devo usar?</button>
+      <button type="button" data-act="feedback" class="textlink">
+        Informar incompatibilidade<svg class="ic" aria-hidden="true"><use href="#icon-chevron-right" /></svg>
+      </button>
+    </template>
+    <template id="panel-mirrors" data-title="Espelhos">
+      <p>Confira a versão e a edição.</p>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >Quark <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="Copiar texto · Quark"
+            title="Copiar texto · Quark"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >Baidu <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="Copiar link · Baidu"
+            title="Copiar link · Baidu"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >Xunlei <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="Copiar link · Xunlei"
+            title="Copiar link · Xunlei"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC Drive <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="Copiar link · UC Drive"
+            title="Copiar link · UC Drive"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+    </template>
+    <template id="panel-checks" data-title="SHA-256">
+      <h4>HaloTV-5.4-standard.apk</h4>
+      <code>e1baa73fef30c70a7551a0313d7edc3a6d59dc36efb864e8bfeaeb544aa2c4a8</code>
+      <h4>HaloTV-5.4-guard.apk</h4>
+      <code>04c32b804ca81678f780620e6c846dfc0cf7a8e4850081c740730e46c3c9323e</code>
+      <h4>HaloTV-5.4-lite.apk</h4>
+      <code>0becb518ad5d7032c4f286bb771ec6a4549c04c506cf78b2742de5f2a06a51c5</code
+      ><a href="/updates/SHA256SUMS-5.4.txt" class="ext" target="_blank" rel="noopener noreferrer"
+        >SHA256SUMS-5.4.txt <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg
+      ></a>
+    </template>
+    <template id="panel-feedback" data-title="Relatar problema">
+      <p>Informe modelo, firmware, Android, edição e passos. Oculte conta, IP e códigos.</p>
+      <div class="lineLinks">
+        <a href="/feedback/" class="ext" target="_blank" rel="noopener noreferrer"
+          >Relatar problema · 中文 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+        ><a
+          href="https://github.com/Null9797/halo-tv/issues"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub Issues <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg
+        ></a>
+      </div>
+    </template>
+    <template id="panel-license" data-title="Código e licença">
+      <p>
+        Grátis para uso pessoal e familiar. Baseado no Aerial. MIT e licenças de terceiros são mantidas.
+        Adições do HaloTV têm termos próprios. Confira antes de redistribuir ou usar comercialmente.
+      </p>
+      <div class="lineLinks">
+        <a
+          href="https://github.com/Null9797/halo-tv/blob/main/LICENSE-SCOPE.md"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >LICENSE-SCOPE.md <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+        ><a
+          href="https://github.com/Null9797/halo-tv/blob/main/LICENSE-HaloTV.md"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >LICENSE-HaloTV.md <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+        ><a
+          href="https://github.com/pengchujin/aerial-tv"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Aerial <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+        ><a
+          href="https://halo-tv.pages.dev/updates/HaloTV-5.4-source.zip"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Código-fonte · 5.4 ZIP <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg
+        ></a>
+      </div>
+    </template>
+    <template id="panel-release" data-title="HaloTV 5.4 · Edição de Ano Novo">
+      <img
+        src="/images/global/train.webp"
+        alt="Primeiro trem para 2027"
+        loading="lazy"
+        width="1280"
+        height="720"
+      />
+      <p>
+        O primeiro trem para 2027 traz fogos ao parar em um app. É o padrão em novas instalações. A
+        atualização da 5.3 mantém seu fundo.
+      </p>
+      <p>
+        Não exige papel de parede em vídeo. Lite e aparelhos limitados usam animação curta. Lite exibe imagem
+        estática abaixo do Android 4.3.
+      </p>
+      <p>
+        Ao atualizar, mantenha sua edição. A atualização da 4.x pode ativar o Magic App. A qualidade segue a
+        5.0, sem opção 4K separada.
+      </p>
+      <div class="lineLinks">
+        <a href="/help/release-5.4.html" class="ext" target="_blank" rel="noopener noreferrer"
+          >Novidades · 中文 <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+        ><a
+          href="https://github.com/Null9797/halo-tv/releases/tag/v5.4-halo"
+          class="ext"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub Releases <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg
+        ></a>
+      </div>
+    </template>
+    <template id="panel-tv-standard" data-title="Padrão 5.4">
+      <p>Android 5.0+ · Ao atualizar, mantenha sua edição.</p>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-github" /></svg>
+        <div><b>GitHub</b><small>HaloTV-5.4-standard.apk</small></div>
+        <a
+          href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk"
+          class="btn primary"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Baixar</a
+        >
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg>
+        <div><b>Site oficial</b><small>HaloTV电视桌面-5.4-标准版.apk</small></div>
+        <a
+          href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E6%A0%87%E5%87%86%E7%89%88.apk"
+          class="btn primary"
+          download="HaloTV电视桌面-5.4-标准版.apk"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Baixar</a
+        >
+      </div>
+      <details>
+        <summary>SHA-256<span>+</span></summary>
+        <code>e1baa73fef30c70a7551a0313d7edc3a6d59dc36efb864e8bfeaeb544aa2c4a8</code>
+      </details>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >Quark <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="Copiar texto · Quark"
+            title="Copiar texto · Quark"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >Baidu <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="Copiar link · Baidu"
+            title="Copiar link · Baidu"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >Xunlei <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="Copiar link · Xunlei"
+            title="Copiar link · Xunlei"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC Drive <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="Copiar link · UC Drive"
+            title="Copiar link · UC Drive"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+      <small>Confira a versão e a edição.</small>
+    </template>
+    <template id="panel-tv-guard" data-title="Guard 5.4">
+      <p>Android 5.0+ · Ao atualizar, mantenha sua edição.</p>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-github" /></svg>
+        <div><b>GitHub</b><small>HaloTV-5.4-guard.apk</small></div>
+        <a
+          href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-guard.apk"
+          class="btn primary"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Baixar</a
+        >
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg>
+        <div><b>Site oficial</b><small>HaloTV电视桌面-5.4-守护版.apk</small></div>
+        <a
+          href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E5%AE%88%E6%8A%A4%E7%89%88.apk"
+          class="btn primary"
+          download="HaloTV电视桌面-5.4-守护版.apk"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Baixar</a
+        >
+      </div>
+      <details>
+        <summary>SHA-256<span>+</span></summary>
+        <code>04c32b804ca81678f780620e6c846dfc0cf7a8e4850081c740730e46c3c9323e</code>
+      </details>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >Quark <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="Copiar texto · Quark"
+            title="Copiar texto · Quark"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >Baidu <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="Copiar link · Baidu"
+            title="Copiar link · Baidu"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >Xunlei <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="Copiar link · Xunlei"
+            title="Copiar link · Xunlei"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC Drive <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="Copiar link · UC Drive"
+            title="Copiar link · UC Drive"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+      <small>Confira a versão e a edição.</small>
+    </template>
+    <template id="panel-tv-lite" data-title="Lite 5.4">
+      <p>Android 4.0+ · Ao atualizar, mantenha sua edição.</p>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-github" /></svg>
+        <div><b>GitHub</b><small>HaloTV-5.4-lite.apk</small></div>
+        <a
+          href="https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-lite.apk"
+          class="btn primary"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Baixar</a
+        >
+      </div>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg>
+        <div><b>Site oficial</b><small>HaloTV电视桌面-5.4-轻量版.apk</small></div>
+        <a
+          href="/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E8%BD%BB%E9%87%8F%E7%89%88.apk"
+          class="btn primary"
+          download="HaloTV电视桌面-5.4-轻量版.apk"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Baixar</a
+        >
+      </div>
+      <details>
+        <summary>SHA-256<span>+</span></summary>
+        <code>0becb518ad5d7032c4f286bb771ec6a4549c04c506cf78b2742de5f2a06a51c5</code>
+      </details>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >Quark <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="Copiar texto · Quark"
+            title="Copiar texto · Quark"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >Baidu <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="Copiar link · Baidu"
+            title="Copiar link · Baidu"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >Xunlei <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="Copiar link · Xunlei"
+            title="Copiar link · Xunlei"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC Drive <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="Copiar link · UC Drive"
+            title="Copiar link · UC Drive"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+      <small>Confira a versão e a edição.</small>
+    </template>
+    <template id="panel-assistant-android" data-title="Android 3.0">
+      <p>Android 8.0+</p>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg>
+        <div><b>Site oficial</b><small>HaloTV手机助手安卓版-3.0.apk</small></div>
+        <a
+          href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8B%E5%AE%89%E5%8D%93%E7%89%88-3.0.apk"
+          class="btn primary"
+          download="HaloTV手机助手安卓版-3.0.apk"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Baixar</a
+        >
+      </div>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >Quark <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="Copiar texto · Quark"
+            title="Copiar texto · Quark"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >Baidu <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="Copiar link · Baidu"
+            title="Copiar link · Baidu"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >Xunlei <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="Copiar link · Xunlei"
+            title="Copiar link · Xunlei"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC Drive <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="Copiar link · UC Drive"
+            title="Copiar link · UC Drive"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+      <small>Confira a versão e a edição.</small>
+    </template>
+    <template id="panel-assistant-ios" data-title="iOS 2.0">
+      <p>iOS 16.0+ · Assine o IPA antes de instalar</p>
+      <div class="path">
+        <svg class="ic" aria-hidden="true"><use href="#icon-world" /></svg>
+        <div><b>Site oficial</b><small>HaloTV手机助手iOS版-2.0（需自签安装）.ipa</small></div>
+        <a
+          href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8BiOS%E7%89%88-2.0%EF%BC%88%E9%9C%80%E8%87%AA%E7%AD%BE%E5%AE%89%E8%A3%85%EF%BC%89.ipa"
+          class="btn primary"
+          download="HaloTV手机助手iOS版-2.0（需自签安装）.ipa"
+          ><svg class="ic" aria-hidden="true"><use href="#icon-download" /></svg>Baixar</a
+        >
+      </div>
+      <div class="drives">
+        <div class="mirror">
+          <a href="https://pan.quark.cn/s/96c264d59e08" class="disk" target="_blank" rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <circle cx="15" cy="15" r="11" stroke="#5786ff" stroke-width="6" />
+              <path d="m15 16 7 12h9l-8-12" fill="#5786ff" /></svg
+            >Quark <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk0"
+            class="copy"
+            aria-label="Copiar texto · Quark"
+            title="Copiar texto · Quark"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M11 12Q10 5 16 5t5 7" fill="none" stroke="#ff5546" stroke-width="5" />
+              <path
+                d="M15 20C10 10 3 12 3 20s9 9 13 2c5-9 13-10 13-2 0 9-10 8-13 2"
+                fill="none"
+                stroke="#3798ff"
+                stroke-width="5"
+              /></svg
+            >Baidu <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk1"
+            class="copy"
+            aria-label="Copiar link · Baidu"
+            title="Copiar link · Baidu"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <path d="M1 11 14 13 10 2 26 9 17 16 31 14 20 22 15 31 12 21Z" fill="#53ceff" />
+              <path d="M10 2 26 9 14 14" fill="#2785ff" /></svg
+            >Xunlei <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk2"
+            class="copy"
+            aria-label="Copiar link · Xunlei"
+            title="Copiar link · Xunlei"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+        <div class="mirror">
+          <a
+            href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"
+            class="disk"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg viewBox="0 0 32 32" aria-hidden="true" class="mark">
+              <rect x="1" y="1" width="30" height="30" fill="#ff862f" rx="10" />
+              <text
+                x="16"
+                y="21.5"
+                text-anchor="middle"
+                font-weight="850"
+                font-family="Arial"
+                font-size="15"
+                fill="white"
+              >
+                UC
+              </text></svg
+            >UC Drive <svg class="ic" aria-hidden="true"><use href="#icon-external" /></svg></a
+          ><button
+            type="button"
+            data-act="copy:disk3"
+            class="copy"
+            aria-label="Copiar link · UC Drive"
+            title="Copiar link · UC Drive"
+          >
+            <svg class="ic" aria-hidden="true"><use href="#icon-copy" /></svg>
+          </button>
+        </div>
+      </div>
+      <small>Confira a versão e a edição.</small>
+    </template>
+  </body>
+</html>
