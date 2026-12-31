@@ -1,9 +1,9 @@
 <p align="center"><strong>简体中文</strong> &nbsp;·&nbsp; <a href="../README.en.md">English</a> &nbsp;·&nbsp; <a href="README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="README.pt-BR.md">Português (BR)</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp; | &nbsp; <a href="https://halo-tv.pages.dev/#quark-download">国内网盘下载</a></p>
 
-<p align="center"><a href="https://halo-tv.pages.dev/"><img src="../docs/motion/focus.webp" width="100%" alt="HaloTV 安卓电视桌面，神奇 App 壁纸随选中的应用变换"></a></p>
+<p align="center"><a href="https://halo-tv.pages.dev/"><img src="../website/images/6.0/focus.webp" width="100%" alt="HaloTV 安卓电视桌面，方块漫游随选中的应用变换"></a></p>
 
 <p align="center">
-  <a href="https://github.com/Null9797/halo-tv/releases/tag/v5.4-halo"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-5.4-0969da?style=flat" alt="电视正式版 5.4"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-6.0-0969da?style=flat" alt="电视正式版 6.0"></a>
   <a href="https://github.com/Null9797/halo-tv/stargazers"><img src="https://img.shields.io/github/stars/Null9797/halo-tv?style=flat&amp;label=Stars&amp;color=bf8700&amp;cacheSeconds=3600" alt="GitHub Stars"></a>
   <a href="https://github.com/Null9797/halo-tv/releases"><img src="https://img.shields.io/github/downloads/Null9797/halo-tv/total?style=flat&amp;label=GitHub%20%E4%B8%8B%E8%BD%BD&amp;color=238636&amp;cacheSeconds=3600" alt="GitHub 发布附件累计下载量"></a>
   <a href="../LICENSE-SCOPE.md"><img src="https://img.shields.io/badge/License-HaloTV%20%2B%20MIT-0969da?style=flat" alt="分项许可"></a>
@@ -12,61 +12,65 @@
 
 <p align="center"><strong>HaloTV · 为安卓电视和盒子打造的轻量桌面。</strong> 个人与家庭免费使用。</p>
 
-<p align="center"><strong><a href="#download">下载电视版</a></strong> &nbsp;·&nbsp; <a href="#gallery">实机演示</a> &nbsp;·&nbsp; <a href="#setup">安装指南</a> &nbsp;·&nbsp; <a href="#preview">6.0 前瞻</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/">官网</a></p>
+<p align="center"><strong><a href="#download">下载电视版</a></strong> &nbsp;·&nbsp; <a href="#gallery">实机演示</a> &nbsp;·&nbsp; <a href="#setup">安装指南</a> &nbsp;·&nbsp; <a href="#preview">6.0 实录</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/">官网</a></p>
 
 <a name="download"></a><a name="下载"></a><a name="下载与安装"></a><a name="download-and-install"></a>
 
-## 下载电视版 · 5.4
+## 下载电视版 · 6.0 正式版
 
-升级请选已安装的版别。 **[帮我选版本](https://halo-tv.pages.dev/#chooser)** · [设备兼容性](https://halo-tv.pages.dev/#devices)
+标准版、守护版 **498**，轻量版 **329**。请按原版别覆盖升级，保留应用数据。 **[帮我选版本](https://halo-tv.pages.dev/#chooser)** · [设备兼容性](https://halo-tv.pages.dev/#devices)
 
 | 版别 | Android | 适用情况 | 下载 |
 | --- | --- | --- | --- |
-| **标准版** | 5.0+ | 适合大多数电视和盒子。系统允许时，可将 HaloTV 设为默认桌面。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk) · [官网直链](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E6%A0%87%E5%87%86%E7%89%88.apk) |
-| **守护版** | 5.0+ | 系统限制更换默认桌面时可尝试。通过桌面守护运行，不注册为系统 HOME。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-guard.apk) · [官网直链](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E5%AE%88%E6%8A%A4%E7%89%88.apk) |
-| **轻量版** | 4.0+ | 适合旧电视或低配置盒子。不支持视频壁纸，视频屏保仅支持本地文件。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-lite.apk) · [官网直链](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E8%BD%BB%E9%87%8F%E7%89%88.apk) |
+| **标准版** | 5.0+ | 适合大多数电视和盒子。系统允许时，可将 HaloTV 设为默认桌面。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-standard.apk) · [官网直链](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E6%A0%87%E5%87%86%E7%89%88.apk) |
+| **守护版** | 5.0+ | 系统限制更换默认桌面时可尝试。通过桌面守护运行，不注册为系统 HOME。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-guard.apk) · [官网直链](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E5%AE%88%E6%8A%A4%E7%89%88.apk) |
+| **轻量版** | 4.0+ | 适合旧电视或低配置盒子。不支持视频壁纸，视频屏保仅支持本地文件。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-lite.apk) · [官网直链](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E8%BD%BB%E9%87%8F%E7%89%88.apk) |
 
 
 <a name="夸克网盘下载"></a><a name="网盘下载"></a>
 
 <p align="center">
   <a href="https://halo-tv.pages.dev/#download"><img src="../docs/motion/official.png" width="129" alt="官网下载"></a>
-  <a href="https://github.com/Null9797/halo-tv/releases/tag/v5.4-halo"><img src="../docs/motion/github.png" width="129" alt="GitHub 下载"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo"><img src="../docs/motion/github.png" width="129" alt="GitHub 下载"></a>
   <a href="https://pan.quark.cn/s/96c264d59e08"><img src="../docs/motion/quark.png" width="129" alt="夸克网盘下载"></a>
   <a href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"><img src="../docs/motion/baidu.png" width="129" alt="百度网盘下载"></a>
   <a href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"><img src="../docs/motion/xunlei.png" width="129" alt="迅雷网盘下载"></a>
   <a href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"><img src="../docs/motion/uc.png" width="129" alt="UC 网盘下载"></a>
 </p>
 
-[SHA-256](../docs/releases/SHA256SUMS-5.4.txt) · [完整源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v5.4-halo) · [历史版本](../RELEASE_NOTES.md)
+[SHA-256](../docs/releases/SHA256SUMS-6.0.txt) · [完整源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo) · [历史版本](../RELEASE_NOTES.md)
 
 <a name="release"></a><a name="版本更新"></a>
 
-## 元旦特别版 · 更新说明
+## HaloTV 6.0 正式发布 · 将智能与美学放进大屏
 
-新增「开往 2027 的第一班车」。在底栏左右切换应用，停一停就能看到烟花。新装默认使用，从 5.3 升级保留原壁纸。无需打开视频壁纸。轻量版和资源受限设备使用短动画，轻量版在 Android 4.3 以下显示静态画面。
+重新设计的桌面、控制中心与设置，五款新壁纸，还有跟着图标颜色变化的底部映光。试试在「方块漫游」里移动焦点，或者用遥控器在家庭相册里选一张照片。
 
-<p align="center"><a href="https://halo-tv.pages.dev/#showcase"><img src="../website/images/global/train.webp" width="76%" alt="开往 2027 的第一班车"></a></p>
+<p align="center"><a href="../website/images/6.0/letter.webp"><img src="../website/images/6.0/letter.webp" width="49%" alt="融雪来信"></a> <a href="../website/images/6.0/camp.webp"><img src="../website/images/6.0/camp.webp" width="49%" alt="篝火时刻"></a></p>
 
-[更新说明 · 5.4](../docs/releases/RELEASE-5.4.md) · [常见问题](https://halo-tv.pages.dev/#install)
+首次升级默认启用「神奇效果」选中样式。5.4 的元旦限定列车壁纸下线，原使用该壁纸的设备会切换至「山海一日」。Lite 的功能以轻量版为准。
+
+[更新说明 · 6.0](../docs/releases/RELEASE-6.0.md) · [常见问题](https://halo-tv.pages.dev/#install)
 
 <a name="gallery"></a><a name="halotv-50-实机画面"></a><a name="底栏与控制中心"></a>
 
 ## 实机演示
 
-<p align="center">
-  <a href="../docs/motion/dock.webp"><img src="../docs/motion/dock.webp" width="49%" alt="自定义底栏的图标数量和形状"></a>
-  <a href="../docs/motion/control.webp"><img src="../docs/motion/control.webp" width="49%" alt="编辑控制中心快捷入口"></a>
-</p>
+画面来自 TCL 电视上的 HaloTV 6.0 守护版 497 实录。正式版为 498，部分功能与界面因版别、硬件和系统而异。
 
-<p align="center"><a href="../website/images/5.0/control.webp"><img width="32%" src="../website/images/5.0/control.webp" alt="控制中心"></a>
-<a href="../website/images/5.0/double.webp"><img width="32%" src="../website/images/5.0/double.webp" alt="双排桌面"></a>
-<a href="../website/images/5.0/family.webp"><img width="32%" src="../website/images/5.0/family.webp" alt="儿童模式"></a>
-<a href="../website/images/5.0/clock.webp"><img width="32%" src="../website/images/5.0/clock.webp" alt="翻页时钟"></a>
-<a href="../website/images/5.0/settings.webp"><img width="32%" src="../website/images/5.0/settings.webp" alt="桌面设置"></a>
-<a href="../website/images/5.0/snow.webp"><img width="32%" src="../website/images/5.0/snow.webp" alt="天气联动"></a></p>
+<p align="center"><a href="../website/images/6.0/drawer.webp"><img src="../website/images/6.0/drawer.webp" width="49%" alt="下拉应用列表"></a> <a href="../website/images/6.0/panels.webp"><img src="../website/images/6.0/panels.webp" width="49%" alt="打开控制中心"></a></p>
 
-[实机演示](https://halo-tv.pages.dev/#showcase) · [天气联动演示](https://halo-tv.pages.dev/images/5.0/tour.mp4) · [桌面、壁纸和屏保](../docs/GALLERY.md)
+<p align="center"><a href="../website/images/6.0/home.webp"><img src="../website/images/6.0/home.webp" width="32%" alt="方块漫游"></a>
+<a href="../website/images/6.0/pets.webp"><img src="../website/images/6.0/pets.webp" width="32%" alt="萌宠随动"></a>
+<a href="../website/images/6.0/album.webp"><img src="../website/images/6.0/album.webp" width="32%" alt="家庭相册"></a>
+<a href="../website/images/6.0/control.webp"><img src="../website/images/6.0/control.webp" width="32%" alt="控制中心"></a>
+<a href="../website/images/6.0/settings.webp"><img src="../website/images/6.0/settings.webp" width="32%" alt="桌面设置"></a>
+<a href="../website/images/6.0/clock.webp"><img src="../website/images/6.0/clock.webp" width="32%" alt="神奇翻页时钟"></a>
+<a href="../website/images/6.0/double.webp"><img src="../website/images/6.0/double.webp" width="32%" alt="下拉应用列表"></a>
+<a href="../website/images/6.0/family.webp"><img src="../website/images/6.0/family.webp" width="32%" alt="儿童与长辈设置"></a>
+<a href="../website/images/6.0/tasks.webp"><img src="../website/images/6.0/tasks.webp" width="32%" alt="后台任务"></a></p>
+
+[实机演示](https://halo-tv.pages.dev/#showcase) · [实机短片](https://halo-tv.pages.dev/images/6.0/tour.mp4) · [桌面、壁纸和屏保](../docs/GALLERY.md)
 
 <a name="phone"></a><a name="用手机设置电视"></a>
 
@@ -121,7 +125,7 @@
 <details>
 <summary>如何使用视频壁纸？</summary>
 
-标准版和守护版新装默认关闭。进入「壁纸与屏保」阅读 15 秒提示后开启。如果出现卡顿，请换用较低分辨率视频或静态壁纸。从 4.x 首次升级时可能切换为神奇 App 效果。视频壁纸沿用 5.0 的画质选择，没有独立的 4K 开关。
+标准版和守护版新装默认关闭。进入「壁纸与屏保」阅读 15 秒提示后开启。如果出现卡顿，请换用较低分辨率视频或静态壁纸。视频壁纸支持智能播放。若出现卡顿，请尝试分辨率较低的视频或静态壁纸。
 
 </details>
 
@@ -145,18 +149,18 @@
 
 <a name="preview"></a><a name="vision"></a>
 
-## HaloTV 6.0 前瞻
+## HaloTV 6.0 实机短片
 
-互动壁纸、家庭相册与全新控制中心。6.0 正在打磨中，画面仅作前瞻。
+<p align="center"><a href="https://halo-tv.pages.dev/#watch-preview"><img src="../website/images/6.0/preview.jpg" width="76%" alt="观看 HaloTV 6.0 电视实机短片"></a></p>
 
-<p align="center"><a href="https://halo-tv.pages.dev/#vision"><img src="../website/images/global/preview.jpg" width="55%" alt="HaloTV 6.0 前瞻"></a></p>
-
-<p align="center"><a href="https://halo-tv.pages.dev/#watch-preview">▶ 观看前瞻 · 1:00</a> &nbsp; · &nbsp; 视频含中文字幕</p>
+<p align="center"><a href="https://halo-tv.pages.dev/#watch-preview">▶ 观看实机短片 · 约 44 秒</a></p>
 
 <a name="license"></a><a name="源码与许可"></a>
 
 ## 源码与许可
 
-个人与家庭免费使用。基于 Aerial 二次开发，沿用部分的 MIT 与第三方许可保留。HaloTV 新增内容适用单独许可，商业使用与再分发请查阅许可范围。
+[下载 6.0 完整应用源码](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-source.zip)。GitHub 自动生成的 Source code 归档对应本站与分发仓库。
+
+个人与家庭免费使用。基于 Aerial 二次开发，沿用部分的 MIT 与第三方许可保留。许可清单列明的 HaloTV 原创内容适用单独许可，商业使用与再分发请查阅许可范围。
 
 [Aerial](https://github.com/pengchujin/aerial-tv) · [MIT](../LICENSE-MIT.txt) · [NOTICE](../docs/NOTICE.md) · [LICENSE-SCOPE](../LICENSE-SCOPE.md) · [HaloTV](../LICENSE-HaloTV.md) · [Contributing](../.github/CONTRIBUTING.md)

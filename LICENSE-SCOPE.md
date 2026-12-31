@@ -1,6 +1,18 @@
-# HaloTV 5.4 元旦特别版许可范围
+# HaloTV 6.0 正式版许可范围
 
-适用于标准版、守护版 443 和 Lite 279。具体条款见 LICENSE-HaloTV.md 第 1.0 版。只对维护者有权许可的独立原创内容适用，文件路径均相对于本源码包根目录。
+适用于标准版、守护版 498 和 Lite 329。具体条款见 LICENSE-HaloTV.md 第 1.0 版。只对维护者有权许可的独立原创内容适用，文件路径均相对于本源码包根目录。
+
+## 6.0 神奇壁纸
+
+以下新增文件中由 HaloTV 独立创作且有权许可的部分，以及相应的 Lite 共享实现适用上述范围。萌宠随动沿用本项目的生成式美术素材。方块漫游仅在设备上读取应用图标，第三方图标及商标归各自权利人所有。
+
+- app/src/main/java/app/orchard/tv/system/StoryView.kt
+- app/src/main/java/app/orchard/tv/system/SceneCards.kt
+- app/src/main/java/app/orchard/tv/system/SceneFrost.kt
+- app/src/main/java/app/orchard/tv/system/DuoScene.kt
+- app/src/main/java/app/orchard/tv/system/BlockScene.kt
+- app/src/main/res/drawable-nodpi/duo_*.webp
+- lite/src/main/res/drawable-nodpi/duo_*.png
 
 ## 延续 5.0 的范围
 
@@ -10,7 +22,7 @@
 
 ## 5.1 新增范围
 
-本次新增的原生场景选择、山海一日画面、黑胶唱片、神奇 App 光影、天气绘制与相应测试中的独立原创部分包括以下文件。
+本次新增的原生场景选择、山海一日画面、黑胶唱片、神奇效果光影、天气绘制与相应测试中的独立原创部分包括以下文件。
 
 - app/src/main/java/app/orchard/tv/system/Landscapes.kt
 - app/src/main/java/app/orchard/tv/system/LandscapeCanvas.kt
@@ -28,9 +40,3 @@
 - 不得冒充 HaloTV 官方。品牌名称、Logo、应用横幅及原创设计素材见协议第六条，仅限维护者依法享有权利的部分。用户媒体、第三方应用图标、专辑封面及在线壁纸素材的权利归各自权利人。
 - 既有 MIT 代码、对其所作的普通补丁及其他未列入本范围的既有许可内容不因本清单改变。MIT 全文与原版权行见源码 LICENSE-MIT.txt 或安装包 assets/licenses/Aerial-MIT.txt。独立行使既有权利无需另行授权。
 - 第三方组件各自适用原条款，见源码 NOTICE.md 与安装包 assets/licenses/。手机助手和其他独立项目不属于本次许可范围。未经核实的旧素材不纳入新增独占范围。
-
-
-## 5.4 元旦特别版
-
-- app/src/main/java/app/orchard/tv/system/NewYearTrain.kt 中维护者有权许可的原创内容。
-- app/src/main/assets/first_train_2027.webp 为 AI 辅助生成的节日背景，仅在维护者有权许可的范围内适用。历史和第三方许可不变。

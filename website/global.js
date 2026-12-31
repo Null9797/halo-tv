@@ -10,8 +10,8 @@
     nav = $("#links");
   const film = $("#focus"),
     toggle = $('[data-act="toggle"]');
-  const chapters = [0, 2.35, 5.4, 8.4, 11.25, 13.6];
-  const colors = ["#2492ff", "#8365fc", "#23bddf", "#36cb7f", "#ff5283", "#ff3954"];
+  const chapters = [0, 1.56, 3.16, 4.56, 6.26, 7.66];
+  const colors = ["#ff5283", "#23bddf", "#2492ff", "#36cb7f", "#ff3954", "#ff8c28"];
   const dots = all(".dots button"),
     slides = all(".rail button");
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -67,7 +67,7 @@
   }
   function seek(i) {
     const start = () => {
-      film.currentTime = chapters[i] + 0.24;
+      film.currentTime = i === 0 ? 0.5 : chapters[i] + 0.24;
       highlight(i);
     };
     if (film.readyState >= 1) start();
@@ -176,7 +176,7 @@
       v.playsInline = true;
       v.src = anchor.href;
       v.autoplay = true;
-      if (anchor.dataset.film === "vision") v.poster = "/images/global/preview.jpg";
+      if (anchor.dataset.film === "vision") v.poster = "/images/6.0/preview.jpg";
       body.append(v);
     } else if (id === "scene") {
       const c = $(".stage").cloneNode(true);

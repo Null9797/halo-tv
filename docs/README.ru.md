@@ -1,62 +1,68 @@
 <p align="center"><a href="../README.md">简体中文</a> &nbsp;·&nbsp; <a href="../README.en.md">English</a> &nbsp;·&nbsp; <a href="README.zh-TW.md">繁體中文</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="README.pt-BR.md">Português (BR)</a> &nbsp;·&nbsp; <strong>Русский</strong> &nbsp; | &nbsp; <a href="https://halo-tv.pages.dev/#quark-download">国内网盘下载</a></p>
 
-<p align="center"><a href="https://halo-tv.pages.dev/ru/"><img src="../website/images/global/social.jpg" width="100%" alt="HaloTV · Ваш ТВ. По-вашему."></a></p>
+<p align="center"><a href="https://halo-tv.pages.dev/ru/"><img src="../website/images/6.0/social.jpg" width="100%" alt="HaloTV · Ваш ТВ. По-вашему."></a></p>
 
 <p align="center">
-  <a href="https://github.com/Null9797/halo-tv/releases/tag/v5.4-halo"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-5.4-0969da?style=flat" alt="电视正式版 5.4"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo"><img src="https://img.shields.io/badge/HaloTV-6.0-0969da?style=flat" alt="HaloTV 6.0 · Стабильная версия"></a>
   <a href="https://github.com/Null9797/halo-tv/stargazers"><img src="https://img.shields.io/github/stars/Null9797/halo-tv?style=flat&amp;label=Stars&amp;color=bf8700&amp;cacheSeconds=3600" alt="GitHub Stars"></a>
-  <a href="https://github.com/Null9797/halo-tv/releases"><img src="https://img.shields.io/github/downloads/Null9797/halo-tv/total?style=flat&amp;label=GitHub%20%E4%B8%8B%E8%BD%BD&amp;color=238636&amp;cacheSeconds=3600" alt="GitHub 发布附件累计下载量"></a>
-  <a href="../LICENSE-SCOPE.md"><img src="https://img.shields.io/badge/License-HaloTV%20%2B%20MIT-0969da?style=flat" alt="分项许可"></a>
-  <a href="#download"><img src="https://img.shields.io/badge/Android-5.0%2B-087e9f?style=flat" alt="标准版和守护版支持 Android 5.0 及以上"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases"><img src="https://img.shields.io/github/downloads/Null9797/halo-tv/total?style=flat&amp;label=Downloads&amp;color=238636&amp;cacheSeconds=3600" alt="Загрузки на GitHub"></a>
+  <a href="../LICENSE-SCOPE.md"><img src="https://img.shields.io/badge/License-HaloTV%20%2B%20MIT-0969da?style=flat" alt="Условия лицензии"></a>
+  <a href="#download"><img src="https://img.shields.io/badge/Android-5.0%2B-087e9f?style=flat" alt="Для Standard и Guard требуется Android 5.0 или новее"></a>
 </p>
 
 <p align="center"><strong>Лёгкий лаунчер для телевизоров и приставок на Android.</strong> Бесплатно для личного и семейного использования.</p>
 
-<p align="center"><strong><a href="#download">Скачать APK</a></strong> &nbsp;·&nbsp; <a href="#gallery">Галерея</a> &nbsp;·&nbsp; <a href="#setup">Установка</a> &nbsp;·&nbsp; <a href="#preview">Обзор 6.0</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/ru/">Сайт</a></p>
+<p align="center"><strong><a href="#download">Скачать APK</a></strong> &nbsp;·&nbsp; <a href="#gallery">Галерея</a> &nbsp;·&nbsp; <a href="#setup">Установка</a> &nbsp;·&nbsp; <a href="#vision">Обзор 6.0</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/ru/">Сайт</a></p>
 
 <a name="download"></a><a name="下载"></a><a name="下载与安装"></a><a name="download-and-install"></a>
 
-## Скачать APK · 5.4
+## Скачать APK · 6.0
 
 При обновлении сохраните текущую редакцию. **[Выбрать версию](https://halo-tv.pages.dev/ru/#chooser)** · [Совместимость](https://halo-tv.pages.dev/ru/#devices)
 
 | Редакция | Android | Кому подходит | Скачать |
 | --- | --- | --- | --- |
-| **Стандартная** | 5.0+ | Для большинства ТВ и приставок. Если система позволяет, назначьте HaloTV главным экраном. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-standard.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E6%A0%87%E5%87%86%E7%89%88.apk) |
-| **Guard** | 5.0+ | Если смена главного экрана ограничена. Использует службу Guard без регистрации в роли HOME. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-guard.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E5%AE%88%E6%8A%A4%E7%89%88.apk) |
-| **Lite** | 4.0+ | Для старых ТВ и устройств с малым объёмом памяти. Нет видеообоев. Для заставок доступно локальное видео. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-lite.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-5.4-%E8%BD%BB%E9%87%8F%E7%89%88.apk) |
+| **Стандартная** | 5.0+ | Для большинства ТВ и приставок. Если система позволяет, назначьте HaloTV главным экраном. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-standard.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E6%A0%87%E5%87%86%E7%89%88.apk) |
+| **Guard** | 5.0+ | Если смена главного экрана ограничена. Использует службу Guard без регистрации в роли HOME. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-guard.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E5%AE%88%E6%8A%A4%E7%89%88.apk) |
+| **Lite** | 4.0+ | Для старых ТВ и устройств с малым объёмом памяти. Нет видеообоев. Для заставок доступно локальное видео. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-lite.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E8%BD%BB%E9%87%8F%E7%89%88.apk) |
 
 
 <p align="center"><a href="https://halo-tv.pages.dev/ru/#download">Сайт проекта</a> · <a href="https://halo-tv.pages.dev/#quark-download">Зеркала</a></p>
 
-[SHA-256](../docs/releases/SHA256SUMS-5.4.txt) · [Исходный код ZIP](https://github.com/Null9797/halo-tv/releases/download/v5.4-halo/HaloTV-5.4-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v5.4-halo) · [Прошлые версии](../RELEASE_NOTES.md)
+[SHA-256](../docs/releases/SHA256SUMS-6.0.txt) · [Исходный код ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo) · [Прошлые версии](../RELEASE_NOTES.md)
 
 <a name="release"></a><a name="版本更新"></a>
 
-## Новогодний выпуск · Что нового
+## Что нового в версии 6.0
 
-Обои с поездом в 2027 и салютом при выборе приложения. Включены при первой установке. После обновления с 5.3 прежние обои сохраняются. Видеообои не нужны. На Lite и слабых устройствах анимация короче. На Lite ниже Android 4.3 картинка статична.
+**Standard и Guard 498 · Lite 329**
 
-<p align="center"><a href="https://halo-tv.pages.dev/ru/#showcase"><img src="../website/images/global/train.webp" width="76%" alt="Первый поезд в 2027"></a></p>
+Приложения в одном ряду теперь можно листать по кругу. «Волшебное сияние» подстраивает цвет подсветки под выбранный значок, даже если вы заменили его своим.
 
-[Что нового · 5.4](../docs/releases/RELEASE-5.4.md) · [Вопросы](https://halo-tv.pages.dev/ru/#install)
+Появилось пять новых обоев. Можно собрать семейный альбом из 3–10 фотографий. Часы показывают название песни, а в детском режиме появились полноэкранные задания и напоминания об отдыхе.
 
-<a name="gallery"></a><a name="halotv-50-实机画面"></a><a name="底栏与控制中心"></a>
+Для сохранения настроек установите ту же редакцию поверх текущей. При первом обновлении до 6.0 включится «Волшебное сияние». Набор функций зависит от телевизора и редакции.
+
+<p align="center"><a href="https://halo-tv.pages.dev/ru/#showcase"><img src="../website/images/6.0/letter.webp" width="76%" alt="Письмо на снегу"></a></p>
+
+[Примечания к выпуску · 6.0](../docs/releases/RELEASE-6.0.md) · [Примечания к выпуску · 中文](https://halo-tv.pages.dev/help/release-6.0.html)
+
+<a name="gallery"></a><a name="halotv-60-实机画面"></a><a name="底栏与控制中心"></a>
 
 ## Галерея
 
 Обои меняются при выборе приложения
 
-<p align="center"><a href="https://halo-tv.pages.dev/ru/#features"><img src="../docs/motion/focus.webp" width="100%" alt="Обои меняются при выборе приложения"></a></p>
+<p align="center"><a href="https://halo-tv.pages.dev/ru/#features"><img src="../website/images/6.0/focus.webp" width="100%" alt="Обои меняются при выборе приложения"></a></p>
 
-<p align="center"><a href="../website/images/5.0/control.webp"><img width="32%" src="../website/images/5.0/control.webp" alt="Панель управления"></a>
-<a href="../website/images/5.0/double.webp"><img width="32%" src="../website/images/5.0/double.webp" alt="Два ряда приложений"></a>
-<a href="../website/images/5.0/family.webp"><img width="32%" src="../website/images/5.0/family.webp" alt="Детский режим"></a>
-<a href="../website/images/5.0/clock.webp"><img width="32%" src="../website/images/5.0/clock.webp" alt="Перекидные часы"></a>
-<a href="../website/images/5.0/settings.webp"><img width="32%" src="../website/images/5.0/settings.webp" alt="Настройки экрана"></a>
-<a href="../website/images/5.0/snow.webp"><img width="32%" src="../website/images/5.0/snow.webp" alt="Эффекты погоды"></a></p>
+<p align="center"><a href="../website/images/6.0/control.webp"><img width="32%" src="../website/images/6.0/control.webp" alt="Панель управления"></a>
+<a href="../website/images/6.0/double.webp"><img width="32%" src="../website/images/6.0/double.webp" alt="Все приложения"></a>
+<a href="../website/images/6.0/family.webp"><img width="32%" src="../website/images/6.0/family.webp" alt="Настройки для детей и пожилых людей"></a>
+<a href="../website/images/6.0/clock.webp"><img width="32%" src="../website/images/6.0/clock.webp" alt="Перекидные часы"></a>
+<a href="../website/images/6.0/settings.webp"><img width="32%" src="../website/images/6.0/settings.webp" alt="Настройки главного экрана"></a>
+<a href="../website/images/6.0/pets.webp"><img width="32%" src="../website/images/6.0/pets.webp" alt="Живые питомцы"></a></p>
 
-[Галерея](https://halo-tv.pages.dev/ru/#showcase) · [Эффекты погоды](https://halo-tv.pages.dev/images/5.0/tour.mp4) · [Экран, обои и заставки](../docs/GALLERY.md)
+[Галерея](https://halo-tv.pages.dev/ru/#showcase) · [Видео с ТВ](https://halo-tv.pages.dev/images/6.0/tour.mp4) · [Экран, обои и заставки](../docs/GALLERY.md)
 
 <a name="phone"></a><a name="用手机设置电视"></a>
 
@@ -111,7 +117,7 @@
 <details>
 <summary>Как включить видеообои?</summary>
 
-Выключены при установке Standard и Guard. Откройте обои и прочтите уведомление за 15 секунд. При задержках снизьте разрешение или выберите статичное изображение. При обновлении с 4.x могут включиться обои Magic App. Качество видео выбирается как в 5.0, без отдельной кнопки 4K.
+При первой установке Standard и Guard видеообои отключены. Перед включением прочтите 15-секундное предупреждение в разделе «Обои и заставки». При быстрой навигации адаптивный режим приостанавливает видео. Когда вы останавливаетесь, воспроизведение продолжается. Если видео тормозит, попробуйте более низкое разрешение или статичные обои.
 
 </details>
 
@@ -135,13 +141,13 @@
 
 <a name="preview"></a><a name="vision"></a>
 
-## HaloTV Обзор 6.0
+## HaloTV 6.0 · Обзор на ТВ
 
-Интерактивные обои, семейный альбом и новая панель управления. 6.0 в разработке. Только обзор.
+Переключайтесь между приложениями с пульта и следите за сменой обоев. Откройте новую панель управления и список приложений.
 
-<p align="center"><a href="https://halo-tv.pages.dev/ru/#vision"><img src="../website/images/global/preview.jpg" width="55%" alt="HaloTV Обзор 6.0"></a></p>
+<p align="center"><a href="https://halo-tv.pages.dev/ru/#vision"><img src="../website/images/6.0/preview.jpg" width="72%" alt="HaloTV 6.0 · Обзор на ТВ"></a></p>
 
-<p align="center"><a href="https://halo-tv.pages.dev/ru/#watch-preview">▶ Смотреть обзор · 1:00</a> &nbsp; · &nbsp; Текст на китайском</p>
+<p align="center"><a href="https://halo-tv.pages.dev/images/6.0/tour.mp4">▶ Смотреть видео · 0:44</a> &nbsp; · &nbsp; Снято на телевизоре TCL · Guard 497 · Интерфейс на китайском</p>
 
 <a name="license"></a><a name="源码与许可"></a>
 

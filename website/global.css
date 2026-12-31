@@ -2001,3 +2001,34 @@ footer .foottools {
     justify-content: flex-start;
   }
 }
+
+/* The remote connection screen is captured on the TV in 16:9. */
+.companion .phones {
+  display: grid;
+  place-items: center;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: auto;
+  padding: clamp(12px, 2.5vw, 36px);
+  mask-image: none;
+}
+.companion .phones > div {
+  position: static;
+  transform: none;
+  width: 100%;
+  max-width: none;
+  border-radius: 16px;
+  padding: 5px;
+}
+.companion .phones img {
+  display: block;
+  border-radius: 10px;
+  width: 100%;
+  height: auto;
+}
+.capture-info {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--dim);
+}
