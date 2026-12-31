@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "packageName": "app.halotv.assistant",
-  "versionCode": 20,
-  "versionName": "3.0",
+  "versionCode": 25,
+  "versionName": "4.0",
   "minSdk": 26,
-  "sha256": "a2065a21a1632cfce283bb2f7fac4020e5c9295e02ed46fa49c5ffa91c31657d",
-  "notes": "改进电视刚开机、调试端口变化和配对后的重连。支持带中文冒号的地址，保留手动端口和设备身份核对。"
+  "sha256": "4c48edc519fcefcea942ae1e51328ae4731ec806d933f2cc24b894e1fefc374e",
+  "notes": "新版首页分别显示 ADB 连接和扫码绑定状态。可用相机扫码管理 HaloTV 6.0、查看桌面预览、上传照片和视频、推送同版别更新包。连接 ADB 后可在「工具」中遥控电视。改进配对与连接端口提示，恢复原厂桌面后再核对卸载条件。"
 }

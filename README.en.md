@@ -70,8 +70,8 @@ The wallpaper follows your focus
 
 Connect both devices to the same home network. Find your TV in the companion app or scan the TV code to manage apps, wallpapers and kids mode. Put your phone and TV on the same network. If network debugging is supported, find your TV, verify the device, approve on the TV and choose your release. Turn debugging off when finished.
 
-- [Android 3.0](https://halo-tv.pages.dev/en/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v3.0) · [Source code](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip)
-- [iOS 2.0](https://halo-tv.pages.dev/en/#assistant-ios) · iOS 16.0+ · **IPA requires self-signing** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v2.0) · [Source code](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip)
+- [Android 4.0](https://halo-tv.pages.dev/en/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.0) · [Source code](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.0-source.zip)
+- [iOS 3.0](https://halo-tv.pages.dev/en/#assistant-ios) · iOS 16.0+ · **IPA requires self-signing** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.0) · [Source code](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.0-source.zip)
 
 [Guide, source &amp; checksums](https://halo-tv.pages.dev/assistant/) · [SHA-256](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 

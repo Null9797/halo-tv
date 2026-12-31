@@ -16,7 +16,7 @@ HaloTV 基于 Aerial 二次开发，由 Null_ 整理发布，非 Aerial 原作�
 
 ## 手机助手与手机扫码设置怎么选？
 
-[HaloTV 手机助手](https://halo-tv.pages.dev/assistant/) 有 Android 3.0 和 iOS 2.0，可连接电视、安装官方 HaloTV 或查看守护状态。iPhone 版需要自签安装。电视上的「手机扫码设置」可以在助手的「管理 HaloTV」或手机浏览器中打开，用于修改设置、上传素材和管理题库。
+[HaloTV 手机助手](https://halo-tv.pages.dev/assistant/) 有 Android 4.0 和 iOS 3.0，可连接电视、安装官方 HaloTV 或查看守护状态。iPhone 版需要自签安装。在助手「管理」里扫描电视控制中心的「手机扫码」二维码，即可修改设置、上传素材和管理题库，无需调试权限。要首次安装或使用电视遥控，请先在「连接」中连接 ADB，再进入「工具」。
 
 ## 如何显示灵动岛里的音乐？
 

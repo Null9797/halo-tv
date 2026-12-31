@@ -70,8 +70,8 @@
 
 Подключите устройства к одной домашней сети. Найдите ТВ в приложении или отсканируйте код для настройки приложений, обоев и детского режима. В одной сети включите сетевую отладку, если она доступна. Найдите и проверьте ТВ, подтвердите подключение на экране и выберите версию. Затем отключите отладку.
 
-- [Android 3.0](https://halo-tv.pages.dev/ru/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v3.0) · [Исходный код](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip)
-- [iOS 2.0](https://halo-tv.pages.dev/ru/#assistant-ios) · iOS 16.0+ · **IPA нужно подписать самостоятельно** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v2.0) · [Исходный код](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip)
+- [Android 4.0](https://halo-tv.pages.dev/ru/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.0) · [Исходный код](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.0-source.zip)
+- [iOS 3.0](https://halo-tv.pages.dev/ru/#assistant-ios) · iOS 16.0+ · **IPA нужно подписать самостоятельно** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.0) · [Исходный код](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.0-source.zip)
 
 [Инструкции, код и хеши](https://halo-tv.pages.dev/assistant/) · [SHA-256](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 
