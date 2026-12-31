@@ -79,8 +79,8 @@
 
 手機和電視連上同一個家庭網路，用助手搜尋並連接電視。掃碼後可以換桌布、整理應用和管理兒童模式。 安裝助手後，將手機和電視接入同一網路。電視支援網路偵錯時，搜尋電視，核對裝置並在電視端確認連接，再選擇對應的正式版。完成後關閉偵錯。
 
-- [Android 3.0](https://halo-tv.pages.dev/zh-tw/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v3.0) · [完整原始碼](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip)
-- [iOS 2.0](https://halo-tv.pages.dev/zh-tw/#assistant-ios) · iOS 16.0+ · **IPA 需自行簽名安裝** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v2.0) · [完整原始碼](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip)
+- [Android 4.0](https://halo-tv.pages.dev/zh-tw/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.0) · [完整原始碼](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.0-source.zip)
+- [iOS 3.0](https://halo-tv.pages.dev/zh-tw/#assistant-ios) · iOS 16.0+ · **IPA 需自行簽名安裝** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.0) · [完整原始碼](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.0-source.zip)
 
 [連線指南、原始碼與驗證碼](https://halo-tv.pages.dev/assistant/) · [SHA-256](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 

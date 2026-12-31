@@ -70,8 +70,8 @@ O fundo acompanha a seleção
 
 Ligue os dois à mesma rede doméstica. Busque a TV ou leia o código para gerenciar apps, papéis de parede e modo infantil. Na mesma rede, se houver depuração de rede, encontre e confira a TV. Autorize na televisão, escolha a edição e desative a depuração ao terminar.
 
-- [Android 3.0](https://halo-tv.pages.dev/pt-br/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v3.0) · [Código-fonte](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip)
-- [iOS 2.0](https://halo-tv.pages.dev/pt-br/#assistant-ios) · iOS 16.0+ · **Assine o IPA antes de instalar** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v2.0) · [Código-fonte](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip)
+- [Android 4.0](https://halo-tv.pages.dev/pt-br/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.0) · [Código-fonte](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.0-source.zip)
+- [iOS 3.0](https://halo-tv.pages.dev/pt-br/#assistant-ios) · iOS 16.0+ · **Assine o IPA antes de instalar** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.0) · [Código-fonte](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.0-source.zip)
 
 [Guia, código e verificação](https://halo-tv.pages.dev/assistant/) · [SHA-256](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 

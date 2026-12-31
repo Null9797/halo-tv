@@ -76,10 +76,10 @@
 
 ## HaloTV 手机助手
 
-手机和电视连上同一个家庭网络，用手机助手扫描电视上的二维码，就能换壁纸、整理应用和管理儿童模式。
+手机和电视连上同一个家庭网络，在「管理」里扫描电视的管理码，就能换壁纸、整理应用和管理儿童模式。需要安装 HaloTV、检查守护或使用电视遥控时，在「连接」中连接 ADB，再打开「工具」。
 
-- [Android 3.0](https://halo-tv.pages.dev/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v3.0) · [完整源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-3.0-source.zip)
-- [iOS 2.0](https://halo-tv.pages.dev/#assistant-ios) · iOS 16.0+ · **IPA 需自行签名安装** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v2.0) · [完整源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-2.0-source.zip)
+- [Android 4.0](https://halo-tv.pages.dev/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.0) · [完整源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.0-source.zip)
+- [iOS 3.0](https://halo-tv.pages.dev/#assistant-ios) · iOS 16.0+ · **IPA 需自行签名安装** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.0) · [完整源码](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.0-source.zip)
 
 [连接指南、源码与校验值](https://halo-tv.pages.dev/assistant/) · [SHA-256](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 
