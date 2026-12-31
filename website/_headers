@@ -35,3 +35,5 @@
   Cache-Control: public, max-age=0, must-revalidate
 /images/5.0/*.mp4
   Content-Type: video/mp4
+/images/6.0/*.mp4
+  Content-Type: video/mp4
