@@ -1,19 +1,34 @@
 {
   "schema": 1,
   "enabled": true,
-  "holiday": {
+  "holidayGift": {
     "enabled": true,
-    "id": "halotv-christmas-2026",
-    "startsAt": "2026-12-23T16:00:00Z",
-    "endsAt": "2026-12-25T16:00:00Z",
+    "id": "halotv-newyear-2027",
+    "startsAt": "2026-12-31T16:00:00Z",
+    "endsAt": "2027-01-03T16:00:00Z",
     "sound": true,
     "small": {
-      "file": "gift-720.mp4",
-      "sha256": "a6b4931f0bd9185acaa018bd66ff422bdf51a00bd7fa383fe36e86daf4059dc0"
+      "file": "newyear-2027-lamb-720.mp4",
+      "sha256": "ee05cedd81cdb626d38b54022a69d7fa51756bf01204514ee4fd510bb426e7d4"
     },
     "standard": {
-      "file": "gift-1080.mp4",
-      "sha256": "5f74cc236ee255e91f09108756987d571d6ab930c35666aae80d26b8e819f88e"
+      "file": "newyear-2027-lamb-1080.mp4",
+      "sha256": "820334cffc1c846fdadb79127bf058f0b0cf7a4cf6e730aa9d86950915fad70f"
+    }
+  },
+  "holiday": {
+    "enabled": true,
+    "id": "halotv-newyear-2027",
+    "startsAt": "2026-12-31T16:00:00Z",
+    "endsAt": "2027-01-03T16:00:00Z",
+    "sound": true,
+    "small": {
+      "file": "newyear-2027-lamb-720.mp4",
+      "sha256": "ee05cedd81cdb626d38b54022a69d7fa51756bf01204514ee4fd510bb426e7d4"
+    },
+    "standard": {
+      "file": "newyear-2027-lamb-1080.mp4",
+      "sha256": "820334cffc1c846fdadb79127bf058f0b0cf7a4cf6e730aa9d86950915fad70f"
     }
   },
   "announcements": [
