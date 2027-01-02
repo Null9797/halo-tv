@@ -3,7 +3,7 @@
 <p align="center"><a href="https://halo-tv.pages.dev/ru/"><img src="../website/images/6.0/social.jpg" width="100%" alt="HaloTV · Ваш ТВ. По-вашему."></a></p>
 
 <p align="center">
-  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo"><img src="https://img.shields.io/badge/HaloTV-6.0-0969da?style=flat" alt="HaloTV 6.0 · Стабильная версия"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo"><img src="https://img.shields.io/badge/HaloTV-6.1-0969da?style=flat" alt="HaloTV 6.1 · Стабильная версия"></a>
   <a href="https://github.com/Null9797/halo-tv/stargazers"><img src="https://img.shields.io/github/stars/Null9797/halo-tv?style=flat&amp;label=Stars&amp;color=bf8700&amp;cacheSeconds=3600" alt="GitHub Stars"></a>
   <a href="https://github.com/Null9797/halo-tv/releases"><img src="https://img.shields.io/github/downloads/Null9797/halo-tv/total?style=flat&amp;label=Downloads&amp;color=238636&amp;cacheSeconds=3600" alt="Загрузки на GitHub"></a>
   <a href="../LICENSE-SCOPE.md"><img src="https://img.shields.io/badge/License-HaloTV%20%2B%20MIT-0969da?style=flat" alt="Условия лицензии"></a>
@@ -12,40 +12,40 @@
 
 <p align="center"><strong>Лёгкий лаунчер для телевизоров и приставок на Android.</strong> Бесплатно для личного и семейного использования.</p>
 
-<p align="center"><strong><a href="#download">Скачать APK</a></strong> &nbsp;·&nbsp; <a href="#gallery">Галерея</a> &nbsp;·&nbsp; <a href="#setup">Установка</a> &nbsp;·&nbsp; <a href="#vision">Обзор 6.0</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/ru/">Сайт</a></p>
+<p align="center"><strong><a href="#download">Скачать APK</a></strong> &nbsp;·&nbsp; <a href="#gallery">Галерея</a> &nbsp;·&nbsp; <a href="#setup">Установка</a> &nbsp;·&nbsp; <a href="#vision">Обзор 6.1</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/ru/">Сайт</a></p>
 
 <a name="download"></a><a name="下载"></a><a name="下载与安装"></a><a name="download-and-install"></a>
 
-## Скачать APK · 6.0
+## Скачать APK · 6.1
 
 При обновлении сохраните текущую редакцию. **[Выбрать версию](https://halo-tv.pages.dev/ru/#chooser)** · [Совместимость](https://halo-tv.pages.dev/ru/#devices)
 
 | Редакция | Android | Кому подходит | Скачать |
 | --- | --- | --- | --- |
-| **Стандартная** | 5.0+ | Для большинства ТВ и приставок. Если система позволяет, назначьте HaloTV главным экраном. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-standard.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E6%A0%87%E5%87%86%E7%89%88.apk) |
-| **Guard** | 5.0+ | Если смена главного экрана ограничена. Использует службу Guard без регистрации в роли HOME. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-guard.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E5%AE%88%E6%8A%A4%E7%89%88.apk) |
-| **Lite** | 4.0+ | Для старых ТВ и устройств с малым объёмом памяти. Нет видеообоев. Для заставок доступно локальное видео. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-lite.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E8%BD%BB%E9%87%8F%E7%89%88.apk) |
+| **Стандартная** | 5.0+ | Для большинства ТВ и приставок. Если система позволяет, назначьте HaloTV главным экраном. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-standard.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.1-%E6%A0%87%E5%87%86%E7%89%88.apk) |
+| **Guard** | 5.0+ | Если смена главного экрана ограничена. Использует службу Guard без регистрации в роли HOME. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-guard.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.1-%E5%AE%88%E6%8A%A4%E7%89%88.apk) |
+| **Lite** | 4.0+ | Для старых ТВ и устройств с малым объёмом памяти. Нет видеообоев. Для заставок доступно локальное видео. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-lite.apk) · [Сайт проекта](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.1-%E8%BD%BB%E9%87%8F%E7%89%88.apk) |
 
 
 <p align="center"><a href="https://halo-tv.pages.dev/ru/#download">Сайт проекта</a> · <a href="https://halo-tv.pages.dev/#quark-download">Зеркала</a></p>
 
-[SHA-256](../docs/releases/SHA256SUMS-6.0.txt) · [Исходный код ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo) · [Прошлые версии](../RELEASE_NOTES.md)
+[SHA-256](../docs/releases/SHA256SUMS-6.1.txt) · [Исходный код ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo) · [Прошлые версии](../RELEASE_NOTES.md)
 
 <a name="release"></a><a name="版本更新"></a>
 
-## Что нового в версии 6.0
+## Что нового в версии 6.1
 
-**Standard и Guard 498 · Lite 329**
+**Standard и Guard 504 · Lite 335**
 
-Приложения в одном ряду теперь можно листать по кругу. «Волшебное сияние» подстраивает цвет подсветки под выбранный значок, даже если вы заменили его своим.
+Выберите светлое или тёмное оформление настроек либо автоматическое переключение в 7:00 и 19:00. В списке приложений помещается больше полных рядов, если хватает места.
 
-Появилось пять новых обоев. Можно собрать семейный альбом из 3–10 фотографий. Часы показывают название песни, а в детском режиме появились полноэкранные задания и напоминания об отдыхе.
+Фокус быстрее реагирует на смену направления. В Standard и Guard выбор одного локального видео останавливает прежнюю ротацию.
 
-Для сохранения настроек установите ту же редакцию поверх текущей. При первом обновлении до 6.0 включится «Волшебное сияние». Набор функций зависит от телевизора и редакции.
+В помощнике для Android 4.1 и iOS 3.1 улучшена загрузка фото и видео. Чтобы сохранить настройки, обновляйте ту же редакцию.
 
 <p align="center"><a href="https://halo-tv.pages.dev/ru/#showcase"><img src="../website/images/6.0/letter.webp" width="76%" alt="Письмо на снегу"></a></p>
 
-[Примечания к выпуску · 6.0](../docs/releases/RELEASE-6.0.md) · [Примечания к выпуску · 中文](https://halo-tv.pages.dev/help/release-6.0.html)
+[Примечания к выпуску · 6.1](../docs/releases/RELEASE-6.1.md) · [Примечания к выпуску · 中文](https://halo-tv.pages.dev/help/release-6.1.html)
 
 <a name="gallery"></a><a name="halotv-60-实机画面"></a><a name="底栏与控制中心"></a>
 
@@ -70,8 +70,8 @@
 
 Подключите устройства к одной домашней сети. Найдите ТВ в приложении или отсканируйте код для настройки приложений, обоев и детского режима. В одной сети включите сетевую отладку, если она доступна. Найдите и проверьте ТВ, подтвердите подключение на экране и выберите версию. Затем отключите отладку.
 
-- [Android 4.0](https://halo-tv.pages.dev/ru/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.0) · [Исходный код](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.0-source.zip)
-- [iOS 3.0](https://halo-tv.pages.dev/ru/#assistant-ios) · iOS 16.0+ · **IPA нужно подписать самостоятельно** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.0) · [Исходный код](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.0-source.zip)
+- [Android 4.1](https://halo-tv.pages.dev/ru/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.1) · [Исходный код](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.1-source.zip)
+- [iOS 3.1](https://halo-tv.pages.dev/ru/#assistant-ios) · iOS 16.0+ · **IPA нужно подписать самостоятельно** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.1) · [Исходный код](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.1-source.zip)
 
 [Инструкции, код и хеши](https://halo-tv.pages.dev/assistant/) · [SHA-256](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 

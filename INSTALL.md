@@ -1,11 +1,11 @@
-# HaloTV 6.0 安装、升级与守护配置
+# HaloTV 6.1 安装、升级与守护配置
 
-[官网](https://halo-tv.pages.dev/) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo) · [网盘下载](https://halo-tv.pages.dev/#tv-download)
+[官网](https://halo-tv.pages.dev/) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo) · [网盘下载](https://halo-tv.pages.dev/#tv-download)
 
-Standard / Guard：Android 5.0+，内部号 **498**；Lite：Android 4.0+，内部号 **329**。三个包均显示 **6.0**，使用 HaloTV 独立包名和专属签名。Lite 在 Android 5.0 及以上可从「控制中心 → 桌面守护设置」主动授权轻量守护。
+Standard / Guard：Android 5.0+，内部号 **504**；Lite：Android 4.0+，内部号 **335**。三个包均显示 **6.1**，使用 HaloTV 独立包名和专属签名。Lite 在 Android 5.0 及以上可从「控制中心 → 桌面守护设置」主动授权轻量守护。
 
 - 首次安装时，Android 5.0 及以上优先选[标准版](https://halo-tv.pages.dev/#tv-standard)。如果电视限制第三方桌面，可尝试[守护版](https://halo-tv.pages.dev/#tv-guard)。Android 4.0–4.4 或配置较低的设备可选[轻量版](https://halo-tv.pages.dev/#tv-lite)。
-- 已安装独立版：可安装 6.0（Standard / Guard 498，Lite 329）同类型包覆盖升级。首次升级会启用「神奇效果」选中样式，可在「遥控与交互」中更改。此前使用 5.4 限定列车壁纸的用户将自动切换至「山海一日」。动态壁纸新装默认关闭，在电视「壁纸与屏保」中阅读 15 秒提示后可开启。遇到卡顿时可尝试智能播放或分辨率更低的视频。轻量版仅支持本地视频屏保。
+- 已安装独立版：可安装 6.1（Standard / Guard 504，Lite 335）同类型包覆盖升级。从 6.0 升级会保留原有选中样式。动态壁纸新装默认关闭，在电视「壁纸与屏保」中阅读 15 秒提示后可开启。遇到卡顿时可尝试智能播放或分辨率更低的视频。轻量版仅支持本地视频屏保。
 
 不要同时启用两套桌面守护。旧 `app.orchard.tv` 可能是 Aerial 或旧 HaloTV，不能只凭包名自动卸载它。新包名不等于旧应用的原地覆盖。
 
@@ -107,16 +107,16 @@ adb devices -l
 macOS / Linux：
 
 ```shell
-adb install -r "$HOME/Downloads/HaloTV电视桌面-6.0-标准版.apk"
+adb install -r "$HOME/Downloads/HaloTV电视桌面-6.1-标准版.apk"
 ```
 
 Windows PowerShell：
 
 ```powershell
-adb install -r "$env:USERPROFILE\Downloads\HaloTV电视桌面-6.0-标准版.apk"
+adb install -r "$env:USERPROFILE\Downloads\HaloTV电视桌面-6.1-标准版.apk"
 ```
 
-Guard 改为 `HaloTV电视桌面-6.0-守护版.apk`，Lite 改为 `HaloTV电视桌面-6.0-轻量版.apk`。显示 `Success` 说明安装器接受了安装，随后打开应用检查版本。
+Guard 改为 `HaloTV电视桌面-6.1-守护版.apk`，Lite 改为 `HaloTV电视桌面-6.1-轻量版.apk`。显示 `Success` 说明安装器接受了安装，随后打开应用检查版本。
 
 Standard / Guard 的完整启动组件：
 
@@ -161,7 +161,7 @@ TV=电视IP bash tools/halo-guard.sh --repair
 
 ## 7. 更新、手机推送与卸载
 
-独立版使用独立更新清单，默认官网优先、GitHub 备用，当前正式版为 6.0。只接收同包名、同签名、同类型且内部号更高的安装包。当前独立版不提供旧包名数据导入或跨包升级。
+独立版使用独立更新清单，默认官网优先、GitHub 备用，当前正式版为 6.1。只接收同包名、同签名、同类型且内部号更高的安装包。当前独立版不提供旧包名数据导入或跨包升级。
 
 电视：控制中心 → 软件更新 → 检查更新。自动下载默认关闭。开启后下载完成仍需电视确认安装。已安装同构建号测试版时，请下载同版别手动覆盖。
 

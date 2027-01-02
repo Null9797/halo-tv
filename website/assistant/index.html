@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#081022">
-  <meta name="description" content="下载 HaloTV 手机助手 Android 4.0 与 iOS 3.0。在手机上给电视安装 HaloTV，扫码管理桌面、上传照片视频。">
+  <meta name="description" content="下载 HaloTV 手机助手 Android 4.1 与 iOS 3.1。在手机上给电视安装 HaloTV，扫码管理桌面、上传照片视频。">
   <meta property="og:title" content="HaloTV 手机助手">
-  <meta property="og:description" content="Android 4.0 与 iOS 3.0 已发布。扫码管理桌面、上传照片，也能连接电视安装 HaloTV。">
+  <meta property="og:description" content="Android 4.1 与 iOS 3.1 已发布。扫码管理桌面、上传照片，也能连接电视安装 HaloTV。">
   <link rel="icon" href="/images/brand/halotv.png">
   <link rel="canonical" href="https://halo-tv.pages.dev/assistant/">
   <link rel="stylesheet" href="/site.css">
@@ -27,18 +27,19 @@
         <div>
           <h1>HaloTV <span>手机助手</span></h1>
           <p class="assistant-intro">扫一下电视上的二维码，就能换壁纸、整理应用、管理儿童模式。要安装 HaloTV、检查桌面守护或把手机当遥控器，再连接 ADB。</p>
+          <p>本次更新改善选好照片或视频后上传无响应的问题。搭配 HaloTV 6.1，可在壁纸页上传并确认删除本地视频。<a href="https://github.com/Null9797/halo-tv/issues/269">#269</a></p>
           <div class="assistant-platforms">
             <section class="assistant-platform" aria-labelledby="android-title">
-              <h2 id="android-title">Android 4.0</h2>
+              <h2 id="android-title">Android 4.1</h2>
               <p>Android 8.0 及以上</p>
-              <a class="button button-primary" href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8B%E5%AE%89%E5%8D%93%E7%89%88-4.0.apk" download="HaloTV手机助手安卓版-4.0.apk">下载 APK</a>
-              <p><a href="/assistant/HaloTV-Mobile-Assistant-4.0-source.zip" download>源码 ZIP</a><span aria-hidden="true"> · </span><a href="https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.0">GitHub</a></p>
+              <a class="button button-primary" href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8B%E5%AE%89%E5%8D%93%E7%89%88-4.1.apk" download="HaloTV手机助手安卓版-4.1.apk">下载 APK</a>
+              <p><a href="/assistant/HaloTV-Mobile-Assistant-4.1-source.zip" download>源码 ZIP</a><span aria-hidden="true"> · </span><a href="https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.1">GitHub</a></p>
             </section>
             <section class="assistant-platform" aria-labelledby="ios-title">
-              <h2 id="ios-title">iOS 3.0</h2>
+              <h2 id="ios-title">iOS 3.1</h2>
               <p>iOS 16.0 及以上，需自签安装</p>
-              <a class="button button-primary" href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8BiOS%E7%89%88-3.0%EF%BC%88%E9%9C%80%E8%87%AA%E7%AD%BE%E5%AE%89%E8%A3%85%EF%BC%89.ipa" download="HaloTV手机助手iOS版-3.0（需自签安装）.ipa">下载 IPA</a>
-              <p><a href="/assistant/HaloTV-Mobile-Assistant-iOS-3.0-source.zip" download>源码 ZIP</a><span aria-hidden="true"> · </span><a href="https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.0">GitHub</a></p>
+              <a class="button button-primary" href="/assistant/HaloTV%E6%89%8B%E6%9C%BA%E5%8A%A9%E6%89%8BiOS%E7%89%88-3.1%EF%BC%88%E9%9C%80%E8%87%AA%E7%AD%BE%E5%AE%89%E8%A3%85%EF%BC%89.ipa" download="HaloTV手机助手iOS版-3.1（需自签安装）.ipa">下载 IPA</a>
+              <p><a href="/assistant/HaloTV-Mobile-Assistant-iOS-3.1-source.zip" download>源码 ZIP</a><span aria-hidden="true"> · </span><a href="https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.1">GitHub</a></p>
             </section>
           </div>
           <p class="assistant-links"><a href="/#quark-download">网盘下载</a>　·　<a href="/assistant/SHA256SUMS.txt">SHA-256 校验值</a></p>
@@ -59,7 +60,7 @@
       <details><summary>为什么扫过码，还提示去连接？</summary><p>扫码绑定用于管理桌面。安装、调试和遥控需要单独连接 ADB。首页会分别显示两项状态，请确认两边选的是同一台电视。</p></details>
       <details><summary>六位码配对成功后，怎么连接电视？</summary><p>在「连接 → 六位码配对」输入电视配对弹窗中的端口和配对码。配对成功后，核对无线调试主页面中的连接端口。这两个端口可能不同。</p></details>
       <details><summary>首页的「推送安装包」能用于首次安装吗？</summary><p>这个入口用于向已绑定的电视推送同版别的 HaloTV 更新包。首次安装请先连接 ADB，进入「工具」选择「安装 HaloTV」。如果电视限制调试安装，可查看完整安装指南里的其他方式。</p></details>
-      <details><summary>iPhone 下载 IPA 后怎么安装？</summary><p>iOS 3.0 适用于 iOS 16 及以上。IPA 未签名，需自行签名安装。允许本地网络访问后即可搜索电视，扫码时按提示允许相机访问。</p></details>
+      <details><summary>iPhone 下载 IPA 后怎么安装？</summary><p>iOS 3.1 适用于 iOS 16 及以上。IPA 未签名，需自行签名安装。允许本地网络访问后即可搜索电视，扫码时按提示允许相机访问。</p></details>
       <details><summary>如何更新手机助手？</summary><p>新版在「帮助」中提供「检查更新」。也可以直接在本页下载，安卓使用官方 APK 覆盖安装，iPhone 沿用原来的自签方式安装。更新助手无需卸载电视端 HaloTV。</p></details>
       <p class="assistant-links"><a href="https://github.com/Null9797/halo-tv/blob/main/INSTALL.md">完整安装指南</a><span aria-hidden="true"> · </span><a href="https://github.com/Null9797/halo-tv/issues/new/choose">提交问题</a></p>
     </section>

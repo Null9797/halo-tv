@@ -4,16 +4,16 @@
 
 [项目首页](../README.md) · [官方网站](https://halo-tv.pages.dev/) · [实机画廊](GALLERY.md) · [English](README.en.md)
 
-## HaloTV 6.0 正式版
+## HaloTV 6.1 正式版
 
 | 我想做什么 | 从这里开始 |
 | :--- | :--- |
-| 下载电视版 APK | [标准版](https://halo-tv.pages.dev/#tv-standard) · [守护版](https://halo-tv.pages.dev/#tv-guard) · [轻量版](https://halo-tv.pages.dev/#tv-lite) · [GitHub 发行页](https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo) |
-| 下载手机助手 | [Android 4.0](https://halo-tv.pages.dev/#assistant-android) · [iOS 3.0（需自签）](https://halo-tv.pages.dev/#assistant-ios) · [连接指南](https://halo-tv.pages.dev/assistant/) |
-| 安装与升级 | [安装教程](../INSTALL.md) · [6.0 更新说明](releases/RELEASE-6.0.md) · [安装包校验值](releases/SHA256SUMS-6.0.txt) |
+| 下载电视版 APK | [标准版](https://halo-tv.pages.dev/#tv-standard) · [守护版](https://halo-tv.pages.dev/#tv-guard) · [轻量版](https://halo-tv.pages.dev/#tv-lite) · [GitHub 发行页](https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo) |
+| 下载手机助手 | [Android 4.1](https://halo-tv.pages.dev/#assistant-android) · [iOS 3.1（需自签）](https://halo-tv.pages.dev/#assistant-ios) · [连接指南](https://halo-tv.pages.dev/assistant/) |
+| 安装与升级 | [安装教程](../INSTALL.md) · [6.1 更新说明](releases/RELEASE-6.1.md) · [安装包校验值](releases/SHA256SUMS-6.1.txt) |
 | 设置桌面守护 | [守护诊断工具](HALO_GUARD_TOOL.md) · [官网更新与守护指引](https://halo-tv.pages.dev/help/update-and-setup.html) |
 | 查询兼容性或反馈问题 | [常见问题](../FAQ.md) · [GitHub Issues](https://github.com/Null9797/halo-tv/issues) |
-| 查阅源码和许可 | [6.0 电视端完整源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-source.zip) · [许可范围](../LICENSE-SCOPE.md) · [许可全文](../LICENSE-HaloTV.md) · [来源与致谢](NOTICE.md) |
+| 查阅源码和许可 | [6.1 电视端完整源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-source.zip) · [许可范围](../LICENSE-SCOPE.md) · [许可全文](../LICENSE-HaloTV.md) · [来源与致谢](NOTICE.md) |
 
 ## 历史版本
 
@@ -22,6 +22,7 @@
 <details>
 <summary>展开各版本的更新说明、校验值与构建记录</summary>
 
+- 6.0 · [更新说明](releases/RELEASE-6.0.md) · [校验值](releases/SHA256SUMS-6.0.txt)
 - 5.4 · [更新说明](releases/RELEASE-5.4.md) · [校验值](releases/SHA256SUMS-5.4.txt)
 - 5.3 · [更新说明](releases/RELEASE-5.3.md) · [校验值](releases/SHA256SUMS-5.3.txt)
 - 4.5 · [更新说明](releases/RELEASE-4.5.md) · [校验值](releases/SHA256SUMS-4.5.txt)

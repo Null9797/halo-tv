@@ -3,7 +3,7 @@
 <p align="center"><a href="https://halo-tv.pages.dev/zh-tw/"><img src="../website/images/6.0/social.jpg" width="100%" alt="HaloTV · 你的電視， 你的桌面。"></a></p>
 
 <p align="center">
-  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo"><img src="https://img.shields.io/badge/HaloTV-6.0-0969da?style=flat" alt="HaloTV 6.0 · 正式版"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo"><img src="https://img.shields.io/badge/HaloTV-6.1-0969da?style=flat" alt="HaloTV 6.1 · 正式版"></a>
   <a href="https://github.com/Null9797/halo-tv/stargazers"><img src="https://img.shields.io/github/stars/Null9797/halo-tv?style=flat&amp;label=Stars&amp;color=bf8700&amp;cacheSeconds=3600" alt="GitHub Stars"></a>
   <a href="https://github.com/Null9797/halo-tv/releases"><img src="https://img.shields.io/github/downloads/Null9797/halo-tv/total?style=flat&amp;label=GitHub%20%E4%B8%8B%E8%BC%89&amp;color=238636&amp;cacheSeconds=3600" alt="GitHub 下載量"></a>
   <a href="../LICENSE-SCOPE.md"><img src="https://img.shields.io/badge/License-HaloTV%20%2B%20MIT-0969da?style=flat" alt="授權範圍"></a>
@@ -12,49 +12,49 @@
 
 <p align="center"><strong>為 Android 電視和電視盒打造的輕量桌面。</strong> 個人與家庭免費使用。</p>
 
-<p align="center"><strong><a href="#download">下載電視版</a></strong> &nbsp;·&nbsp; <a href="#gallery">實機演示</a> &nbsp;·&nbsp; <a href="#setup">安裝指南</a> &nbsp;·&nbsp; <a href="#vision">6.0 實機</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/zh-tw/">官網</a></p>
+<p align="center"><strong><a href="#download">下載電視版</a></strong> &nbsp;·&nbsp; <a href="#gallery">實機演示</a> &nbsp;·&nbsp; <a href="#setup">安裝指南</a> &nbsp;·&nbsp; <a href="#vision">6.1 實機</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/zh-tw/">官網</a></p>
 
 <a name="download"></a><a name="下载"></a><a name="下载与安装"></a><a name="download-and-install"></a>
 
-## 下載電視版 · 6.0
+## 下載電視版 · 6.1
 
 升級請選已安裝的版別。 **[幫我選版本](https://halo-tv.pages.dev/zh-tw/#chooser)** · [裝置相容性](https://halo-tv.pages.dev/zh-tw/#devices)
 
 | 版別 | Android | 適用情況 | 下載 |
 | --- | --- | --- | --- |
-| **標準版** | 5.0+ | 適合大多數電視和電視盒。系統允許時，可將 HaloTV 設為預設桌面。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-standard.apk) · [官網直鏈](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E6%A0%87%E5%87%86%E7%89%88.apk) |
-| **守護版** | 5.0+ | 系統限制更換預設桌面時可嘗試。通過桌面守護運行，不註冊為系統 HOME。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-guard.apk) · [官網直鏈](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E5%AE%88%E6%8A%A4%E7%89%88.apk) |
-| **輕量版** | 4.0+ | 適合舊電視或低配置電視盒。不支援影片桌布，影片螢幕保護僅支援本地檔案。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-lite.apk) · [官網直鏈](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E8%BD%BB%E9%87%8F%E7%89%88.apk) |
+| **標準版** | 5.0+ | 適合大多數電視和電視盒。系統允許時，可將 HaloTV 設為預設桌面。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-standard.apk) · [官網直鏈](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.1-%E6%A0%87%E5%87%86%E7%89%88.apk) |
+| **守護版** | 5.0+ | 系統限制更換預設桌面時可嘗試。通過桌面守護運行，不註冊為系統 HOME。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-guard.apk) · [官網直鏈](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.1-%E5%AE%88%E6%8A%A4%E7%89%88.apk) |
+| **輕量版** | 4.0+ | 適合舊電視或低配置電視盒。不支援影片桌布，影片螢幕保護僅支援本地檔案。 | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-lite.apk) · [官網直鏈](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.1-%E8%BD%BB%E9%87%8F%E7%89%88.apk) |
 
 
 <a name="夸克网盘下载"></a><a name="网盘下载"></a>
 
 <p align="center">
   <a href="https://halo-tv.pages.dev/#download"><img src="../docs/motion/official.png" width="129" alt="官网下载"></a>
-  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo"><img src="../docs/motion/github.png" width="129" alt="GitHub 下载"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo"><img src="../docs/motion/github.png" width="129" alt="GitHub 下载"></a>
   <a href="https://pan.quark.cn/s/96c264d59e08"><img src="../docs/motion/quark.png" width="129" alt="夸克网盘下载"></a>
   <a href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"><img src="../docs/motion/baidu.png" width="129" alt="百度网盘下载"></a>
   <a href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"><img src="../docs/motion/xunlei.png" width="129" alt="迅雷网盘下载"></a>
   <a href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"><img src="../docs/motion/uc.png" width="129" alt="UC 网盘下载"></a>
 </p>
 
-[SHA-256](../docs/releases/SHA256SUMS-6.0.txt) · [完整原始碼 ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo) · [歷史版本](../RELEASE_NOTES.md)
+[SHA-256](../docs/releases/SHA256SUMS-6.1.txt) · [完整原始碼 ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo) · [歷史版本](../RELEASE_NOTES.md)
 
 <a name="release"></a><a name="版本更新"></a>
 
-## 6.0 更新重點
+## 6.1 更新重點
 
-**標準版與守護版 498 · Lite 329**
+**標準版與守護版 504 · Lite 335**
 
-全新底欄支援同列循環選擇。「神奇效果」會在選取的圖示下方映出對應色彩，自訂圖示也能使用。
+設定頁支援淺色、深色及早上 7 點與晚上 7 點自動切換。應用程式清單會依空間顯示更多完整的列。
 
-新增五款神奇桌布，可用 3–10 張家庭照片拼成專屬桌布。翻頁時鐘支援顯示歌曲資訊，兒童模式也換上全螢幕答題與休息提醒。
+改善遙控器快速反向時的焦點跟隨。標準版與守護版手動選取本機影片後，會停止先前的輪播排程。
 
-請使用相同版別覆蓋安裝以保留設定。第一次升級至 6.0 時會啟用「神奇效果」，可在設定中更改。部分功能依電視與版別而異。
+Android 助手 4.1 與 iOS 助手 3.1 改善相片和影片上傳。請使用相同版本類型覆蓋安裝以保留設定。
 
 <p align="center"><a href="https://halo-tv.pages.dev/zh-tw/#showcase"><img src="../website/images/6.0/letter.webp" width="76%" alt="融雪來信"></a></p>
 
-[更新說明 · 6.0](../docs/releases/RELEASE-6.0.md) · [更新說明 · 中文](https://halo-tv.pages.dev/help/release-6.0.html)
+[更新說明 · 6.1](../docs/releases/RELEASE-6.1.md) · [更新說明 · 中文](https://halo-tv.pages.dev/help/release-6.1.html)
 
 <a name="gallery"></a><a name="halotv-60-实机画面"></a><a name="底栏与控制中心"></a>
 
@@ -79,8 +79,8 @@
 
 手機和電視連上同一個家庭網路，用助手搜尋並連接電視。掃碼後可以換桌布、整理應用和管理兒童模式。 安裝助手後，將手機和電視接入同一網路。電視支援網路偵錯時，搜尋電視，核對裝置並在電視端確認連接，再選擇對應的正式版。完成後關閉偵錯。
 
-- [Android 4.0](https://halo-tv.pages.dev/zh-tw/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.0) · [完整原始碼](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.0-source.zip)
-- [iOS 3.0](https://halo-tv.pages.dev/zh-tw/#assistant-ios) · iOS 16.0+ · **IPA 需自行簽名安裝** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.0) · [完整原始碼](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.0-source.zip)
+- [Android 4.1](https://halo-tv.pages.dev/zh-tw/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.1) · [完整原始碼](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.1-source.zip)
+- [iOS 3.1](https://halo-tv.pages.dev/zh-tw/#assistant-ios) · iOS 16.0+ · **IPA 需自行簽名安裝** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.1) · [完整原始碼](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.1-source.zip)
 
 [連線指南、原始碼與驗證碼](https://halo-tv.pages.dev/assistant/) · [SHA-256](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 
