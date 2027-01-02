@@ -1,4 +1,4 @@
-4c48edc519fcefcea942ae1e51328ae4731ec806d933f2cc24b894e1fefc374e  HaloTV-Mobile-Assistant-4.0.apk
-d70bcb8bd9ce565c58c25dc4fdf8419344cc03d87bcda6bd0fd400ef594e64b3  HaloTV-Mobile-Assistant-4.0-source.zip
-308b54be2240d87790148f06e6af6348b81ac43cf5e3bfeb9dcbd89508f9cfdd  HaloTV-Mobile-Assistant-iOS-3.0-unsigned.ipa
-e951d75de0e5dd65e8dffa084569f9b1b21427e5546f523b35e8a45a92d22db1  HaloTV-Mobile-Assistant-iOS-3.0-source.zip
+b6e22aa54cf93a52688b428741129fbe4e06d26b38e24e2e4f091ddbe44b14c7  HaloTV-Mobile-Assistant-4.1-source.zip
+063e444cc87a7e1e15e9a078d54487446e66e22d9e52034bff94a42563f84556  HaloTV-Mobile-Assistant-4.1.apk
+958f4d40683e6f00feefa05d840d981287eef533fc858847dd3172fe41a5bf1b  HaloTV-Mobile-Assistant-iOS-3.1-source.zip
+473ed945eb0c29686bf953652108de58d4d69a55a7dd8e0a0199a7b5dc1df9dc  HaloTV-Mobile-Assistant-iOS-3.1-unsigned.ipa

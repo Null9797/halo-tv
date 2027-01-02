@@ -1,6 +1,6 @@
 # HaloTV 常见问题
 
-[6.0 安装指南](INSTALL.md) · [网盘下载](https://halo-tv.pages.dev/#tv-download) · [6.0 更新说明](docs/releases/RELEASE-6.0.md)
+[6.1 安装指南](INSTALL.md) · [网盘下载](https://halo-tv.pages.dev/#tv-download) · [6.1 更新说明](docs/releases/RELEASE-6.1.md)
 
 ## HaloTV 与 Aerial 是什么关系？
 HaloTV 基于 Aerial 二次开发，由 Null_ 整理发布，非 Aerial 原作者或官方发行版。感谢原作者及贡献者，保留既有版权与 MIT 许可。个人可免费下载使用，详见[许可范围](LICENSE-SCOPE.md)。其他渠道收费不代表作者收费，自愿打赏不影响功能。
@@ -11,12 +11,12 @@ HaloTV 基于 Aerial 二次开发，由 Null_ 整理发布，非 Aerial 原作�
 - [守护版](https://halo-tv.pages.dev/#tv-guard)适合限制第三方桌面的 Android 5.0 及以上电视。标准版和守护版共用包名，二选一。
 - [轻量版](https://halo-tv.pages.dev/#tv-lite)支持 Android 4.0 及以上，适合老电视或配置较低的设备。它有独立包名，支持静态神奇 App 效果，不含动态桌面壁纸、音乐灵动岛和全局悬浮显示。Android 5.0 及以上可尝试开启轻量守护。
 
-## 6.0 正式版如何升级？
-已安装独立版请按原版别覆盖升级。首次升级会启用「神奇效果」选中样式，可在「遥控与交互」中更改。此前使用 5.4 限定列车壁纸的用户将自动切换至「山海一日」。动态壁纸新装默认关闭，在电视「壁纸与屏保」中阅读 15 秒提示后可开启。遇到卡顿时可尝试智能播放或分辨率更低的视频。轻量版仅支持本地视频屏保。Standard / Guard 内部号为 498，Lite 为 329。可在电视「软件更新」检查，或通过官网下载对应的安装包。已安装同构建号测试版时，请下载同版别手动覆盖。
+## 6.1 正式版如何升级？
+已安装独立版请按原版别覆盖升级。从 6.0 升级会保留原有选中样式。动态壁纸新装默认关闭，在电视「壁纸与屏保」中阅读 15 秒提示后可开启。遇到卡顿时可尝试智能播放或分辨率更低的视频。轻量版仅支持本地视频屏保。Standard / Guard 内部号为 504，Lite 为 335。可在电视「软件更新」检查，或通过官网下载对应的安装包。已安装同构建号测试版时，请下载同版别手动覆盖。
 
 ## 手机助手与手机扫码设置怎么选？
 
-[HaloTV 手机助手](https://halo-tv.pages.dev/assistant/) 有 Android 4.0 和 iOS 3.0，可连接电视、安装官方 HaloTV 或查看守护状态。iPhone 版需要自签安装。在助手「管理」里扫描电视控制中心的「手机扫码」二维码，即可修改设置、上传素材和管理题库，无需调试权限。要首次安装或使用电视遥控，请先在「连接」中连接 ADB，再进入「工具」。
+[HaloTV 手机助手](https://halo-tv.pages.dev/assistant/) 有 Android 4.0 和 iOS 3.1，可连接电视、安装官方 HaloTV 或查看守护状态。iPhone 版需要自签安装。在助手「管理」里扫描电视控制中心的「手机扫码」二维码，即可修改设置、上传素材和管理题库，无需调试权限。要首次安装或使用电视遥控，请先在「连接」中连接 ADB，再进入「工具」。
 
 ## 如何显示灵动岛里的音乐？
 
@@ -36,7 +36,7 @@ Android 不会跨包名转移无障碍、通知使用权、自启动等系统授
 
 ## 在线下载或安装失败怎么办？
 
-先检查网络和剩余空间，再核对安装包版别。可从[四个网盘](https://halo-tv.pages.dev/#tv-download)或 [GitHub 发行页](https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo)下载对应的 6.0 APK，用 U 盘或手机助手安装。网盘文件请核对名称和版本，必要时比对 [SHA-256 校验值](docs/releases/SHA256SUMS-6.0.txt)。
+先检查网络和剩余空间，再核对安装包版别。可从[四个网盘](https://halo-tv.pages.dev/#tv-download)或 [GitHub 发行页](https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo)下载对应的 6.1 APK，用 U 盘或手机助手安装。网盘文件请核对名称和版本，必要时比对 [SHA-256 校验值](docs/releases/SHA256SUMS-6.1.txt)。
 
 已安装独立版时，先尝试同版别覆盖安装。不要为解决网络问题卸载应用或清除数据。若系统拒绝安装，请记录电视型号、系统版本、已安装版别和完整报错。
 

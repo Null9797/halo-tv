@@ -3,7 +3,7 @@
 <p align="center"><a href="https://halo-tv.pages.dev/pt-br/"><img src="../website/images/6.0/social.jpg" width="100%" alt="HaloTV · Sua TV, do seu jeito."></a></p>
 
 <p align="center">
-  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo"><img src="https://img.shields.io/badge/HaloTV-6.0-0969da?style=flat" alt="HaloTV 6.0 · Versão estável"></a>
+  <a href="https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo"><img src="https://img.shields.io/badge/HaloTV-6.1-0969da?style=flat" alt="HaloTV 6.1 · Versão estável"></a>
   <a href="https://github.com/Null9797/halo-tv/stargazers"><img src="https://img.shields.io/github/stars/Null9797/halo-tv?style=flat&amp;label=Stars&amp;color=bf8700&amp;cacheSeconds=3600" alt="GitHub Stars"></a>
   <a href="https://github.com/Null9797/halo-tv/releases"><img src="https://img.shields.io/github/downloads/Null9797/halo-tv/total?style=flat&amp;label=Downloads&amp;color=238636&amp;cacheSeconds=3600" alt="Downloads no GitHub"></a>
   <a href="../LICENSE-SCOPE.md"><img src="https://img.shields.io/badge/License-HaloTV%20%2B%20MIT-0969da?style=flat" alt="Licenças"></a>
@@ -12,40 +12,40 @@
 
 <p align="center"><strong>Uma tela inicial leve e personalizável para TVs e aparelhos TV Box com Android.</strong> Grátis para uso pessoal e familiar.</p>
 
-<p align="center"><strong><a href="#download">Baixar APK</a></strong> &nbsp;·&nbsp; <a href="#gallery">Galeria</a> &nbsp;·&nbsp; <a href="#setup">Instalação</a> &nbsp;·&nbsp; <a href="#vision">Demo 6.0</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/pt-br/">Site</a></p>
+<p align="center"><strong><a href="#download">Baixar APK</a></strong> &nbsp;·&nbsp; <a href="#gallery">Galeria</a> &nbsp;·&nbsp; <a href="#setup">Instalação</a> &nbsp;·&nbsp; <a href="#vision">Demo 6.1</a> &nbsp;·&nbsp; <a href="https://halo-tv.pages.dev/pt-br/">Site</a></p>
 
 <a name="download"></a><a name="下载"></a><a name="下载与安装"></a><a name="download-and-install"></a>
 
-## Baixar APK · 6.0
+## Baixar APK · 6.1
 
 Ao atualizar, mantenha sua edição. **[Qual devo usar?](https://halo-tv.pages.dev/pt-br/#chooser)** · [Compatibilidade](https://halo-tv.pages.dev/pt-br/#devices)
 
 | Edição | Android | Quando usar | Baixar |
 | --- | --- | --- | --- |
-| **Padrão** | 5.0+ | Para a maioria dos aparelhos. Defina o HaloTV como tela inicial se o sistema permitir. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-standard.apk) · [Site oficial](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E6%A0%87%E5%87%86%E7%89%88.apk) |
-| **Guard** | 5.0+ | Para TVs com restrições. Usa o serviço Guard e não se registra como app HOME. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-guard.apk) · [Site oficial](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E5%AE%88%E6%8A%A4%E7%89%88.apk) |
-| **Lite** | 4.0+ | Para aparelhos antigos ou com pouca memória. Sem papel de parede em vídeo. Protetor de tela só com vídeos locais. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-lite.apk) · [Site oficial](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.0-%E8%BD%BB%E9%87%8F%E7%89%88.apk) |
+| **Padrão** | 5.0+ | Para a maioria dos aparelhos. Defina o HaloTV como tela inicial se o sistema permitir. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-standard.apk) · [Site oficial](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.1-%E6%A0%87%E5%87%86%E7%89%88.apk) |
+| **Guard** | 5.0+ | Para TVs com restrições. Usa o serviço Guard e não se registra como app HOME. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-guard.apk) · [Site oficial](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.1-%E5%AE%88%E6%8A%A4%E7%89%88.apk) |
+| **Lite** | 4.0+ | Para aparelhos antigos ou com pouca memória. Sem papel de parede em vídeo. Protetor de tela só com vídeos locais. | [GitHub APK](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-lite.apk) · [Site oficial](https://halo-tv.pages.dev/updates/HaloTV%E7%94%B5%E8%A7%86%E6%A1%8C%E9%9D%A2-6.1-%E8%BD%BB%E9%87%8F%E7%89%88.apk) |
 
 
 <p align="center"><a href="https://halo-tv.pages.dev/pt-br/#download">Site oficial</a> · <a href="https://halo-tv.pages.dev/#quark-download">Espelhos</a></p>
 
-[SHA-256](../docs/releases/SHA256SUMS-6.0.txt) · [Código-fonte ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.0-halo/HaloTV-6.0-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.0-halo) · [Versões anteriores](../RELEASE_NOTES.md)
+[SHA-256](../docs/releases/SHA256SUMS-6.1.txt) · [Código-fonte ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo) · [Versões anteriores](../RELEASE_NOTES.md)
 
 <a name="release"></a><a name="版本更新"></a>
 
-## Novidades da versão 6.0
+## Novidades da versão 6.1
 
-**Standard e Guard 498 · Lite 329**
+**Standard e Guard 504 · Lite 335**
 
-Ao chegar ao fim de uma linha, avance mais uma vez para voltar ao início. O brilho sob o ícone selecionado acompanha a cor dele, inclusive em ícones personalizados.
+Escolha o modo claro ou escuro nos ajustes ou ative a troca automática às 7h e às 19h. A lista exibe mais linhas completas quando há espaço.
 
-São cinco novos papéis de parede, incluindo um álbum com 3 a 10 fotos da família. O relógio pode mostrar a música atual e o modo infantil ganhou perguntas e avisos de pausa em tela cheia.
+O foco responde melhor às mudanças de direção. Nas edições Standard e Guard, escolher um vídeo local interrompe a rotação anterior.
 
-Instale a mesma edição para manter suas configurações. A primeira atualização para a versão 6.0 ativa o brilho sob o ícone. Os recursos variam conforme a TV e a edição.
+Os assistentes Android 4.1 e iOS 3.1 melhoram o envio de fotos e vídeos. Atualize a mesma edição para manter os ajustes.
 
 <p align="center"><a href="https://halo-tv.pages.dev/pt-br/#showcase"><img src="../website/images/6.0/letter.webp" width="76%" alt="Carta na neve"></a></p>
 
-[Notas da versão · 6.0](../docs/releases/RELEASE-6.0.md) · [Notas da versão · 中文](https://halo-tv.pages.dev/help/release-6.0.html)
+[Notas da versão · 6.1](../docs/releases/RELEASE-6.1.md) · [Notas da versão · 中文](https://halo-tv.pages.dev/help/release-6.1.html)
 
 <a name="gallery"></a><a name="halotv-60-实机画面"></a><a name="底栏与控制中心"></a>
 
@@ -70,8 +70,8 @@ O fundo acompanha a seleção
 
 Ligue os dois à mesma rede doméstica. Busque a TV ou leia o código para gerenciar apps, papéis de parede e modo infantil. Na mesma rede, se houver depuração de rede, encontre e confira a TV. Autorize na televisão, escolha a edição e desative a depuração ao terminar.
 
-- [Android 4.0](https://halo-tv.pages.dev/pt-br/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.0) · [Código-fonte](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.0-source.zip)
-- [iOS 3.0](https://halo-tv.pages.dev/pt-br/#assistant-ios) · iOS 16.0+ · **Assine o IPA antes de instalar** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.0) · [Código-fonte](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.0-source.zip)
+- [Android 4.1](https://halo-tv.pages.dev/pt-br/#assistant-android) · Android 8.0+ · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-v4.1) · [Código-fonte](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-4.1-source.zip)
+- [iOS 3.1](https://halo-tv.pages.dev/pt-br/#assistant-ios) · iOS 16.0+ · **Assine o IPA antes de instalar** · [GitHub](https://github.com/Null9797/halo-tv/releases/tag/assistant-ios-v3.1) · [Código-fonte](https://halo-tv.pages.dev/assistant/HaloTV-Mobile-Assistant-iOS-3.1-source.zip)
 
 [Guia, código e verificação](https://halo-tv.pages.dev/assistant/) · [SHA-256](https://halo-tv.pages.dev/assistant/SHA256SUMS.txt)
 

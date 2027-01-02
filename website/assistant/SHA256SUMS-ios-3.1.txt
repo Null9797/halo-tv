@@ -1,0 +1,2 @@
+958f4d40683e6f00feefa05d840d981287eef533fc858847dd3172fe41a5bf1b  HaloTV-Mobile-Assistant-iOS-3.1-source.zip
+473ed945eb0c29686bf953652108de58d4d69a55a7dd8e0a0199a7b5dc1df9dc  HaloTV-Mobile-Assistant-iOS-3.1-unsigned.ipa
