@@ -36,7 +36,7 @@ Android 不会跨包名转移无障碍、通知使用权、自启动等系统授
 
 ## 在线下载或安装失败怎么办？
 
-先检查网络和剩余空间，再核对安装包版别。可从[四个网盘](https://halo-tv.pages.dev/#tv-download)或 [GitHub 发行页](https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo)下载对应的 6.1 APK，用 U 盘或手机助手安装。网盘文件请核对名称和版本，必要时比对 [SHA-256 校验值](docs/releases/SHA256SUMS-6.1.txt)。
+先检查网络和剩余空间，再核对安装包版别。可从[网盘下载](https://halo-tv.pages.dev/#tv-download)或 [GitHub 发行页](https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo)下载对应的 6.1 APK，用 U 盘或手机助手安装。网盘文件请核对名称和版本，必要时比对 [SHA-256 校验值](docs/releases/SHA256SUMS-6.1.txt)。
 
 已安装独立版时，先尝试同版别覆盖安装。不要为解决网络问题卸载应用或清除数据。若系统拒绝安装，请记录电视型号、系统版本、已安装版别和完整报错。
 
