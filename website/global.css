@@ -1721,6 +1721,7 @@ a.disk .ic:last-child {
   line-height: 24px;
 }
 .drives {
+  grid-template-columns: minmax(0, 1fr);
   margin: 16px 0;
 }
 .drives .copy {
@@ -1901,7 +1902,12 @@ dialog:not([open]) {
     border-top: 1px solid var(--line);
     justify-content: space-between;
   }
+  .cloud .label {
+    grid-column: 1 / -1;
+  }
   .cloud > .disk {
+    grid-area: auto;
+    border-top: 1px solid var(--line);
     padding-inline: 0;
   }
   .cloud a.disk > .ic:last-child {

@@ -35,7 +35,6 @@
   <a href="https://pan.quark.cn/s/96c264d59e08"><img src="docs/motion/quark.png" width="129" alt="夸克网盘下载"></a>
   <a href="https://pan.baidu.com/s/1eZSU5we0GPQicw-_EePqJg?pwd=vnzm"><img src="docs/motion/baidu.png" width="129" alt="百度网盘下载"></a>
   <a href="https://pan.xunlei.com/s/VP8FVr9MpXBsBK5VuIT_c6oLA1?pwd=x6v2#"><img src="docs/motion/xunlei.png" width="129" alt="迅雷网盘下载"></a>
-  <a href="https://drive.uc.cn/s/169c8d6fe9a84?public=1"><img src="docs/motion/uc.png" width="129" alt="UC 网盘下载"></a>
 </p>
 
 [SHA-256](docs/releases/SHA256SUMS-6.1.txt) · [完整源码 ZIP](https://github.com/Null9797/halo-tv/releases/download/v6.1-halo/HaloTV-6.1-source.zip) · [GitHub Releases](https://github.com/Null9797/halo-tv/releases/tag/v6.1-halo) · [历史版本](RELEASE_NOTES.md)
